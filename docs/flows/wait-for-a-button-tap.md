@@ -20,13 +20,13 @@ Send an approved WhatsApp template with quick-reply buttons, then hold the run u
 - Only the first tap counts, and only from the person the template went to. A tap after the wait has ended is not counted.
 - While the run waits, the tap belongs to the flow. The chatbot, AI replies and other automatic replies do not also answer it. This works on every connected number, including one set to **Team Inbox only**.
 - If nobody taps before the wait ends, the run carries on as "no tap".
-- If the template is held back and not sent, for example because the same message was already sent, the step does not wait.
+- If the template is held back and not sent, for example because the same message was already sent, the step does not wait. The run takes the **No tap** path, as if the wait ran out.
 
 The step gives later steps these fields. `N` is the wait step's number.
 
 | Field | What it holds |
 | --- | --- |
-| `{{N.outcome}}` | `REPLIED` when a button was tapped, `TIMED_OUT` when the wait ran out, `NOT_SENT` when nothing was sent. |
+| `{{N.outcome}}` | `REPLIED` when a button was tapped, `TIMED_OUT` when the wait ran out or nothing was sent. |
 | `{{N.button}}` | The words on the tapped button, for example `Dispatched`. Empty when nothing was tapped. |
 | `{{N.buttonId}}` | The button's id from WhatsApp. |
 | `{{N.repliedAt}}` | When the button was tapped. |
@@ -54,7 +54,7 @@ The step now sends the template and then waits. With nothing ticked under **Path
 5. Click the dashed **+** box at the start of a path and add its first step. Any step can go first, including a **Wait**.
 6. Repeat for each path. In the step panel, **Paths (from the template's buttons)** lists each path with its first step, or **Nothing yet**.
 
-A path left empty ends the run there. **Everything else** is always the last path. It takes a tap on a button you did not tick, a template that was not sent, and, when **No tap (wait ran out)** is not ticked, a wait that ran out.
+A path left empty ends the run there. **Everything else** is always the last path. It takes a tap on a button you did not tick and, when **No tap (wait ran out)** is not ticked, a wait that ran out or a template that was not sent.
 
 For example, tick `Dispatched` and **No tap (wait ran out)**. The flow gets 3 paths:
 
@@ -62,7 +62,7 @@ For example, tick `Dispatched` and **No tap (wait ran out)**. The flow gets 3 pa
 | --- | --- | --- |
 | `Dispatched` | The person taps `Dispatched`. | Update the order's row in Google Sheets. |
 | **No tap · 1 day** | Nobody tapped within 1 day. | Send a reminder template. |
-| **Everything else** | The person taps `Not yet`, or the template was not sent. | Message your team. |
+| **Everything else** | The person taps `Not yet`. | Message your team. |
 
 [SCREENSHOT: canvas with the template card, its split badge and the Dispatched, No tap and Everything else chips]
 

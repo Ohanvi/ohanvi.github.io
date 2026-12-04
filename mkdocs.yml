@@ -283,6 +283,10 @@ plugins:
             'Start from a webhook': 'वेबहुक से शुरू करें'
             'Use Tasks and HR steps': 'Tasks और HR के स्टेप इस्तेमाल करें'
             'Answer from a Google Sheet': 'Google Sheet से जवाब दें'
+            'Wait for a button tap': 'बटन टैप का इंतज़ार करें'
+            'Parse CSV and flatten JSON': 'CSV पढ़ें और JSON फ़्लैट करें'
+            'Track parcels with Blue Dart': 'Blue Dart से पार्सल ट्रैक करें'
+            'AI features': 'AI फ़ीचर'
             'Post a video': 'वीडियो पोस्ट करें'
             'WhatsApp tasks': 'WhatsApp पर टास्क'
             'Set up WhatsApp tasks': 'WhatsApp tasks सेट करें'
@@ -467,10 +471,13 @@ nav:
       - Handle a failed step: flows/choose-what-happens-when-a-step-fails.md
       - Call any API of an app: flows/call-any-api-of-an-app.md
       - Start from a WhatsApp message: flows/start-a-flow-from-a-whatsapp-message.md
+      - Wait for a button tap: flows/wait-for-a-button-tap.md
       - Use text rules in conditions: flows/use-text-rules-in-conditions.md
       - Start from a webhook: flows/start-a-flow-from-a-webhook.md
+      - Parse CSV and flatten JSON: flows/parse-csv-build-csv-and-flatten-json.md
       - Use Tasks and HR steps: flows/use-tasks-and-hr-steps-in-flows.md
       - Answer from a Google Sheet: flows/answer-from-a-google-sheet.md
+      - Track parcels with Blue Dart: flows/track-parcels-with-blue-dart.md
   - Social:
       - social/index.md
       - Set up:
@@ -608,6 +615,7 @@ nav:
       - Guests and selection: event-photos/guests-and-album-selection.md
       - Reels: event-photos/reels.md
       - Selling: event-photos/selling.md
+      - Storage: event-photos/choose-where-files-are-stored.md
       - Settings: event-photos/event-settings.md
       - What guests see: event-photos/what-guests-see.md
       - Pricing and usage: event-photos/pricing-and-usage.md
@@ -623,6 +631,7 @@ nav:
           - Invite teammates: settings/invite-teammates.md
           - Deactivate your account: settings/deactivate-your-account.md
       - Notifications: settings/notification-preferences.md
+      - AI features: settings/turn-ai-features-on-or-off.md
       - Integrations:
           - settings/integrations/index.md
           - Store connections: settings/connect-your-store.md

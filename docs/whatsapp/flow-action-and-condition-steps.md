@@ -32,7 +32,7 @@ Open **All steps** → **Advanced** → **Action**. In **This step will**, the l
 | **Post to social** | Creates a social post from a saved template. | A post template. |
 | **Change a lead's status** | Moves a lead to another status. | A lead id. |
 | **Convert a lead to a contact** | Turns a lead into a contact. | A lead id. |
-| **Send to Zapier / Pabbly** | Posts data to a Zap or Pabbly workflow. | A saved target. |
+| **Send to Zapier / Pabbly** | Calls a Zap or Pabbly workflow with GET, POST, PUT, PATCH or DELETE. | A saved target. |
 | **Check BUSY stock** | Looks up a product in your last BUSY stock upload. | A BUSY upload. |
 | Google Sheets, Calendar, Meet and Contacts actions | Work with your Google account. | A connected Google account. See [Use Google Workspace steps in a flow](flow-google-workspace-steps.md). |
 
@@ -70,15 +70,37 @@ Plain text only reaches people who messaged you in the last 24 hours. For anyone
 
 ### Send a WhatsApp template
 
-1. Choose **Send a WhatsApp template**.
+1. Choose **Send a WhatsApp template**. You can also add it from the **Add a step after** menu: under **Apps**, open **WhatsApp** and click **Send template**.
 2. Read the note. It says WhatsApp only delivers a business-started message as a template that Meta approved, so an unapproved template is not sent at all.
-3. In **Send to**, type a full international number, or pick an expression that gives one. The box shows `{{trigger.phone}}`.
-4. In **Template**, click **Choose an approved template** and pick one. While the list loads, it reads **Loading your approved templates…**.
-5. If the template is approved in more than one language, click **Language** and choose one. The box shows **This template is approved in more than one language**.
-6. Under **What goes in the message**, read the template text. Then fill in **Variable {{1}}**, **Variable {{2}}** and so on. Pick a field or type a value for each.
-7. If you need a different message, click **Browse the template library** under **Need another message?**.
+3. In **Send to**, type a full international number, or pick an expression that gives one. The box shows `{{trigger.phone}}`. If the trigger has a phone field, it is filled in for you.
+4. Read the line **Send from: Automatic (the contact's last number, else the default)**. To send from one number, click **Change** and pick it in **Send from**. The panel then reads **Only this number sends it. If it can't, the step fails rather than using another number.** For a flow that starts from a WhatsApp message, you can also pick **Same number the message arrived on**.
+5. In **Template**, click **Choose an approved template** and pick one. While the list loads, it reads **Loading your approved templates…**.
+6. Check the language. A template approved in one language shows a grey line with its name, for example **Language: English (US)**. If it is approved in more than one, click **Language** and choose one by name, for example **Hindi**. The box shows **This template is approved in more than one language**.
+7. Under **What goes in the message**, read the template text. Picking a template fills empty variables from trigger fields whose names match the words around them. Check each **Variable {{1}}**, **Variable {{2}}** and so on. Pick a field or type a value for the rest.
+8. To fill empty variables again from the trigger, click **Fill from trigger**. Values you typed are kept.
+9. If you need a different message, click **Browse the template library** under **Need another message?**.
 
-A template shows one of these states: **Approved**, **Waiting for Meta to review it**, **Meta rejected it**, **Meta paused it for quality**, **Meta disabled it**, **Under appeal with Meta** or **Status unknown**. Only **Approved** can be sent.
+A template shows one of these states: **Approved**, **Waiting for Meta to review it**, **Meta rejected it**, **Meta paused it for quality**, **Meta disabled it**, **Under appeal with Meta** or **Status unknown**. Only **Approved** can be sent. A template that cannot be sent shows its state after its name and cannot be picked.
+
+To pause the run until the person taps one of the template's buttons, turn on **Wait for a button tap**. See [Send a template and wait for a button tap](../flows/wait-for-a-button-tap.md).
+
+#### Which number sends the template
+
+Meta keeps each template on one WhatsApp Business Account. A number can send only the templates approved on its own account. Ohanvi asks Meta which of your numbers have the template and shows it in the step.
+
+| **Send from** | What happens |
+| --- | --- |
+| **Automatic** | The step sends from the first number whose account has the template: the contact's last number, then the default number, then any other connected number. If some numbers lack it, a line under **Template** reads **Not on the WhatsApp account of** followed by those numbers. |
+| A number you picked | Only that number sends. A template or language that is not on its account reads **· not on this number's account** and cannot be picked. |
+
+If Meta cannot be reached, no hint is shown and the number is chosen as usual.
+
+The step is flagged when the template cannot be sent from its number:
+
+- **"…" is not approved on the WhatsApp account of …. Send from a number whose account has it, or choose Automatic.** The number you picked lacks the template.
+- **"…" is not approved on the WhatsApp account of any of your numbers, so Meta would refuse every send. Create it on the account of the number you send from.**
+
+If a run still reaches such a send, the step fails before anything goes to Meta. Its error names the template, the language and the number, for example **Template '…' (en) is not approved on the WhatsApp account of …, the number this send uses, so nothing was sent. Send from the number whose account has the template.**
 
 ### Check if they ordered recently
 
@@ -172,19 +194,21 @@ The stock comes from the last upload under **WhatsApp** → **BUSY**. It is not 
 1. Choose **Send to Zapier / Pabbly**.
 2. Under **Send to**, click the list and pick a saved target. While it loads, the box reads **Loading…**.
 3. To save a new target, click **Add target**. The **Add a Zapier / Pabbly target** window opens.
-4. Under **Platform**, choose **ZAPIER** or **PABBLY**.
+4. Under **Platform**, choose **Zapier** or **Pabbly Connect**.
 5. In **Name**, type a name, for example `Zap: new lead`.
 6. In **Webhook URL**, paste the URL. It must start with `https://`. For Zapier it looks like `https://hooks.zapier.com/hooks/catch/…`. For Pabbly it looks like `https://connect.pabbly.com/workflow/sendwebhookdata/…`. After saving, only a hidden form is shown. Anyone with the URL can send data to your Zap.
 7. Optional: in **Signing secret (optional)**, type a secret. Ohanvi adds an `X-Ohanvi-Signature` header, an HMAC-SHA256 of the body, that your workflow can check.
 8. Optional: turn on **Safe to send twice** only if your workflow ignores repeats. It lets a failed call be retried with an `Idempotency-Key` header.
 9. Click **Save target**. If it fails, the message reads **The target was not saved**.
-10. Back in the step, in **Data to send (JSON)**, type the data as a JSON object. Example: `{ "email": "{{trigger.email}}" }`.
-11. Optional: in **Extra headers (JSON, optional)**, type headers. Example: `{ "X-Source": "ohanvi" }`.
-12. In **If it answers with an error**, choose **Stop the flow** or **Carry on, and pass the status to the next steps**. The default is **Stop the flow**.
-13. In **Wait at most (seconds)**, type how long to wait. The hint shows `20`.
-14. Click **Test call** to send the data now. Your Zap or workflow really runs. The `{{…}}` fields are not filled in outside a run.
+10. Back in the step, optional: in **Method**, choose **GET**, **POST**, **PUT**, **PATCH** or **DELETE**. The default is **POST**.
+11. For **POST**, **PUT** or **PATCH**, type the data in **Data to send (JSON)** as a JSON object. Example: `{ "email": "{{trigger.email}}" }`. **GET** and **DELETE** send no data, so this box is hidden.
+12. Optional: in **URL parameters (JSON, optional)**, type the parameters as a JSON object. Example: `{ "page": "1" }`. They are added after the saved URL. A list repeats the name: `{ "tag": ["a", "b"] }` sends `?tag=a&tag=b`.
+13. Optional: in **Extra headers (JSON, optional)**, type headers. Example: `{ "X-Source": "ohanvi" }`.
+14. In **If it answers with an error**, choose **Stop the flow** or **Carry on, and pass the status to the next steps**. The default is **Stop the flow**.
+15. In **Wait at most (seconds)**, type how long to wait. The hint shows `20`.
+16. Click **Test call** to send the data now. It uses the method and URL parameters you chose. Your Zap or workflow really runs. The `{{…}}` fields are not filled in outside a run.
 
-Zapier and Pabbly answer as soon as they get the data, with a receipt, not the result of the Zap. Later steps can read `{{N.statusCode}}` and `{{N.responseBody.…}}`. A failed call is not retried unless the target is marked safe to repeat. After a test call, later steps can pick the fields it returned.
+Zapier and Pabbly answer as soon as they get the data, with a receipt, not the result of the Zap. Later steps can read `{{N.statusCode}}`, `{{N.responseBody.…}}` and `{{N.method}}`. An answer that is not JSON is in `{{N.responseText}}`. A failed call is not retried unless the target is marked safe to repeat. After a test call, later steps can pick the fields it returned.
 
 ### Use a connector app
 
@@ -240,9 +264,10 @@ A run that stops here ends as **Filtered**. That is a normal result, not a failu
 
 1. Add a **Split into paths** step.
 2. Click **Add two paths**. To add more later, click **Add a path**.
-3. For each path, set its rule the same way as above.
-4. Read the rule. The first path whose rule matches wins. Order the paths from the most specific to the least.
-5. Under **If nothing matches, take**, choose a path, or choose **nothing — end the run**.
+3. Keep **Pick one path**, or choose **Run every matching path** to run every path whose rule matches at the same time. See [Send the run down several paths](../flows/build-automation-flow.md#send-the-run-down-several-paths).
+4. For each path, set its rule the same way as above.
+5. Read the rule. With **Pick one path**, the first path whose rule matches wins. Order the paths from the most specific to the least.
+6. For records that match no path, click **Add a 'No match' path**. Without it, such a run ends at the Split.
 
 A step with no paths cannot be published. The message reads **Add a path on the canvas first — a branch with no paths cannot publish.**
 
@@ -254,11 +279,16 @@ A step with no paths cannot be published. The message reads **Add a path on the 
 | **Choose the approved template to send.** | No template is picked. | Pick one in **Template**. |
 | **Meta only delivers approved templates outside the 24-hour window.** | The chosen template is not **Approved**. | Wait for Meta, or pick another template. |
 | **Choose which language of … to send** | The template exists in more than one language. | Pick one in **Language**. |
+| **The saved language is gone — choose the approved one** | The language saved on the step was removed at Meta. | Pick the approved language in **Language**. |
+| **"…" is not approved on the WhatsApp account of …** | The number in **Send from** cannot send this template. | Pick a number whose account has it, or choose **Automatic**. |
+| **…is not approved on the WhatsApp account of any of your numbers…** | No connected number's account has the template. | Create the template on the account of the number you send from, then sync templates. |
+| **The template '…' is not approved by Meta yet, so this flow cannot send it. Wait for approval, then publish.** | Publish was refused because the template is not approved. | Wait for Meta to approve it, or pick another template. |
 | **The template needs a value for {{1}}.** | A variable is empty. | Fill in every **Variable**. |
 | **Variable {{1}} is still the placeholder.** | The box still holds the sample text. | Replace it with the real value or a field. |
 | **This must be a JSON object: { … }** or **This is not valid JSON.** | The data or headers box is not valid JSON. | Check the braces, quotes and commas. |
 | **The target this step used was deleted. Choose another one.** | The saved target no longer exists. | Pick another target under **Send to**. |
 | **No targets yet.** | You have not saved a Zapier or Pabbly target. | Click **Add target**. |
+| **The URL parameter '…' must be a plain value or a list of them.** | A URL parameter holds an object or a list of lists. | Give each parameter a plain value or a list of plain values. |
 | **Not published to WhatsApp, so this step will be refused** | **Message it on WhatsApp** is chosen but the form is not published to WhatsApp. | Publish the form to WhatsApp from its menu. |
 | **No connections yet.** | The connector app is not connected. | Connect it under **Integrations** → **Connectors**. |
 
@@ -269,3 +299,4 @@ A step with no paths cannot be published. The message reads **Add a path on the 
 - [Use Google Workspace steps in a flow](flow-google-workspace-steps.md)
 - [Build an automation flow](../flows/build-automation-flow.md)
 - [Connect apps for flows](../flows/connect-apps-for-flows.md)
+- [Send a template and wait for a button tap](../flows/wait-for-a-button-tap.md)

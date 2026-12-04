@@ -63,6 +63,8 @@ Early in the month the card reads **No storage measured yet this month. The firs
 
 With no photos stored yet, it reads **Nothing stored yet**.
 
+To see which files are on Ohanvi storage and which are in your own Google Drive, open **Events** → **Storage**. See [Choose where Events files are stored](choose-where-files-are-stored.md).
+
 ### Compare plans
 
 1. Scroll to **Compare plans**. The table shows each plan's **Plan fee**, **Minimum storage period**, **Active storage, per GB-month**, **Archive storage, per GB-month** and **Face recognition, per photo**.
@@ -93,6 +95,7 @@ When your credits are empty, the page opens with **Face recognition is paused: y
 ## Related
 
 - [Events pricing and usage](pricing-and-usage.md)
+- [Choose where Events files are stored](choose-where-files-are-stored.md)
 - [Upload and organise photos](upload-and-organise-photos.md)
 - [Add funds to your account](../add-funds.md)
 - [Read your current usage](../billing/read-current-usage.md)

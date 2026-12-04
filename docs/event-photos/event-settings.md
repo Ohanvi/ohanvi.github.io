@@ -7,6 +7,8 @@ description: Set how closely a face must match, when photos reach guests, whethe
 
 Each event has its own settings. They decide how closely a face must match a guest's selfie, when photos reach guests, whether and how often WhatsApp tells guests about new photos, whether guests can add their own photos, what guests can download, and how long selfies are kept.
 
+Where the photo files are kept is not an event setting. It is set once for all events on **Events** → **Storage**. See [Choose where Events files are stored](choose-where-files-are-stored.md).
+
 ## Before you start
 
 - The event exists. See [Create an event](create-an-event.md).

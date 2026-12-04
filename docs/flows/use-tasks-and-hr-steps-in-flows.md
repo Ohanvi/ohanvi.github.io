@@ -87,14 +87,24 @@ The same shape works with other steps. Swap step 1 for one of these:
 
 To catch a value inside a command, such as the number in `job 42 status`, see [Use text rules in conditions](use-text-rules-in-conditions.md).
 
+!!! tip "A quicker way: own commands"
+    In **WhatsApp tasks → Settings**, **Your own commands** → **New command** makes a flow like this for you. Its start is a **Staff command** with the words staff type, and **Edit words in Tasks → Settings** opens those words. See [Make your own command](../tasks/set-your-own-command-words.md#make-your-own-command).
+
 ### Edit the staff assistant flow
 
-When you set up WhatsApp Tasks, Ohanvi creates flows for it. **WhatsApp tasks: staff assistant** answers every staff message on the tasks number. It is a normal flow.
+When you set up WhatsApp Tasks, Ohanvi creates flows for it. **WhatsApp tasks: staff assistant** answers every staff message on the tasks number. It is a normal flow. On your business number, it answers only while **Staff messages through flows** is on under **Settings → Features**. See [Set up WhatsApp tasks](../tasks/set-up-whatsapp-tasks.md#let-flows-answer-staff-on-your-business-number).
 
 1. Open **Flows** and click **WhatsApp tasks: staff assistant**.
-2. Read its steps. **Read the staff message** works out what the message means. **What kind of message?** sends it to a reply, to the AI Task assistant, or to **Tell an unknown sender**.
-3. If attendance is on, the flow starts with **In, out, a break or anything else?**. That step holds the attendance words. See [Set your own command words](../tasks/set-your-own-command-words.md).
+2. Read its steps. **Read the staff message** works out what the message means, including your team's own punch words. **What kind of message?** sends it to the right path.
+3. Check the paths:
+    - With attendance on, punch words go to **Check them in**, **Check them out**, **Start their break** or **End their break**.
+    - Commands and buttons go to **Reply to the staff member**.
+    - Free text goes to **Ask the Task assistant**.
+    - A sender not on the staff list goes to **Tell an unknown sender**.
+    - If the message could not be read, the staff member gets **Sorry, something went wrong on our side. Please try again in a minute.**
 4. Change a step, then click **Save** and **Publish**.
+
+Punch words and command words are not kept in the flow. Change them in **WhatsApp tasks → Settings** or **HR → WhatsApp attendance**. See [Set your own command words](../tasks/set-your-own-command-words.md).
 
 !!! warning "Running Tasks setup again"
     Setup rewrites this flow while it is a draft. If the flow is live, setup writes a new draft version for you to review. Your live version keeps running. Before you publish that draft, compare it with your own changes. See [Review flow versions](review-flow-versions.md).
@@ -134,8 +144,8 @@ Each HR step finds the employee from the phone number, never from the message te
 | --- | --- | --- |
 | **Check in** | Marks the employee checked in for today. | `{{N.ok}}`, `{{N.text}}` (for example "Checked in at 9:48 AM."), `{{N.employeeName}}`, `{{N.timeText}}` |
 | **Check out** | Records when they left and the hours worked. | `{{N.ok}}`, `{{N.text}}`, `{{N.timeText}}`, `{{N.workedText}}` |
-| **Start a break** | Starts a **Lunch** or **Break**. Needs today's check-in and no open break. Hours worked and payroll do not change. | `{{N.ok}}`, `{{N.text}}`, `{{N.breakType}}`, `{{N.timeText}}` |
-| **End a break** | Ends the open lunch or break. | `{{N.ok}}`, `{{N.text}}`, `{{N.breakType}}`, `{{N.timeText}}` |
+| **Start a break** | Starts a **Lunch** or **Break**. Fill **Break name** for a named break, for example `Tea break`. Needs today's check-in and no open break. Hours worked and payroll do not change. | `{{N.ok}}`, `{{N.text}}`, `{{N.breakType}}`, `{{N.breakName}}`, `{{N.timeText}}` |
+| **End a break** | Ends the open lunch or break. A named break's reply gives its length, for example "Tea break ended at 4:15 PM (15 min)." | `{{N.ok}}`, `{{N.text}}`, `{{N.breakType}}`, `{{N.breakName}}`, `{{N.timeText}}` |
 | **Attendance summary** | Who is present, on leave, late or absent, for one person or the team. **Period** is **Today**, **Yesterday**, **This month** or **Last month**. | `{{N.text}}` (several lines), `{{N.line}}` (one line, for a template), `{{N.counts.present}}` and the other counts, `{{N.ok}}` |
 | **Find employee by phone** | Finds the active HR employee a number belongs to, using their main and extra numbers. | `{{N.found}}`, `{{N.employeeId}}`, `{{N.employeeName}}`, `{{N.reason}}` (**NOT_FOUND**, **AMBIGUOUS** or **INVALID_PHONE**), `{{N.text}}` |
 
@@ -151,6 +161,7 @@ A refusal, such as "already checked in", is not a failed step. `{{N.ok}}` is `fa
 | The reply says the number was not found | The phone is not on an active HR employee. | Add the number to the employee in HR. See [Add staff](../hr/add-staff.md). |
 | **Read staff message** gives `{{N.route}}` **UNKNOWN** | The sender is not on the Tasks staff list. | Add them to the staff list. See [Set up WhatsApp tasks](../tasks/set-up-whatsapp-tasks.md). |
 | The step ran but nothing reached WhatsApp | Tasks and HR steps never send messages. | Add a **Send message** step with `{{N.text}}` or `{{N.replyText}}`. |
+| Staff on your business number get Tasks' own replies, not the staff assistant flow's | **Staff messages through flows** is off, or the flow is not live on that number. | Turn the switch on under **Settings → Features**, click **Repair setup** in WhatsApp tasks, and publish the flow. |
 
 ## Related
 

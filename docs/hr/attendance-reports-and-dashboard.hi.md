@@ -28,7 +28,7 @@ WhatsApp पर हाज़िरी पूछें, या HR में **Att
 
 हिंग्लिश भी चलती है: `meri attendance`, `aaj ki attendance`, `Ravi ki attendance`।
 
-**Attendance Settings** पेज पर **What staff can type** कार्ड में ये कमांड **Everyone** और **Admins & managers** के नीचे लिखे हैं। वहाँ आप इनके लिए अपने शब्द भी जोड़ सकते हैं। देखें [कमांड के लिए अपने शब्द रखें](../tasks/set-your-own-command-words.md)।
+**WhatsApp attendance** पेज पर **What staff can type** कार्ड में ये कमांड **Everyone** और **Admins & managers** के नीचे लिखे हैं। वहाँ आप इनके लिए अपने शब्द भी जोड़ सकते हैं, जैसे `meri hazri {period}`। देखें [WhatsApp पर हाज़िरी लगाएँ](whatsapp-attendance.md#words-for-attendance-reports)।
 
 ### कौन-सी तारीख़ें चलती हैं { #dates-you-can-use }
 
@@ -47,7 +47,7 @@ WhatsApp पर हाज़िरी पूछें, या HR में **Att
 
 ### जवाब में क्या दिखता है { #what-the-reply-shows }
 
-एक दिन की रिपोर्ट स्टेटस और समय दिखाती है, जैसे **In 9:32 AM (late)**, **On lunch since 1:10 PM** या **not checked out yet**।
+एक दिन की रिपोर्ट स्टेटस और समय दिखाती है, जैसे **In 9:32 AM (late)**, **On lunch since 1:10 PM** या **not checked out yet**। नाम वाला ब्रेक, जैसे टी ब्रेक, बिना नाम के **On break since 4:00 PM** दिखता है।
 
 एक महीने की रिपोर्ट कुल हिसाब दिखाती है: **Present**, **Late**, **Half day**, **Leave**, **Absent**, **Not marked** और **Off**। details वाली रिपोर्ट में हर दिन की एक लाइन भी जुड़ती है।
 
@@ -63,7 +63,7 @@ WhatsApp पर हाज़िरी पूछें, या HR में **Att
 | मैनेजर | अपनी, और HR में उसे रिपोर्ट करने वाले हर व्यक्ति की, नीचे के हर लेवल तक |
 | एडमिन | ऑर्गनाइज़ेशन में सबकी, भले ही उसका अपना HR रिकॉर्ड न हो |
 
-कोई व्यक्ति यहाँ एडमिन तब माना जाता है जब WhatsApp tasks की सेटिंग में **Staff on WhatsApp** लिस्ट में उसके लिए **Admin** चालू हो। देखें [WhatsApp tasks सेट करें](../tasks/set-up-whatsapp-tasks.md)। [VERIFY: where the Admin switch is shown in WhatsApp tasks settings]
+कोई व्यक्ति यहाँ एडमिन तब माना जाता है जब **WhatsApp tasks → Settings → Staff on WhatsApp** में उसके लिए **Admin** चालू हो। यह देखने के लिए उसकी रो पर क्लिक करें। देखें [WhatsApp tasks सेट करें](../tasks/set-up-whatsapp-tasks.md#add-staff)।
 
 किसी को मैनेजर बनाने के लिए तय करें कि कौन उसे रिपोर्ट करता है। टीम के साथी के लिए उसकी **Edit teammate** विंडो में **Reports To** इस्तेमाल करें। देखें [टीम के मेंबर, रोल और अनुमतियाँ मैनेज करें](../settings/roles-and-permissions.md)।
 
@@ -71,7 +71,7 @@ WhatsApp पर हाज़िरी पूछें, या HR में **Att
 
 ### आज का व्यू खोलें { #open-todays-view }
 
-1. साइडबार में **HR** खोलें, फिर **Attendance Dashboard** पर क्लिक करें। [VERIFY: HR entry name in the left rail]
+1. साइडबार में **HR** खोलें, फिर **Attendance Dashboard** पर क्लिक करें।
 2. देखें कि सबसे ऊपर **Today** चुना हो। तारीख़ वाले बटन पर आज की तारीख़ दिखती है।
 3. टाइल पढ़ें: **In**, **On break**, **Checked out**, **Late**, **On leave**, **Not marked** और **Absent**। हर टाइल बताती है कि उस हालत में कितने लोग हैं।
 
@@ -80,14 +80,14 @@ WhatsApp पर हाज़िरी पूछें, या HR में **Att
 4. सिर्फ़ उन्हीं लोगों को देखने के लिए किसी टाइल पर क्लिक करें। टेबल के ऊपर **Showing … only** लाइन दिखती है। सबको देखने के लिए टाइल पर फिर क्लिक करें, या **Show everyone** पर क्लिक करें।
 5. किसी एक व्यक्ति को ढूँढने के लिए **Search staff** में नाम लिखें।
 
-टेबल में **Employee**, **Status**, **In**, **Out**, **On break since**, **Late by** और **Source** दिखते हैं। **Source** बताता है कि चेक-इन कहाँ से आया: **WhatsApp**, **Web**, **App**, **Biometric** या **Manual**।
+टेबल में **Employee**, **Status**, **In**, **Out**, **On break since**, **Late by** और **Source** दिखते हैं। **On break since** समय और ब्रेक दिखाता है, जैसे `1:10 PM · Lunch`, या नाम वाले ब्रेक के लिए `4:12 PM · Tea break`। **Source** बताता है कि चेक-इन कहाँ से आया: **WhatsApp**, **Web**, **App**, **Biometric** या **Manual**।
 
 ### कोई दूसरा दिन या पूरा महीना देखें { #see-another-day-or-a-month }
 
 1. एक दिन आगे या पीछे जाने के लिए तारीख़ के बगल वाले बाएँ या दाएँ तीर पर क्लिक करें। आज के बाद नहीं जा सकते।
 2. किसी दिन पर सीधे जाने के लिए तारीख़ वाले बटन पर क्लिक करें और दिन चुनें।
 3. पूरा महीना ग्रिड में देखने के लिए सबसे ऊपर **Month** पर क्लिक करें। हर दिन पर एक अक्षर दिखता है: **P** Present, **H** Half day, **A** Absent, **L** On leave, **O** Off, **–** Not marked।
-4. किसी भी व्यू में किसी व्यक्ति की रो पर क्लिक करें। एक विंडो में उसका महीना खुलता है: **Date**, **Status**, **In**, **Out** और **Breaks**।
+4. किसी भी व्यू में किसी व्यक्ति की रो पर क्लिक करें। एक विंडो में उसका महीना खुलता है: **Date**, **Status**, **In**, **Out** और **Breaks**। हर ब्रेक अपने समय के साथ `(lunch)` या ब्रेक का नाम दिखाता है, जैसे `4:00 PM–4:15 PM (Tea break)`।
 
 ### लिस्ट एक्सपोर्ट करें { #export-the-list }
 
@@ -101,7 +101,7 @@ WhatsApp पर हाज़िरी पूछें, या HR में **Att
 | स्टेटस | मतलब |
 | --- | --- |
 | **In** | चेक-इन हुआ, चेक-आउट नहीं, कोई ब्रेक नहीं चल रहा। |
-| **On break** | चेक-इन हुआ और लंच या ब्रेक चल रहा है। **On break since** बताता है कि वह कब शुरू हुआ। |
+| **On break** | चेक-इन हुआ और लंच या ब्रेक चल रहा है। **On break since** बताता है कि वह कब शुरू हुआ और कौन-सा ब्रेक है। |
 | **Checked out** | उस दिन चेक-इन और चेक-आउट दोनों हुए। |
 | **Late** | शिफ़्ट शुरू होने और पॉलिसी के ग्रेस टाइम के बाद चेक-इन हुआ। देर से आए लोग **In**, **On break** या **Checked out** में भी गिने जाते हैं। |
 | **On leave** | उस दिन की छुट्टी मंज़ूर है। छुट्टी के दिन चेक-इन हो, तो वह **In** ही दिखता है। |

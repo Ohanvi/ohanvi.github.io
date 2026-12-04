@@ -87,14 +87,24 @@ description: ऑटोमेशन में Ohanvi के अपने Tasks �
 
 किसी कमांड के अंदर से कोई वैल्यू निकालने के लिए, जैसे `job 42 status` में नंबर, देखें [कंडीशन में टेक्स्ट रूल इस्तेमाल करें](use-text-rules-in-conditions.md)।
 
+!!! tip "आसान तरीका: अपने कमांड"
+    **WhatsApp tasks → Settings** में **Your own commands** → **New command** आपके लिए ऐसा फ़्लो बना देता है। उसकी शुरुआत एक **Staff command** होती है, जिसमें स्टाफ़ के लिखे जाने वाले शब्द दिखते हैं। **Edit words in Tasks → Settings** उन शब्दों को खोलता है। देखें [अपना कमांड बनाएँ](../tasks/set-your-own-command-words.md#make-your-own-command)।
+
 ### स्टाफ़ असिस्टेंट फ़्लो बदलें { #edit-the-staff-assistant-flow }
 
-WhatsApp Tasks सेट करने पर Ohanvi उसके लिए फ़्लो बनाता है। **WhatsApp tasks: staff assistant** टास्क नंबर पर आने वाले हर स्टाफ़ मैसेज का जवाब देता है। यह एक आम फ़्लो है।
+WhatsApp Tasks सेट करने पर Ohanvi उसके लिए फ़्लो बनाता है। **WhatsApp tasks: staff assistant** टास्क नंबर पर आने वाले हर स्टाफ़ मैसेज का जवाब देता है। यह एक आम फ़्लो है। आपके बिज़नेस नंबर पर यह तभी जवाब देता है जब **Settings → Features** में **Staff messages through flows** चालू हो। देखें [WhatsApp tasks सेट करें](../tasks/set-up-whatsapp-tasks.md#let-flows-answer-staff-on-your-business-number)।
 
 1. **Flows** खोलें और **WhatsApp tasks: staff assistant** पर क्लिक करें।
-2. इसके स्टेप पढ़ें। **Read the staff message** समझता है कि मैसेज का मतलब क्या है। **What kind of message?** उसे जवाब पर, AI Task असिस्टेंट पर, या **Tell an unknown sender** पर भेजता है।
-3. अगर हाज़िरी चालू है, तो फ़्लो **In, out, a break or anything else?** से शुरू होता है। हाज़िरी के शब्द उसी स्टेप में होते हैं। देखें [कमांड के अपने शब्द सेट करें](../tasks/set-your-own-command-words.md)।
+2. इसके स्टेप पढ़ें। **Read the staff message** समझता है कि मैसेज का मतलब क्या है, आपकी टीम के अपने हाज़िरी शब्दों समेत। **What kind of message?** उसे सही रास्ते पर भेजता है।
+3. रास्ते जाँचें:
+    - हाज़िरी चालू हो, तो हाज़िरी के शब्द **Check them in**, **Check them out**, **Start their break** या **End their break** पर जाते हैं।
+    - कमांड और बटन **Reply to the staff member** पर जाते हैं।
+    - अपने शब्दों में लिखा मैसेज **Ask the Task assistant** पर जाता है।
+    - स्टाफ़ लिस्ट से बाहर का भेजने वाला **Tell an unknown sender** पर जाता है।
+    - अगर मैसेज पढ़ा नहीं जा सका, तो स्टाफ़ मेंबर को **Sorry, something went wrong on our side. Please try again in a minute.** मिलता है।
 4. कोई स्टेप बदलें, फिर **Save** और **Publish** पर क्लिक करें।
+
+हाज़िरी के शब्द और कमांड के शब्द फ़्लो में नहीं रखे जाते। उन्हें **WhatsApp tasks → Settings** या **HR → WhatsApp attendance** में बदलें। देखें [कमांड के लिए अपने शब्द रखें](../tasks/set-your-own-command-words.md)।
 
 !!! warning "Tasks सेटअप दोबारा चलाने पर"
     जब तक यह फ़्लो ड्राफ़्ट है, सेटअप इसे दोबारा लिख देता है। अगर फ़्लो लाइव है, तो सेटअप आपके देखने के लिए एक नया ड्राफ़्ट वर्ज़न बनाता है। आपका लाइव वर्ज़न चलता रहता है। वह ड्राफ़्ट पब्लिश करने से पहले उसे अपने बदलावों से मिलाएँ। देखें [फ़्लो के वर्ज़न देखें](review-flow-versions.md)।
@@ -134,8 +144,8 @@ HR का हर स्टेप कर्मचारी को फ़ोन �
 | --- | --- | --- |
 | **Check in** | कर्मचारी को आज के लिए चेक इन करता है। | `{{N.ok}}`, `{{N.text}}` (जैसे "Checked in at 9:48 AM."), `{{N.employeeName}}`, `{{N.timeText}}` |
 | **Check out** | वे कब गए और कितने घंटे काम किया, यह दर्ज करता है। | `{{N.ok}}`, `{{N.text}}`, `{{N.timeText}}`, `{{N.workedText}}` |
-| **Start a break** | **Lunch** या **Break** शुरू करता है। आज का चेक इन होना चाहिए और कोई ब्रेक खुला न हो। काम के घंटे और पेरोल नहीं बदलते। | `{{N.ok}}`, `{{N.text}}`, `{{N.breakType}}`, `{{N.timeText}}` |
-| **End a break** | खुला लंच या ब्रेक ख़त्म करता है। | `{{N.ok}}`, `{{N.text}}`, `{{N.breakType}}`, `{{N.timeText}}` |
+| **Start a break** | **Lunch** या **Break** शुरू करता है। नाम वाले ब्रेक के लिए **Break name** भरें, जैसे `Tea break`। आज का चेक इन होना चाहिए और कोई ब्रेक खुला न हो। काम के घंटे और पेरोल नहीं बदलते। | `{{N.ok}}`, `{{N.text}}`, `{{N.breakType}}`, `{{N.breakName}}`, `{{N.timeText}}` |
+| **End a break** | खुला लंच या ब्रेक ख़त्म करता है। नाम वाले ब्रेक के जवाब में उसकी अवधि भी आती है, जैसे "Tea break ended at 4:15 PM (15 min)." | `{{N.ok}}`, `{{N.text}}`, `{{N.breakType}}`, `{{N.breakName}}`, `{{N.timeText}}` |
 | **Attendance summary** | एक व्यक्ति या टीम के लिए कौन मौजूद, छुट्टी पर, लेट या ग़ैरहाज़िर है। **Period** में **Today**, **Yesterday**, **This month** या **Last month** होता है। | `{{N.text}}` (कई लाइनें), `{{N.line}}` (एक लाइन, टेम्प्लेट के लिए), `{{N.counts.present}}` और बाकी गिनती, `{{N.ok}}` |
 | **Find employee by phone** | किसी नंबर का एक्टिव HR कर्मचारी ढूँढता है, उसके मुख्य और अतिरिक्त नंबरों से। | `{{N.found}}`, `{{N.employeeId}}`, `{{N.employeeName}}`, `{{N.reason}}` (**NOT_FOUND**, **AMBIGUOUS** या **INVALID_PHONE**), `{{N.text}}` |
 
@@ -151,6 +161,7 @@ HR का हर स्टेप कर्मचारी को फ़ोन �
 | जवाब में लिखा आता है कि नंबर नहीं मिला | फ़ोन नंबर किसी एक्टिव HR कर्मचारी पर नहीं है। | HR में कर्मचारी पर नंबर जोड़ें। देखें [स्टाफ़ जोड़ें](../hr/add-staff.md)। |
 | **Read staff message** से `{{N.route}}` **UNKNOWN** आता है | भेजने वाला Tasks की स्टाफ़ लिस्ट में नहीं है। | उन्हें स्टाफ़ लिस्ट में जोड़ें। देखें [WhatsApp टास्क सेट करें](../tasks/set-up-whatsapp-tasks.md)। |
 | स्टेप चला, पर WhatsApp पर कुछ नहीं पहुँचा | Tasks और HR के स्टेप कभी मैसेज नहीं भेजते। | `{{N.text}}` या `{{N.replyText}}` के साथ **Send message** स्टेप जोड़ें। |
+| बिज़नेस नंबर पर स्टाफ़ को स्टाफ़ असिस्टेंट फ़्लो की जगह Tasks के अपने जवाब मिलते हैं | **Staff messages through flows** बंद है, या फ़्लो उस नंबर पर लाइव नहीं है। | **Settings → Features** में स्विच चालू करें, WhatsApp tasks में **Repair setup** पर क्लिक करें, और फ़्लो पब्लिश करें। |
 
 ## संबंधित गाइड { #related }
 

@@ -56,7 +56,7 @@ description: Shiprocket या Shopify जैसे ऐप से कोई ए�
 
 ऐप किस तरह कनेक्ट होगा, यह ऐप पर निर्भर करता है। चारों तरीके नीचे दिए गए हैं।
 
-#### डिलीवरी पार्टनर (Shiprocket) कनेक्ट करें { #connect-a-delivery-partner-shiprocket }
+#### डिलीवरी पार्टनर (Shiprocket या Blue Dart) कनेक्ट करें { #connect-a-delivery-partner-shiprocket-or-blue-dart }
 
 1. **Connect Shiprocket** विंडो खुलती है। उसमें तीन छोटे निर्देश होते हैं।
 2. **Open Shiprocket** पर क्लिक करें। Shiprocket में **Settings → API → Configure** खोलें और एक API यूज़र बनाएँ।
@@ -64,6 +64,8 @@ description: Shiprocket या Shopify जैसे ऐप से कोई ए�
 4. **Connect** पर क्लिक करें। स्टेप नया अकाउंट अपने आप ले लेता है।
 
 कोई पिकअप लोकेशन सेट न हो, तो मैसेज में उसे **Integrations → Delivery partners** में जोड़ने को कहा जाता है।
+
+Blue Dart भी इसी तरह **Connect Blue Dart** विंडो में कनेक्ट होता है। यह **Client ID (API key)**, **Client secret (API secret)**, **Login ID** और **Tracking licence key** माँगता है। Blue Dart सिर्फ़ वे डॉकेट ट्रैक करता है जो आपने ख़ुद बुक किए हैं, इसलिए इसे पिकअप लोकेशन की ज़रूरत नहीं होती। देखें [Blue Dart से पार्सल ट्रैक करें](track-parcels-with-blue-dart.md)।
 
 #### साइन-इन वाला ऐप (OAuth) कनेक्ट करें { #connect-a-sign-in-app-oauth }
 
@@ -133,3 +135,4 @@ description: Shiprocket या Shopify जैसे ऐप से कोई ए�
 - [किसी ऐप के इवेंट से फ़्लो शुरू करें](start-a-flow-from-an-app-event.md)
 - [तय करें कि स्टेप फ़ेल होने पर क्या हो](choose-what-happens-when-a-step-fails.md)
 - [किसी ऐप की कोई भी API कॉल करें](call-any-api-of-an-app.md)
+- [Blue Dart से पार्सल ट्रैक करें](track-parcels-with-blue-dart.md)

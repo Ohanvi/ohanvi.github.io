@@ -20,6 +20,10 @@ theme:
     primary: deep purple
     accent: deep purple
 
+# Adds a "Learn more on ohanvi.com" box to help pages. See the file for the rules.
+hooks:
+  - hooks/ohanvi_links.py
+
 plugins:
   - search:
       lang:

@@ -32,7 +32,7 @@ description: बना-बनाया एक्शन चुनें, हर �
 | **Post to social** | सेव किए हुए टेम्प्लेट से सोशल पोस्ट बनाता है। | पोस्ट टेम्प्लेट। |
 | **Change a lead's status** | लीड को दूसरे स्टेटस में ले जाता है। | लीड id। |
 | **Convert a lead to a contact** | लीड को कॉन्टैक्ट बना देता है। | लीड id। |
-| **Send to Zapier / Pabbly** | Zap या Pabbly वर्कफ़्लो को डेटा भेजता है। | सेव किया हुआ टारगेट। |
+| **Send to Zapier / Pabbly** | Zap या Pabbly वर्कफ़्लो को GET, POST, PUT, PATCH या DELETE से कॉल करता है। | सेव किया हुआ टारगेट। |
 | **Check BUSY stock** | आपके पिछले BUSY स्टॉक अपलोड में कोई प्रोडक्ट ढूँढता है। | BUSY अपलोड। |
 | Google Sheets, Calendar, Meet और Contacts एक्शन | आपके Google अकाउंट के साथ काम करते हैं। | कनेक्ट किया हुआ Google अकाउंट। देखें [फ़्लो में Google Workspace के स्टेप इस्तेमाल करें](flow-google-workspace-steps.md)। |
 
@@ -70,15 +70,37 @@ description: बना-बनाया एक्शन चुनें, हर �
 
 ### WhatsApp टेम्प्लेट भेजें { #send-a-whatsapp-template }
 
-1. **Send a WhatsApp template** चुनें।
+1. **Send a WhatsApp template** चुनें। इसे **Add a step after** मेन्यू से भी जोड़ सकते हैं: **Apps** के नीचे **WhatsApp** खोलें और **Send template** पर क्लिक करें।
 2. नोट पढ़ें। उसमें लिखा है कि बिज़नेस की तरफ़ से पहले भेजा गया मैसेज WhatsApp तभी पहुँचाता है जब वह Meta से मंज़ूर टेम्प्लेट हो। इसलिए जो टेम्प्लेट मंज़ूर नहीं है, वह भेजा ही नहीं जाता।
-3. **Send to** में पूरा अंतरराष्ट्रीय नंबर लिखें, या ऐसा एक्सप्रेशन चुनें जिससे नंबर मिले। बॉक्स में `{{trigger.phone}}` दिखता है।
-4. **Template** में **Choose an approved template** पर क्लिक करें और एक चुनें। लिस्ट लोड होते समय **Loading your approved templates…** लिखा दिखता है।
-5. अगर टेम्प्लेट एक से ज़्यादा भाषाओं में मंज़ूर है, तो **Language** पर क्लिक करें और एक भाषा चुनें। बॉक्स में **This template is approved in more than one language** दिखता है।
-6. **What goes in the message** में टेम्प्लेट का टेक्स्ट पढ़ें। फिर **Variable {{1}}**, **Variable {{2}}** और बाकी वेरिएबल भरें। हर एक के लिए कोई फ़ील्ड चुनें या वैल्यू लिखें।
-7. कोई दूसरा मैसेज चाहिए, तो **Need another message?** के नीचे **Browse the template library** पर क्लिक करें।
+3. **Send to** में पूरा अंतरराष्ट्रीय नंबर लिखें, या ऐसा एक्सप्रेशन चुनें जिससे नंबर मिले। बॉक्स में `{{trigger.phone}}` दिखता है। ट्रिगर में फ़ोन की फ़ील्ड हो, तो यह अपने आप भर जाती है।
+4. **Send from: Automatic (the contact's last number, else the default)** वाली लाइन पढ़ें। किसी एक नंबर से भेजना हो, तो **Change** पर क्लिक करें और **Send from** में वह नंबर चुनें। तब पैनल में लिखा आता है **Only this number sends it. If it can't, the step fails rather than using another number.** जो फ़्लो WhatsApp मैसेज से शुरू होता है, उसमें **Same number the message arrived on** भी चुन सकते हैं।
+5. **Template** में **Choose an approved template** पर क्लिक करें और एक चुनें। लिस्ट लोड होते समय **Loading your approved templates…** लिखा दिखता है।
+6. भाषा जाँचें। एक ही भाषा में मंज़ूर टेम्प्लेट उस भाषा का नाम एक ग्रे लाइन में दिखाता है, जैसे **Language: English (US)**। एक से ज़्यादा भाषाओं में मंज़ूर हो, तो **Language** पर क्लिक करें और नाम से एक भाषा चुनें, जैसे **Hindi**। बॉक्स में **This template is approved in more than one language** दिखता है।
+7. **What goes in the message** में टेम्प्लेट का टेक्स्ट पढ़ें। टेम्प्लेट चुनते ही खाली वेरिएबल उन ट्रिगर फ़ील्ड से भर जाते हैं जिनके नाम वेरिएबल के आसपास के शब्दों से मेल खाते हैं। हर **Variable {{1}}**, **Variable {{2}}** वगैरह जाँचें। बाकी के लिए कोई फ़ील्ड चुनें या वैल्यू लिखें।
+8. खाली वेरिएबल फिर से ट्रिगर से भरने के लिए **Fill from trigger** पर क्लिक करें। आपकी लिखी वैल्यू बनी रहती हैं।
+9. कोई दूसरा मैसेज चाहिए, तो **Need another message?** के नीचे **Browse the template library** पर क्लिक करें।
 
-टेम्प्लेट इनमें से किसी एक स्टेटस में दिखता है: **Approved**, **Waiting for Meta to review it**, **Meta rejected it**, **Meta paused it for quality**, **Meta disabled it**, **Under appeal with Meta** या **Status unknown**। सिर्फ़ **Approved** टेम्प्लेट भेजा जा सकता है।
+टेम्प्लेट इनमें से किसी एक स्टेटस में दिखता है: **Approved**, **Waiting for Meta to review it**, **Meta rejected it**, **Meta paused it for quality**, **Meta disabled it**, **Under appeal with Meta** या **Status unknown**। सिर्फ़ **Approved** टेम्प्लेट भेजा जा सकता है। जो टेम्प्लेट भेजा नहीं जा सकता, उसके नाम के बाद उसका स्टेटस दिखता है और उसे चुना नहीं जा सकता।
+
+टेम्प्लेट के किसी बटन पर टैप होने तक रन रोकना हो, तो **Wait for a button tap** चालू करें। देखें [टेम्प्लेट भेजें और बटन टैप का इंतज़ार करें](../flows/wait-for-a-button-tap.md)।
+
+#### टेम्प्लेट कौन-सा नंबर भेजता है { #which-number-sends-the-template }
+
+Meta हर टेम्प्लेट को एक WhatsApp Business Account पर रखता है। कोई नंबर सिर्फ़ वही टेम्प्लेट भेज सकता है जो उसके अपने अकाउंट पर मंज़ूर हैं। Ohanvi Meta से पूछता है कि आपके किन नंबरों के पास टेम्प्लेट है, और यह स्टेप में दिखाता है।
+
+| **Send from** | क्या होता है |
+| --- | --- |
+| **Automatic** | स्टेप उस पहले नंबर से भेजता है जिसके अकाउंट पर टेम्प्लेट है: पहले कॉन्टैक्ट का पिछला नंबर, फिर डिफ़ॉल्ट नंबर, फिर कोई और कनेक्ट किया गया नंबर। कुछ नंबरों के पास टेम्प्लेट न हो, तो **Template** के नीचे एक लाइन में **Not on the WhatsApp account of** और उसके बाद वे नंबर लिखे आते हैं। |
+| आपका चुना हुआ नंबर | सिर्फ़ वही नंबर भेजता है। जो टेम्प्लेट या भाषा उसके अकाउंट पर नहीं है, उसके आगे **· not on this number's account** लिखा आता है और उसे चुना नहीं जा सकता। |
+
+Meta तक पहुँच न हो पाए, तो कोई संकेत नहीं दिखता और नंबर हमेशा की तरह चुना जाता है।
+
+जब टेम्प्लेट स्टेप के नंबर से नहीं भेजा जा सकता, तो स्टेप पर निशान लगता है:
+
+- **"…" is not approved on the WhatsApp account of …. Send from a number whose account has it, or choose Automatic.** आपके चुने नंबर के पास टेम्प्लेट नहीं है।
+- **"…" is not approved on the WhatsApp account of any of your numbers, so Meta would refuse every send. Create it on the account of the number you send from.**
+
+फिर भी कोई रन ऐसे भेजने तक पहुँचे, तो Meta को कुछ जाने से पहले ही स्टेप फ़ेल हो जाता है। एरर में टेम्प्लेट, भाषा और नंबर का नाम होता है, जैसे **Template '…' (en) is not approved on the WhatsApp account of …, the number this send uses, so nothing was sent. Send from the number whose account has the template.**
 
 ### देखें कि उन्होंने हाल में ऑर्डर किया या नहीं { #check-if-they-ordered-recently }
 
@@ -172,19 +194,21 @@ description: बना-बनाया एक्शन चुनें, हर �
 1. **Send to Zapier / Pabbly** चुनें।
 2. **Send to** के नीचे की लिस्ट पर क्लिक करें और कोई सेव किया हुआ टारगेट चुनें। लोड होते समय बॉक्स में **Loading…** लिखा दिखता है।
 3. नया टारगेट सेव करना हो, तो **Add target** पर क्लिक करें। **Add a Zapier / Pabbly target** विंडो खुलेगी।
-4. **Platform** में **ZAPIER** या **PABBLY** चुनें।
+4. **Platform** में **Zapier** या **Pabbly Connect** चुनें।
 5. **Name** में कोई नाम लिखें, जैसे `Zap: new lead`।
 6. **Webhook URL** में URL पेस्ट करें। वह `https://` से शुरू होना चाहिए। Zapier का URL `https://hooks.zapier.com/hooks/catch/…` जैसा दिखता है। Pabbly का URL `https://connect.pabbly.com/workflow/sendwebhookdata/…` जैसा दिखता है। सेव करने के बाद URL छिपा हुआ दिखता है। ध्यान रखें, जिसके पास भी यह URL होगा, वह आपके Zap को डेटा भेज सकता है।
 7. ज़रूरी नहीं: **Signing secret (optional)** में एक सीक्रेट लिखें। Ohanvi `X-Ohanvi-Signature` हेडर जोड़ देता है। यह बॉडी का HMAC-SHA256 होता है, जिसे आपका वर्कफ़्लो चेक कर सकता है।
 8. ज़रूरी नहीं: **Safe to send twice** तभी चालू करें जब आपका वर्कफ़्लो एक ही डेटा दोबारा आने पर उसे अनदेखा कर देता हो। तब फ़ेल हुई कॉल `Idempotency-Key` हेडर के साथ दोबारा भेजी जा सकती है।
 9. **Save target** पर क्लिक करें। फ़ेल होने पर मैसेज आता है: **The target was not saved**।
-10. स्टेप में वापस आकर **Data to send (JSON)** में डेटा JSON ऑब्जेक्ट की तरह लिखें। उदाहरण: `{ "email": "{{trigger.email}}" }`।
-11. ज़रूरी नहीं: **Extra headers (JSON, optional)** में हेडर लिखें। उदाहरण: `{ "X-Source": "ohanvi" }`।
-12. **If it answers with an error** में **Stop the flow** या **Carry on, and pass the status to the next steps** चुनें। डिफ़ॉल्ट **Stop the flow** है।
-13. **Wait at most (seconds)** में लिखें कि ज़्यादा से ज़्यादा कितनी देर इंतज़ार करना है। हिंट में `20` दिखता है।
-14. डेटा अभी भेजने के लिए **Test call** पर क्लिक करें। आपका Zap या वर्कफ़्लो सच में चल जाएगा। `{{…}}` वाली फ़ील्ड रन के बाहर नहीं भरतीं।
+10. स्टेप में वापस आकर, ज़रूरी नहीं: **Method** में **GET**, **POST**, **PUT**, **PATCH** या **DELETE** चुनें। डिफ़ॉल्ट **POST** है।
+11. **POST**, **PUT** या **PATCH** के लिए **Data to send (JSON)** में डेटा JSON ऑब्जेक्ट की तरह लिखें। उदाहरण: `{ "email": "{{trigger.email}}" }`। **GET** और **DELETE** कोई डेटा नहीं भेजते, इसलिए यह बॉक्स छिप जाता है।
+12. ज़रूरी नहीं: **URL parameters (JSON, optional)** में पैरामीटर JSON ऑब्जेक्ट की तरह लिखें। उदाहरण: `{ "page": "1" }`। ये सेव किए हुए URL के बाद जुड़ते हैं। लिस्ट देने पर नाम दोहराया जाता है: `{ "tag": ["a", "b"] }` से `?tag=a&tag=b` जाता है।
+13. ज़रूरी नहीं: **Extra headers (JSON, optional)** में हेडर लिखें। उदाहरण: `{ "X-Source": "ohanvi" }`।
+14. **If it answers with an error** में **Stop the flow** या **Carry on, and pass the status to the next steps** चुनें। डिफ़ॉल्ट **Stop the flow** है।
+15. **Wait at most (seconds)** में लिखें कि ज़्यादा से ज़्यादा कितनी देर इंतज़ार करना है। हिंट में `20` दिखता है।
+16. डेटा अभी भेजने के लिए **Test call** पर क्लिक करें। यह आपके चुने हुए मेथड और URL पैरामीटर के साथ जाती है। आपका Zap या वर्कफ़्लो सच में चल जाएगा। `{{…}}` वाली फ़ील्ड रन के बाहर नहीं भरतीं।
 
-Zapier और Pabbly डेटा मिलते ही एक रसीद के साथ जवाब दे देते हैं। यह Zap का नतीजा नहीं होता। आगे के स्टेप `{{N.statusCode}}` और `{{N.responseBody.…}}` पढ़ सकते हैं। फ़ेल हुई कॉल दोबारा नहीं भेजी जाती, जब तक आपने टारगेट को "दोबारा भेजने के लिए सुरक्षित" न चुना हो। टेस्ट कॉल के बाद आगे के स्टेप वे फ़ील्ड चुन सकते हैं जो उसमें वापस आई थीं।
+Zapier और Pabbly डेटा मिलते ही एक रसीद के साथ जवाब दे देते हैं। यह Zap का नतीजा नहीं होता। आगे के स्टेप `{{N.statusCode}}`, `{{N.responseBody.…}}` और `{{N.method}}` पढ़ सकते हैं। जो जवाब JSON न हो, वह `{{N.responseText}}` में होता है। फ़ेल हुई कॉल दोबारा नहीं भेजी जाती, जब तक आपने टारगेट को "दोबारा भेजने के लिए सुरक्षित" न चुना हो। टेस्ट कॉल के बाद आगे के स्टेप वे फ़ील्ड चुन सकते हैं जो उसमें वापस आई थीं।
 
 ### कनेक्टर ऐप इस्तेमाल करें { #use-a-connector-app }
 
@@ -240,9 +264,10 @@ Zapier और Pabbly डेटा मिलते ही एक रसीद क
 
 1. **Split into paths** स्टेप जोड़ें।
 2. **Add two paths** पर क्लिक करें। बाद में और रास्ते जोड़ने के लिए **Add a path** पर क्लिक करें।
-3. हर रास्ते का नियम ऊपर बताए तरीके से ही सेट करें।
-4. नियम ध्यान से पढ़ें। जिस पहले रास्ते का नियम मेल खाता है, रन उसी पर जाता है। इसलिए रास्तों को सबसे खास नियम से सबसे आम नियम के क्रम में रखें।
-5. **If nothing matches, take** में कोई रास्ता चुनें, या **nothing — end the run** चुनें।
+3. **Pick one path** रहने दें, या **Run every matching path** चुनें ताकि जिन रास्तों का नियम मेल खाए, वे सब एक साथ चलें। देखें [रन को कई रास्तों पर भेजें](../flows/build-automation-flow.md#send-the-run-down-several-paths)।
+4. हर रास्ते का नियम ऊपर बताए तरीके से ही सेट करें।
+5. नियम ध्यान से पढ़ें। **Pick one path** में जिस पहले रास्ते का नियम मेल खाता है, रन उसी पर जाता है। इसलिए रास्तों को सबसे खास नियम से सबसे आम नियम के क्रम में रखें।
+6. जो रिकॉर्ड किसी रास्ते से मेल न खाएँ, उनके लिए **Add a 'No match' path** पर क्लिक करें। यह रास्ता न हो, तो ऐसा रन Split पर खत्म हो जाता है।
 
 बिना रास्तों वाला स्टेप पब्लिश नहीं हो सकता। मैसेज आता है: **Add a path on the canvas first — a branch with no paths cannot publish.**
 
@@ -254,11 +279,16 @@ Zapier और Pabbly डेटा मिलते ही एक रसीद क
 | **Choose the approved template to send.** | कोई टेम्प्लेट नहीं चुना गया। | **Template** में एक टेम्प्लेट चुनें। |
 | **Meta only delivers approved templates outside the 24-hour window.** | चुना हुआ टेम्प्लेट **Approved** नहीं है। | Meta की मंज़ूरी का इंतज़ार करें, या दूसरा टेम्प्लेट चुनें। |
 | **Choose which language of … to send** | टेम्प्लेट एक से ज़्यादा भाषाओं में है। | **Language** में एक भाषा चुनें। |
+| **The saved language is gone — choose the approved one** | स्टेप में सेव की हुई भाषा Meta पर हटा दी गई। | **Language** में मंज़ूर भाषा चुनें। |
+| **"…" is not approved on the WhatsApp account of …** | **Send from** वाला नंबर यह टेम्प्लेट नहीं भेज सकता। | ऐसा नंबर चुनें जिसके अकाउंट पर टेम्प्लेट हो, या **Automatic** चुनें। |
+| **…is not approved on the WhatsApp account of any of your numbers…** | किसी भी कनेक्ट किए गए नंबर के अकाउंट पर टेम्प्लेट नहीं है। | जिस नंबर से भेजते हैं, उसके अकाउंट पर टेम्प्लेट बनाएँ, फिर टेम्प्लेट सिंक करें। |
+| **The template '…' is not approved by Meta yet, so this flow cannot send it. Wait for approval, then publish.** | टेम्प्लेट मंज़ूर नहीं है, इसलिए पब्लिश नहीं हुआ। | Meta की मंज़ूरी का इंतज़ार करें, या दूसरा टेम्प्लेट चुनें। |
 | **The template needs a value for {{1}}.** | कोई वेरिएबल खाली है। | हर **Variable** भरें। |
 | **Variable {{1}} is still the placeholder.** | बॉक्स में अब भी नमूने वाला टेक्स्ट है। | उसकी जगह असली वैल्यू लिखें या कोई फ़ील्ड चुनें। |
 | **This must be a JSON object: { … }** या **This is not valid JSON.** | डेटा या हेडर वाले बॉक्स में सही JSON नहीं है। | ब्रेसिज़, कोट्स और कॉमा देखें। |
 | **The target this step used was deleted. Choose another one.** | सेव किया हुआ टारगेट अब मौजूद नहीं है। | **Send to** में दूसरा टारगेट चुनें। |
 | **No targets yet.** | आपने अभी तक कोई Zapier या Pabbly टारगेट सेव नहीं किया है। | **Add target** पर क्लिक करें। |
+| **The URL parameter '…' must be a plain value or a list of them.** | किसी URL पैरामीटर में ऑब्जेक्ट या लिस्ट के अंदर लिस्ट है। | हर पैरामीटर में सादी वैल्यू या सादी वैल्यू की लिस्ट दें। |
 | **Not published to WhatsApp, so this step will be refused** | **Message it on WhatsApp** चुना है, पर फ़ॉर्म WhatsApp पर पब्लिश नहीं है। | फ़ॉर्म के मेन्यू से उसे WhatsApp पर पब्लिश करें। |
 | **No connections yet.** | कनेक्टर ऐप कनेक्ट नहीं है। | उसे **Integrations** → **Connectors** में कनेक्ट करें। |
 
@@ -269,3 +299,4 @@ Zapier और Pabbly डेटा मिलते ही एक रसीद क
 - [फ़्लो में Google Workspace के स्टेप इस्तेमाल करें](flow-google-workspace-steps.md)
 - [ऑटोमेशन फ़्लो बनाएँ](../flows/build-automation-flow.md)
 - [फ़्लो के लिए ऐप कनेक्ट करें](../flows/connect-apps-for-flows.md)
+- [टेम्प्लेट भेजें और बटन टैप का इंतज़ार करें](../flows/wait-for-a-button-tap.md)

@@ -5,7 +5,7 @@ description: Let staff see, create and finish their tasks on WhatsApp. Find the 
 
 # WhatsApp tasks
 
-WhatsApp tasks lets your staff work on the task board from WhatsApp. They get each new task as a message with buttons, type short commands to list or finish work, and send photos as proof. Every change lands on the same task board your office uses.
+WhatsApp tasks lets your staff work on the task board from WhatsApp. They get each new task as a message with buttons, type or say short commands to list or finish work, and send photos as proof. Every change lands on the same task board your office uses. The same number can take attendance, and your team can add its own words and commands.
 
 **Where to find it:** open **Tasks** in the sidebar, then click **WhatsApp tasks**. The page has the tabs **Today**, **Analytics**, **Recurring** and **Settings**.
 
@@ -15,8 +15,8 @@ WhatsApp tasks lets your staff work on the task board from WhatsApp. They get ea
 | --- | --- |
 | [Set up WhatsApp tasks](../set-up-whatsapp-tasks.md) | You are turning it on for your team, or changing the number staff write to. |
 | [Use task commands on WhatsApp](../use-whatsapp-task-commands.md) | You want to know what staff can type or tap, and what they get back. |
-| [Set your own command words](../set-your-own-command-words.md) | Your team wants its own words, for example in Hindi, for the built-in commands. |
-| [Reminders and the daily summary](../whatsapp-task-reminders-and-summary.md) | You want to know who is reminded, when, and what the daily summary holds. |
+| [Set your own command words](../set-your-own-command-words.md) | Your team wants its own words, for example in Hindi, or a new command that runs a flow. |
+| [Reminders and the daily summary](../whatsapp-task-reminders-and-summary.md) | You want to set the morning lists, reminders and the evening report. |
 
 ## Before you start
 

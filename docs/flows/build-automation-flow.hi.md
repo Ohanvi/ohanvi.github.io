@@ -76,13 +76,15 @@ Shiprocket जैसे किसी बाहरी ऐप में कोई 
 | **Save to CRM** | **COMMON** | CRM में कॉन्टैक्ट बनाता है या अपडेट करता है। |
 | **Action** | **All steps** → **Advanced** | एक एक्शन चलाता है। **This step will** में चुनें, जैसे **Send a WhatsApp template**, **Send a WhatsApp message**, **Create a CRM lead**, **Enrol in an email journey**, **Post to social**, Google Sheets या Calendar का एक्शन, या कोई कनेक्टर ऑपरेशन। |
 | **Continue only if…** | **All steps** → **Advanced** | कंडीशन पूरी न हो तो रन को रोक देता है। |
-| **Split into paths** | **All steps** → **Advanced** | रन को उस पहले रास्ते पर भेजता है जिसकी कंडीशन मेल खाती है। |
-| **For each** | **All steps** → **Advanced** | लिस्ट के हर आइटम के लिए अगले स्टेप दोहराता है। |
-| **Sub-flow** | **All steps** → **Advanced** | कोई दूसरा फ़्लो चलाता है, फिर आगे बढ़ता है। |
-| **Parallel** और **Join** | **All steps** → **Advanced** | कई रास्ते एक साथ चलाता है, फिर सबके पूरे होने का इंतज़ार करता है। |
+| **Split into paths** | **All steps** → **Advanced** | रन को उस पहले रास्ते पर भेजता है जिसकी कंडीशन मेल खाती है, या हर उस रास्ते पर जो मेल खाता है। |
+| **Repeat for each** | **All steps** → **Advanced** | लिस्ट के हर आइटम के लिए अगले स्टेप दोहराता है। |
+| **Run another flow** | **All steps** → **Advanced** | कोई दूसरा फ़्लो चलाता है, फिर आगे बढ़ता है। |
+| **Do several at once** और **Wait for every lane** | **All steps** → **Advanced** | कई रास्ते एक साथ चलाता है, फिर सबके पूरे होने का इंतज़ार करता है। |
 | Google Sheets, Calendar, Meet और Contacts के स्टेप | **All steps** | जैसे **Add a row** या **Create event**। |
 
 **Send a WhatsApp message** सिर्फ़ उन लोगों को जाता है जिन्होंने पिछले 24 घंटों में आपको मैसेज किया है। बाकी लोगों को भेजने के लिए **Send a WhatsApp template** इस्तेमाल करें।
+
+टेम्प्लेट भेजकर व्यक्ति के टैप किए बटन पर काम करना हो, तो देखें [टेम्प्लेट भेजें और बटन टैप का इंतज़ार करें](wait-for-a-button-tap.md)।
 
 ### कंडीशन जोड़ें { #add-a-condition }
 
@@ -93,7 +95,30 @@ Shiprocket जैसे किसी बाहरी ऐप में कोई 
 
 जो रन इस स्टेप पर रुक जाता है, वह **Filtered** बनकर ख़त्म होता है। यह सामान्य नतीजा है, फ़ेल होना नहीं।
 
-कई रास्ते चाहिए, तो **Split into paths** इस्तेमाल करें। **Add two paths** पर क्लिक करें, हर रास्ते का नियम सेट करें और **If nothing matches, take** चुनें।
+कई रास्ते चाहिए, तो **Split into paths** इस्तेमाल करें। अगला सेक्शन देखें।
+
+### रन को कई रास्तों पर भेजें { #send-the-run-down-several-paths }
+
+1. **Split into paths** स्टेप जोड़ें।
+2. **Paths** के नीचे **Add two paths** पर क्लिक करें। और रास्ते जोड़ने के लिए **Add a path** पर क्लिक करें।
+3. चुनें कि Split रास्ता कैसे चुनेगा:
+    - **Pick one path** — पहला रास्ता जिसकी कंडीशन मेल खाती है।
+    - **Run every matching path** — मेल खाने वाले सभी रास्ते एक साथ, हर एक अपने **Wait** के साथ।
+4. **PATH A**, **PATH B** वगैरह के नीचे **Add condition** पर क्लिक करें और हर रास्ते का नियम सेट करें।
+5. जो रिकॉर्ड किसी रास्ते से मेल न खाएँ, उनके लिए **Add a 'No match' path** पर क्लिक करें। **Run every matching path** में यह बटन **Add an 'Everything else' path** कहलाता है।
+
+| | **Pick one path** | **Run every matching path** |
+| --- | --- | --- |
+| कौन-से रास्ते चलते हैं | पहला रास्ता जिसकी कंडीशन मेल खाती है। | हर वह रास्ता जिसकी कंडीशन मेल खाती है, सब एक साथ। |
+| बिना कंडीशन वाला रास्ता | उस तक पहुँचने वाला हर रिकॉर्ड ले लेता है। उसके बाद के रास्ते कभी नहीं चलते। | हमेशा चलता है। उसके लेबल पर **Always** लिखा होता है। |
+| कोई रास्ता मेल नहीं खाता | **NO MATCH** रास्ता चलता है। वह न हो, तो रन Split पर खत्म हो जाता है। | **EVERYTHING ELSE** रास्ता चलता है। वह न हो, तो रन Split के बाद आगे बढ़ता है। |
+| कैनवस पर | **Split into 2 paths**, **Split into 3 paths** वगैरह। | **Split · every matching path**, और हर रास्ते की लाइन पर उसकी कंडीशन, **Always** या **Everything else**। |
+
+**Run every matching path** में पब्लिश के लिए Split में कम से कम दो रास्ते चाहिए। Split के बाद स्टेप हों, तो बिल्डर आपके लिए **Wait for every lane** स्टेप जोड़ देता है। उसके बाद के स्टेप तभी शुरू होते हैं जब हर रास्ता पूरा हो जाए।
+
+वापस **Pick one path** पर जाने से रास्ते और उनकी कंडीशन बनी रहती हैं। **Everything else** रास्ता **No match** रास्ता बन जाता है।
+
+किसी दूसरे रास्ते या लूप के अंदर के Split में, और टेम्प्लेट के बटन वाले रास्तों में, **Run every matching path** नहीं मिलता।
 
 ### ट्रिगर या पिछले स्टेप का डेटा इस्तेमाल करें { #use-data-from-the-trigger-or-an-earlier-step }
 
@@ -156,6 +181,9 @@ API key **Connect** → **Zapier** या **Connect** → **Pabbly** से म�
 | **'text' refers to step 3, which runs after this one.** | कोई फ़ील्ड ऐसे स्टेप का डेटा ले रही है जो अभी चला ही नहीं है। | किसी पहले वाले स्टेप की फ़ील्ड चुनें। |
 | **A scheduled flow needs a cron expression.** | **On a schedule** में कोई समय सेट नहीं है। | **Runs every day at** के बगल में दिए समय पर क्लिक करें, या cron एक्सप्रेशन लिखें। |
 | **An event flow needs the event it listens for.** | **When something happens here** में कोई इवेंट नहीं चुना गया। | **Which event** चुनें। |
+| **Path A has no condition, so it takes every record and the paths after it never run.** | **Pick one path** में बिना नियम वाला रास्ता बाकी रास्तों से पहले है। | उस रास्ते पर नियम जोड़ें, या बाकी सब पकड़ने के लिए **No match** रास्ता इस्तेमाल करें। |
+| **Path A has no condition, so it always runs and 'Everything else' never does.** | **Run every matching path** में बिना नियम वाला रास्ता हर बार चलता है। | उस रास्ते पर नियम जोड़ें, या **Everything else** रास्ता हटाएँ। |
+| **Steps come after these parallel paths, so add 'Wait for every lane' before them; without it they would start while the paths are still running.** | रास्तों के बाद स्टेप हैं, पर बीच में **Wait for every lane** नहीं है। | रास्तों के बाद **Wait for every lane** स्टेप जोड़ें। |
 | शेड्यूल किया हुआ फ़्लो कभी नहीं चलता | शेड्यूल तभी चलते हैं जब आपके वर्कस्पेस के लिए शेड्यूल स्कैनर चालू हो। | अपने एडमिन या सपोर्ट से इसे चेक करने को कहें। |
 
 ## संबंधित गाइड { #related }
@@ -164,4 +192,5 @@ API key **Connect** → **Zapier** या **Connect** → **Pabbly** से म�
 - [कोई ऐप कनेक्ट करें और उसे फ़्लो में इस्तेमाल करें](connect-apps-for-flows.md)
 - [फ़्लो से स्टोर के मैसेज ऑटोमेट करें](store-journeys.md)
 - [फ़्लो टेस्ट करें और फ़ेल रन ठीक करें](test-and-monitor-flows.md)
+- [टेम्प्लेट भेजें और बटन टैप का इंतज़ार करें](wait-for-a-button-tap.md)
 - [WhatsApp चैटबॉट फ़्लो बनाएँ](../create-whatsapp-flow.md)

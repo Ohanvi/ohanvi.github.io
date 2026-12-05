@@ -1,6 +1,6 @@
 ---
 title: Use WhatsApp task commands
-description: What staff can type or tap on WhatsApp to list, begin, finish, give and remind tasks, send photo proof and ask for documents.
+description: What staff can type, tap or say on WhatsApp to list, begin, finish, give and remind tasks, send photo proof and ask for documents.
 ---
 
 # Use WhatsApp task commands
@@ -19,19 +19,23 @@ Run your tasks from WhatsApp: list them, begin and finish them, give work to oth
 Ohanvi checks a message in this order and stops at the first match:
 
 1. A button you tapped, or a reply to a task card.
-2. A built-in command, such as `2 done` or `my tasks`.
-3. Your team's own words, such as `2 khatam`. See [Set your own command words](set-your-own-command-words.md).
-4. Anything else goes to the task assistant (AI), if AI is on for your team.
+2. An attendance word, such as `in` or `out`, if attendance on WhatsApp is on.
+3. A built-in command, such as `2 done` or `my tasks`.
+4. Your team's own words, such as `2 khatam`. See [Set your own command words](set-your-own-command-words.md).
+5. Your team's own commands, such as `tea break`. See [Make your own command](set-your-own-command-words.md#make-your-own-command).
+6. Anything else goes to the task assistant (AI), if AI is on for your team.
 
 Capital letters do not matter. A full stop or `!` at the end is ignored. A `?` at the end turns a change into a question, so `2 done?` does not finish the task.
 
-Send `help` (or `menu`, or `?`) at any time. The reply lists the commands, your team's own words and the buttons **My tasks** and **Today**.
+Your admin can remove a built-in word, for example when the team uses its own word instead. A removed word is no longer read as a command.
+
+Send `help` (or `menu`, or `?`) at any time. The reply lists the commands, your team's own words and the buttons **My tasks** and **Today**. Admins and managers also see their own commands under **Admins & managers:**.
 
 ## Steps
 
 ### See your tasks
 
-1. Send `my tasks`. The reply is **Task List for …:** with each open task numbered, its status and due time.
+1. Send `my tasks`. `tasks`, `task` and `my task` work the same. The reply is **Task List for …:** with each open task numbered, its status and due time.
 2. Read the line **Progress: …% (… Done)** and the footer **Reply *1 done* or *1 begin* to update a task.**
 
 Other lists:
@@ -49,7 +53,7 @@ The numbers belong to the last list you got. They work for 12 hours by default. 
 ### Update a task by its number
 
 1. Send `my tasks` to see the numbers.
-2. Send the number and a word, for example `2 done`.
+2. Send the number and a word, for example `2 done`. `task 2 done` works too.
 
 | Send | What happens |
 | --- | --- |
@@ -75,22 +79,35 @@ You can also swipe to reply to a card and type `done` or `begin`. That acts on t
 
 ### Add a task for yourself or a reminder
 
-1. Send `add my task call the supplier`. The task goes on your personal list.
+1. Send `add my task call the supplier`. `add task call the supplier` and `my task: call the supplier` work too. The task goes on your personal list.
 2. Send `remind me at 5 pm to call the client`. The reply is **Reminder Scheduled** with the time. The reminder arrives at that exact time.
 
 A reminder needs a time. Times like `5 pm`, `5:30 pm tomorrow`, `monday 11 am` and `kal shaam 5 baje` work. Each reply has a **Cancel** button if you change your mind.
+
+`add task for Ravi …` is not your own task. It goes to the task assistant, which gives it to Ravi.
 
 ### Give a task to someone
 
 1. Send `assign fix the printer to Rahul by 5 pm`. The time is optional.
 2. Read the reply **Task Created & Assigned** with **To**, **Task** and **Due**. Rahul gets the task card.
 
+The person can also come first: `assign task to Rahul to fix the printer by 5 pm`. Common misspellings, such as `asign`, work too.
+
 With AI on, you can write it as you would say it: `Rahul, fix the printer by 5 pm` or `Rahul ko printer theek karna hai kal tak`. Write `urgent` to mark it urgent.
 
 - For a due time, `by 5 pm today`, `by tomorrow 11 am` and `by EOD` work. A day with no hour means 6 PM that day.
 - If 2 people match the name, the reply asks you to send it again with the full name.
+- If no one on the staff list has that name, the message goes to the task assistant.
 - If your team turned on **Confirm before assigning**, you first get a draft with **Confirm**, **Edit** and **Cancel**. A draft more than a day old is dropped.
 - If your team allows only admins and managers to give tasks, you can still add tasks for yourself.
+
+### Send a voice note
+
+Hold the microphone and say what you would type, for example "Rahul, fix the printer by 5 pm". Ohanvi turns it into text and reads it like a typed message.
+
+- Your admin must keep **WhatsApp voice notes** on under **Settings → Features → AI**. See [Turn AI features on or off](../settings/turn-ai-features-on-or-off.md).
+- A sentence in your own words also needs AI on.
+- If the voice note could not be turned into text, the reply is **I couldn't hear that voice note. Please type it.**
 
 ### Change a task by chat (AI on)
 
@@ -123,22 +140,29 @@ Admins can use these for everyone. A manager can use them for the people below t
 | `team report` | Today's numbers per person. |
 | `pending team tasks` | Your team's open tasks. |
 | `completed team tasks` | Your team's finished tasks. |
+| `send task reminder` | Each person in your team gets their own list of open tasks. |
 | `@Ravi tasks` | One person's tasks. They are not messaged. |
 | `@Ravi 2 cancel` | Cancels task 2 on Ravi's list. |
 | `delete task 2 @Ravi` | Deletes task 2 on Ravi's list. It stays on the board under **Cancelled**. |
 | `projects` | All projects. |
 | `create project Website Redesign` | A new project. The reply gives its tag without spaces, `#WebsiteRedesign`. |
 
+After `send task reminder`, the reply is **Sent to … staff; … had no open tasks.** It works once an hour per team. A second try in the same hour gets **Already sent this hour. Try again next hour.**
+
+The `help` reply lists `assign … to … by …` under **Admins & managers:**. Staff can still give tasks while **Who can give tasks** is **Everyone**.
+
 If attendance on WhatsApp is on, attendance commands work too. See [Mark attendance on WhatsApp](../hr/whatsapp-attendance.md).
 
 ## When AI is off
 
-Commands, buttons, card replies and photos still work. Typed `assign … to … by …` and `remind me at … to …` still work. Any other sentence gets **AI is turned off for your team, so I understand only these commands:** followed by the list. Documents by chat and repeating tasks by chat need AI.
+Commands, buttons, card replies, punch words and photos still work. Typed `assign … to … by …` and `remind me at … to …` still work. Any other sentence gets **AI is off. Type one of these:** followed by the list. Admins get **AI is off for WhatsApp tasks. Turn it on in Settings → Features → AI → WhatsApp tasks and attendance.** instead. Documents by chat and repeating tasks by chat need AI.
+
+If AI is on but could not read a message, the reply is **I couldn't read that right now. Type one of these:** with the list.
 
 ## Messages from people not on the staff list
 
 - **Separate staff number:** someone not on the list gets **This WhatsApp number is for staff tasks only. Please contact us on our main number.** at most once a day. Your admin can change this text.
-- **Business number (Direct):** customers keep getting your chatbot. Tasks answers only people on the staff list.
+- **Business number:** customers keep getting your chatbot. Tasks answers only people on the staff list.
 
 ## Troubleshooting
 
@@ -148,8 +172,9 @@ Commands, buttons, card replies and photos still work. Typed `assign … to … 
 | **There is no task 5 in your last list.** | The number is not on your last list. | Send `my tasks` and use a number from it. |
 | **That task isn't yours.** | Only the assignee, the person who gave it, their manager or an admin can change a task. | Send `my tasks` and pick one of yours. |
 | **Send a photo of the work first** | Your team requires photo proof to finish. | Reply to the task card with a photo, with `done` as the caption. |
-| **I couldn't find *…* in the staff list.** | No one on the staff list has that name. | Check the spelling, or ask your admin to add the person. |
-| **Here only admins and managers give tasks to others** | Your team limits who can give tasks. | Add it as your own task, or ask your manager. |
+| **Only admins and managers can send task reminders to the team.** | You sent `send task reminder` without a team. | Ask your manager or an admin. |
+| **I couldn't hear that voice note. Please type it.** | The voice note was not turned into text. | Type the message, or ask your admin to check **WhatsApp voice notes**. |
+| A command that used to work is no longer understood | Your admin removed that word. | Send `help` to see your team's words. |
 
 ## Related
 

@@ -35,6 +35,7 @@ Enterprise gets the Pro rates. If your workspace has custom prices, they can dif
 
 - Storage is counted on each photo's original size. Web-size copies and thumbnails are not counted.
 - Every photo in your events counts: photos you upload, photos from Beam and photos guests add.
+- Photos kept in your own Google Drive [VERIFY: are they charged for Events storage? The **Storage** page says **No storage charge from Ohanvi**, but the daily storage measure counts every photo wherever it is kept]. See [Choose where Events files are stored](choose-where-files-are-stored.md).
 - Storage is billed every day: the GB you store × your rate ÷ the days in that month.
 - Ohanvi measures each day just after midnight, at 00:30 India time, for the day before. It counts the photos you had at the end of that day.
 - A photo is **active** for its first 90 days. The upload day is day 1. From day 91 it is **archive**, at the lower rate.
@@ -101,6 +102,7 @@ From the wedding photos' day 91, they are billed at the archive rate. Its 20 GB 
 | --- | --- |
 | **Events** → **Plan & usage** | Your rates, this month's storage and face recognition, the cost per day and the events that use the most storage. See [Read your Events plan and usage](plan-and-usage.md). |
 | **Events** list | Each event's photo count and size, for example **1,240 photos · 8.6 GB**. |
+| **Events** → **Storage** | Which files are on Ohanvi storage and which are in your own Google Drive. See [Choose where Events files are stored](choose-where-files-are-stored.md). |
 | **Current usage** | An **Events** group with **Events storage** and **Events face recognition**. See [Read your current usage](../billing/read-current-usage.md). |
 | **Credits** → **Statement** | One line for each photo, such as **Events face recognition (1 photo)**, and one line a day for each kind of storage, such as **Events storage, active (12.4 GB, 5 Nov)**. |
 | **Plans & Pricing** | An **Events** block with the rates on each plan card. See [Compare plans and pricing](../billing/plans-and-pricing.md). |
@@ -137,6 +139,7 @@ No. Only the photos in your events are charged.
 ## Related
 
 - [Read your Events plan and usage](plan-and-usage.md)
+- [Choose where Events files are stored](choose-where-files-are-stored.md)
 - [Upload and organise photos](upload-and-organise-photos.md)
 - [When credits run low or run out](../billing/low-or-empty-credits.md)
 - [Credits and billing in Ohanvi](../credits-and-billing.md)

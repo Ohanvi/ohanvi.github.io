@@ -62,6 +62,7 @@ Follow them in this order the first time.
 | [Change event settings](event-settings.md) | You change match strictness, release, WhatsApp messages and timing, guest uploads, downloads, watermark or selfie retention. |
 | [Make reels for guests](reels.md) | You want each guest to get a short video made from their photos. |
 | [Sell photos to guests](selling.md) | You want guests to pay for single photos or a whole-gallery unlock. |
+| [Choose where Events files are stored](choose-where-files-are-stored.md) | You want originals kept on Ohanvi storage or in your own Google Drive. |
 | [What guests see](what-guests-see.md) | You want to know the guest's steps, or answer a guest's question. |
 | [Events pricing and usage](pricing-and-usage.md) | You want to know what storage and face recognition cost on your plan. |
 | [Read your Events plan and usage](plan-and-usage.md) | You want to see this month's charges, or find the events that use the most storage. |

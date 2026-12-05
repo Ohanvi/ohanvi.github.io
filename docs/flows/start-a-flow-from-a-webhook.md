@@ -1,6 +1,6 @@
 ---
 title: Start a flow from a webhook
-description: Give a flow its own webhook URL so any app, form or Google Sheet button can start it, then capture a test call and use its fields in your steps.
+description: Give a flow its own webhook URL so any app, form or Google Sheet button can start it with JSON, form fields or CSV, then use its fields in your steps.
 ---
 
 # Start a flow from a webhook
@@ -21,6 +21,7 @@ Give a flow its own webhook URL. Any app, website form or Google Sheet button th
 | **POST** or **PUT** with a JSON body | Each JSON field as `{{trigger.<field>}}`, for example `{{trigger.order.id}}`. |
 | **POST** or **PUT** with form fields (`name=Asha&city=Pune`) | Each form field as `{{trigger.<field>}}`. A name sent twice becomes a list. |
 | **GET** with fields in the URL (`?name=Asha&city=Pune`) | Each URL field as `{{trigger.<field>}}`. |
+| **POST** or **PUT** with a CSV body (content type `text/csv`) | The rows as `{{trigger.rows}}`, one per line after the header. See [Send a CSV file](#send-a-csv-file). |
 
 Every call also carries details under `{{trigger._inbound.…}}`:
 
@@ -86,6 +87,38 @@ Each call to the webhook URL now starts one run. Calls to a flow that is not pub
 
 The script sends the selected row. Each column header becomes a field, for example `{{trigger.Phone}}` for a column headed `Phone`, plus `{{trigger.sheet}}` and `{{trigger.row}}`. The sheet shows the reply in a small pop-up, for example **Flow started.**
 
+### Send a CSV file
+
+A caller can send a whole CSV as the body, for example an export of orders. The flow gets one row per line and can loop over them.
+
+1. Make sure the first line of the CSV names the columns, for example `order_id,item,qty,phone`.
+2. Send the CSV text as the body with the content type `text/csv` or `application/csv`. Do not send it as a file upload. A file upload is refused with 415.
+3. If the columns are split by something other than a comma, add `?delimiter=` to the URL. Use `semicolon`, `tab`, `pipe`, or one character.
+
+    ```bash
+    curl -X POST "<Test URL>?delimiter=semicolon" -H "Content-Type: text/csv" \
+      --data-binary @orders.csv
+    ```
+
+4. Capture the call as a test call first, so your steps can pick the CSV fields. See "Capture a test call" above.
+5. Add a **For each** step. In **For each item in**, type `{{trigger.rows}}`.
+6. Inside the loop, read a cell by its header, for example `{{item.order_id}}` or `{{item.phone}}`.
+
+The flow gets these fields:
+
+| Field | What it holds |
+| --- | --- |
+| `{{trigger.rows}}` | The rows. Each row has one field per header. |
+| `{{trigger.headers}}` | The column names from the first line |
+| `{{trigger.count}}` | How many rows arrived |
+| `{{trigger.value}}` | The CSV text as it was sent |
+| `{{trigger.csvError}}` | Why the CSV could not be read. Empty when it was read. |
+
+Rows are read the same way as the **Parse CSV** step. Quoted cells can hold commas and line breaks. A header that repeats gets a number, such as `phone_2`. See [Parse CSV, build CSV and flatten JSON](parse-csv-build-csv-and-flatten-json.md).
+
+!!! warning "A bad CSV still starts the flow"
+    A CSV with more than 500 rows, or one that cannot be read, still starts a run. It then has `{{trigger.csvError}}` and no `{{trigger.rows}}`, so a loop over the rows fails. To stop such runs early, add a **Continue only if…** step with `{{trigger.csvError}}` **is empty**. Send larger files in parts of 500 rows or fewer.
+
 ### Stop duplicate runs
 
 Some apps send the same event twice when they retry.
@@ -113,7 +146,7 @@ The webhook URL answers each call with JSON that has a `message`, and on success
 | 200 | **Test call recorded for the flow builder. It did not start the flow.** | A call to the test URL. |
 | 404 | **Not found.** | The URL is wrong, was reset, or is switched off. |
 | 413 | **The body is larger than the 256 KB limit.** | The call sent too much data. |
-| 415 | **Send JSON, a form or URL fields; file uploads aren't supported yet.** | The call tried to upload a file. |
+| 415 | **Send JSON, a form or URL fields; file uploads aren't supported yet.** | The call tried to upload a file. Send a CSV as the body instead. |
 | 422 | A reason, for example that the flow is not published and active | The flow cannot take the call. |
 | 429 | **Too many calls. Retry in a moment.** | A limit was reached. Retry after a short wait. |
 
@@ -131,6 +164,9 @@ The panel reads **Using Zapier? Add the Ohanvi app’s “Start Ohanvi Flow” a
 | The caller gets **Not found.** | The URL is wrong, was reset, or **Accepting calls** is off. | Check the URL, turn **Accepting calls** on, or reset the link and send the new URL. |
 | The caller gets a 422 saying the flow is not published and active | The flow is a draft or turned off. | Click **Publish**, then check the toolbar switch reads **Active**. |
 | **Listening for a test call…** stops and no fields appear | No call reached the test URL within 5 minutes, or the call had no fields. | Check the app sends to the URL ending in `/test` with at least one field. Click **Listen for test event** again. |
+| A CSV run has `{{trigger.csvError}}` and no rows | The CSV has more than 500 rows, or a quote that is never closed. | Read `{{trigger.csvError}}` in the run. Fix the file, or send it in parts of 500 rows or fewer. |
+| A CSV arrives as one line of text in `{{trigger.value}}` with no rows | The call did not say the body is CSV. | Set the content type to `text/csv`. |
+| Every CSV row has one field holding the whole line | The columns are split by `;` or a tab, not a comma. | Add `?delimiter=semicolon` or `?delimiter=tab` to the URL. |
 | A link pasted in a chat started nothing | Link previews are ignored on purpose. | Call the URL from the app itself, or open it with `curl`. |
 | The caller gets **Too many calls. Retry in a moment.** | More than 60 calls a minute reached the URL, or the flow is busy. | Slow the caller down, or make it retry after a few seconds. |
 
@@ -138,6 +174,7 @@ The panel reads **Using Zapier? Add the Ohanvi app’s “Start Ohanvi Flow” a
 
 - [Build an automation flow](build-automation-flow.md)
 - [Test a step and pin sample data](test-a-step-and-pin-sample-data.md)
+- [Parse CSV, build CSV and flatten JSON](parse-csv-build-csv-and-flatten-json.md)
 - [Start a flow from an app event](start-a-flow-from-an-app-event.md)
 - [Connect Zapier](../settings/connect-zapier.md)
 - [Test a flow and fix failed runs](test-and-monitor-flows.md)

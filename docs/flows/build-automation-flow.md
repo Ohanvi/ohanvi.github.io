@@ -79,13 +79,15 @@ Steps that suit automations:
 | **Save to CRM** | **COMMON** | Creates or updates the contact in CRM. |
 | **Action** | **All steps** → **Advanced** | Runs one action. In **This step will**, choose, for example, **Send a WhatsApp template**, **Send a WhatsApp message**, **Create a CRM lead**, **Enrol in an email journey**, **Post to social**, a Google Sheets or Calendar action, or a connector operation. |
 | **Continue only if…** | **All steps** → **Advanced** | Stops the run unless a condition holds. |
-| **Split into paths** | **All steps** → **Advanced** | Sends the run down the first path whose condition matches. |
-| **For each** | **All steps** → **Advanced** | Repeats the next steps for each item in a list. |
-| **Sub-flow** | **All steps** → **Advanced** | Runs another flow, then continues. |
-| **Parallel** and **Join** | **All steps** → **Advanced** | Runs several paths at once, then waits for all of them. |
+| **Split into paths** | **All steps** → **Advanced** | Sends the run down the first path whose condition matches, or down every path that matches. |
+| **Repeat for each** | **All steps** → **Advanced** | Repeats the next steps for each item in a list. |
+| **Run another flow** | **All steps** → **Advanced** | Runs another flow, then continues. |
+| **Do several at once** and **Wait for every lane** | **All steps** → **Advanced** | Runs several paths at once, then waits for all of them. |
 | Google Sheets, Calendar, Meet and Contacts steps | **All steps** | For example **Add a row** or **Create event**. |
 
 **Send a WhatsApp message** only reaches people who messaged you in the last 24 hours. To reach anyone else, use **Send a WhatsApp template**.
+
+To send a template and act on the button the person taps, see [Send a template and wait for a button tap](wait-for-a-button-tap.md).
 
 ### Add a condition
 
@@ -96,7 +98,30 @@ Steps that suit automations:
 
 A run that stops at this step ends as **Filtered**. That is a normal result, not a failure.
 
-For several paths, use **Split into paths**. Click **Add two paths**, set a rule for each path, and choose **If nothing matches, take**.
+For several paths, use **Split into paths**. See the next section.
+
+### Send the run down several paths
+
+1. Add a **Split into paths** step.
+2. Under **Paths**, click **Add two paths**. To add more, click **Add a path**.
+3. Choose how the Split picks a path:
+    - **Pick one path** — the first whose condition matches.
+    - **Run every matching path** — all matching paths together, each with its own Waits.
+4. Under **PATH A**, **PATH B** and so on, click **Add condition** and set each path's rule.
+5. For records that match no path, click **Add a 'No match' path**. With **Run every matching path**, the button reads **Add an 'Everything else' path**.
+
+| | **Pick one path** | **Run every matching path** |
+| --- | --- | --- |
+| Which paths run | The first path whose condition matches. | Every path whose condition matches, at the same time. |
+| A path with no condition | Takes every record that reaches it. The paths after it never run. | Always runs. Its label reads **Always**. |
+| No path matches | The **NO MATCH** path runs. Without one, the run ends at the Split. | The **EVERYTHING ELSE** path runs. Without one, the run carries on after the Split. |
+| On the canvas | **Split into 2 paths**, **Split into 3 paths** and so on. | **Split · every matching path**, with each path's condition, **Always** or **Everything else** on its line. |
+
+With **Run every matching path**, a Split needs at least two paths to publish. When steps follow the Split, the builder adds a **Wait for every lane** step for you. The steps after it start only when every path has finished.
+
+Switching back to **Pick one path** keeps the paths and their conditions. The **Everything else** path becomes the **No match** path.
+
+**Run every matching path** is not offered for a Split inside another path or a loop, or for the paths of a template's buttons.
 
 ### Use data from the trigger or an earlier step
 
@@ -159,6 +184,9 @@ A step that blocks publishing is marked on the canvas. Select it to read why.
 | **'text' refers to step 3, which runs after this one.** | A field uses a step that has not run yet. | Pick a field from an earlier step. |
 | **A scheduled flow needs a cron expression.** | **On a schedule** has no time set. | Click the time beside **Runs every day at**, or type a cron expression. |
 | **An event flow needs the event it listens for.** | **When something happens here** has no event. | Choose **Which event**. |
+| **Path A has no condition, so it takes every record and the paths after it never run.** | With **Pick one path**, a path without a rule comes before others. | Add a rule to that path, or move the catch-all to a **No match** path. |
+| **Path A has no condition, so it always runs and 'Everything else' never does.** | With **Run every matching path**, a path without a rule runs every time. | Add a rule to that path, or remove the **Everything else** path. |
+| **Steps come after these parallel paths, so add 'Wait for every lane' before them; without it they would start while the paths are still running.** | Steps follow the paths with no **Wait for every lane** between them. | Add a **Wait for every lane** step after the paths. |
 | Scheduled flow never runs | Schedules fire only when the schedule scanner is on for your workspace. | Ask your admin or support to check it. |
 
 ## Related
@@ -167,4 +195,5 @@ A step that blocks publishing is marked on the canvas. Select it to read why.
 - [Connect an app and use it in a flow](connect-apps-for-flows.md)
 - [Automate store messages with flows](store-journeys.md)
 - [Test a flow and fix failed runs](test-and-monitor-flows.md)
+- [Send a template and wait for a button tap](wait-for-a-button-tap.md)
 - [Create a WhatsApp chatbot flow](../create-whatsapp-flow.md)

@@ -56,7 +56,7 @@ You can also type an app or action name straight into **Search steps**. Results 
 
 How the app connects depends on the app. The four ways are below.
 
-#### Connect a delivery partner (Shiprocket)
+#### Connect a delivery partner (Shiprocket or Blue Dart)
 
 1. The **Connect Shiprocket** window opens with three short instructions.
 2. Click **Open Shiprocket**. In Shiprocket, open **Settings → API → Configure** and create an API user.
@@ -64,6 +64,8 @@ How the app connects depends on the app. The four ways are below.
 4. Click **Connect**. The step picks up the new account.
 
 If no pickup location is set, the message asks you to add one under **Integrations → Delivery partners**.
+
+Blue Dart connects the same way in the **Connect Blue Dart** window. It asks for **Client ID (API key)**, **Client secret (API secret)**, **Login ID** and **Tracking licence key**. Blue Dart only tracks dockets you booked yourself, so it needs no pickup location. See [Track parcels with Blue Dart](track-parcels-with-blue-dart.md).
 
 #### Connect a sign-in app (OAuth)
 
@@ -133,3 +135,4 @@ A new action starts from its own defaults. Values you typed for the old action a
 - [Start a flow from an app event](start-a-flow-from-an-app-event.md)
 - [Choose what happens when a step fails](choose-what-happens-when-a-step-fails.md)
 - [Call any API of an app](call-any-api-of-an-app.md)
+- [Track parcels with Blue Dart](track-parcels-with-blue-dart.md)

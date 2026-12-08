@@ -127,6 +127,7 @@ Data already in Ohanvi, such as imported contacts and finished flow runs, stays 
 
 ## Related
 
+- [Use your own Google app to connect Gmail](use-your-own-google-app.md)
 - [Connect Google Search Console](connect-google-search-console.md)
 - [Connect Google Analytics](connect-google-analytics.md)
 - [Add Google Sheets, Calendar, Meet and Contacts steps to a flow](../whatsapp/flow-google-workspace-steps.md)

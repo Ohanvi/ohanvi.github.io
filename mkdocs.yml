@@ -637,6 +637,7 @@ nav:
           - Store connections: settings/connect-your-store.md
           - Accounting ERP (Tally): settings/connect-tally-accounting.md
           - Google Workspace: settings/connect-google-workspace.md
+          - Use your own Google app: settings/use-your-own-google-app.md
           - Google Search Console: settings/connect-google-search-console.md
           - Google Analytics: settings/connect-google-analytics.md
           - Zapier: settings/connect-zapier.md

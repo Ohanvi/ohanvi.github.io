@@ -286,6 +286,9 @@ plugins:
             'Wait for a button tap': 'बटन टैप का इंतज़ार करें'
             'Parse CSV and flatten JSON': 'CSV पढ़ें और JSON फ़्लैट करें'
             'Track parcels with Blue Dart': 'Blue Dart से पार्सल ट्रैक करें'
+            'Use Microsoft 365 apps': 'Microsoft 365 ऐप्स इस्तेमाल करें'
+            'Fill a Word template': 'Word टेम्पलेट भरें'
+            'Use your own Microsoft app': 'अपना Microsoft ऐप इस्तेमाल करें'
             'AI features': 'AI फ़ीचर'
             'Post a video': 'वीडियो पोस्ट करें'
             'WhatsApp tasks': 'WhatsApp पर टास्क'
@@ -478,6 +481,8 @@ nav:
       - Use Tasks and HR steps: flows/use-tasks-and-hr-steps-in-flows.md
       - Answer from a Google Sheet: flows/answer-from-a-google-sheet.md
       - Track parcels with Blue Dart: flows/track-parcels-with-blue-dart.md
+      - Use Microsoft 365 apps: flows/use-microsoft-365-apps-in-flows.md
+      - Fill a Word template: flows/fill-a-word-template.md
   - Social:
       - social/index.md
       - Set up:
@@ -638,6 +643,7 @@ nav:
           - Accounting ERP (Tally): settings/connect-tally-accounting.md
           - Google Workspace: settings/connect-google-workspace.md
           - Use your own Google app: settings/use-your-own-google-app.md
+          - Use your own Microsoft app: settings/use-your-own-microsoft-app.md
           - Google Search Console: settings/connect-google-search-console.md
           - Google Analytics: settings/connect-google-analytics.md
           - Zapier: settings/connect-zapier.md

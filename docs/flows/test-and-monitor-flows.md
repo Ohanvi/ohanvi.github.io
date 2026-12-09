@@ -49,9 +49,10 @@ Every **Run test** first asks what the event that starts the flow should carry. 
 
 For most flows, the window is **Test data for this run**. It lists each field of the trigger with a sample value.
 
-1. Change any value to see how the flow handles it.
-2. Click **Continue**.
-3. If the flow sends a message, **This test sends a real message** opens. It lists the steps that send and the number they go to. Click **Send it** to run the test, or **Cancel**.
+1. Change any value to see how the flow handles it. The values start from the trigger's **Sample data** when it has one.
+2. A field that holds a list or an object is shown as JSON. Edit it as JSON; a value that is not valid JSON is refused in the window.
+3. Click **Continue**.
+4. If the flow sends a message, **This test sends a real message** opens. It lists the steps that send and the number they go to. Click **Send it** to run the test, or **Cancel**.
 
 For a flow that starts from a WhatsApp message, the window is **Test this flow**. It reads **Pretend a staff member sent a message. Choose below whether its replies are sent.**
 
@@ -82,7 +83,7 @@ What each choice does to the steps:
 
 1. In the list, click the flow's row, then open the **Recent runs** tab.
 2. Read each run: its state, when it started, and how long it took. A red note under the run shows the error, for example **Step 2 failed:** followed by the reason.
-3. Click **View details** to see each step, its state and what it returned.
+3. Click **View details** to see each step, its state and what it returned. While the **Logs** panel is open in the builder, the history refreshes every 10 seconds on its own.
 4. Click **View output** to open the run in the **Latest output** tab.
 
 ### Read a step's output

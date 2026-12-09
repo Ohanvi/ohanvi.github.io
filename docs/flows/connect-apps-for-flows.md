@@ -56,6 +56,16 @@ Ohanvi opens only the spreadsheets and forms you choose for it with **Choose fro
 6. In **Who can build on this**, choose **Only me**, **Everyone in this organisation** or **A specific role**. For a role, type it in **Role**.
 7. Click **Connect**. The message **Connection saved.** appears and the connection is listed.
 
+### Connect a Microsoft 365 app
+
+OneDrive, Excel, Outlook, Teams and Word sign in with **your own Microsoft app**, so each company uses its own Client ID and secret. Ohanvi has no shared Microsoft app.
+
+1. In a flow step, pick a Microsoft app and click **Connect**. If your company has not set up its Microsoft app yet, the step asks for the Client ID, the secret and the directory. Only an admin can save them.
+2. Click **Connect account** and sign in with a Microsoft account. Excel and Teams need a work or school account. Teams also needs an admin to approve it for the company.
+3. If sign-in fails, the message names the cause, for example an expired secret or a missing admin approval.
+
+For the Microsoft side of the set-up, see [Use your own Microsoft app](../settings/use-your-own-microsoft-app.md). For what each app can do in a flow, see [Use Microsoft 365 apps in flows](use-microsoft-365-apps-in-flows.md).
+
 ### Sign in to an OAuth app
 
 1. On the connection's row, click **Connect account**. The app's consent screen opens in a new window.
@@ -126,4 +136,5 @@ Ohanvi checks some apps on a timer and hears from others at once. See [Start a f
 - [Start a flow from an app event](start-a-flow-from-an-app-event.md)
 - [Test a flow and fix failed runs](test-and-monitor-flows.md)
 - [Understand flows and the Flows list](flows-overview-and-list.md)
+- [Use Microsoft 365 apps in flows](use-microsoft-365-apps-in-flows.md)
 - [Choose your own or Ohanvi's managed services](../settings/choose-connectors.md)

@@ -47,8 +47,8 @@ File uploads are not supported. Link previews and crawlers, such as the bot that
 
     [SCREENSHOT: Webhook trigger panel with the Webhook URL, the red "Copy it now" note, Google Sheet button (Apps Script) and Test URL]
 
-!!! warning "The URL is shown only once"
-    The panel reads **Copy it now — for security it is shown only once. Reset link makes a new one (the old one stops working).** After you close the flow, the URL cannot be shown again. Anyone who has the URL can start the flow, so share it only with the app that needs it.
+!!! warning "Anyone with the URL can start the flow"
+    Share the URL only with the app that needs it. **Reset link** makes a new one, and the old one stops working.
 
 ### Capture a test call
 
@@ -68,6 +68,8 @@ A test call records the fields for your steps. It does not start the flow.
 The fields are now offered as `{{trigger.…}}` in every step. Values that look like secrets, such as a token or password, are stored as `••••••••`.
 
 If the test URL is no longer on screen, send the call to your webhook URL with `/test` added at the end.
+
+A call to the test URL also becomes the draft's **Sample data** on the trigger card, so you can pick its fields in later steps and see them when you run a test. A call to the live URL never changes it. If the flow has no draft, the call is recorded but nothing is pinned.
 
 ### Publish the flow
 

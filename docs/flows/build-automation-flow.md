@@ -80,7 +80,7 @@ Steps that suit automations:
 | **Action** | **All steps** → **Advanced** | Runs one action. In **This step will**, choose, for example, **Send a WhatsApp template**, **Send a WhatsApp message**, **Create a CRM lead**, **Enrol in an email journey**, **Post to social**, a Google Sheets or Calendar action, or a connector operation. |
 | **Continue only if…** | **All steps** → **Advanced** | Stops the run unless a condition holds. |
 | **Split into paths** | **All steps** → **Advanced** | Sends the run down the first path whose condition matches, or down every path that matches. |
-| **Repeat for each** | **All steps** → **Advanced** | Repeats the next steps for each item in a list. |
+| **Repeat for each** | **All steps** → **Advanced** | Repeats the next steps for each item in a list. A step inside it reads the current item as `{{item}}`. A **Split into paths** cannot go inside it. The builder says so when you try to add one, and publishing refuses it. |
 | **Run another flow** | **All steps** → **Advanced** | Runs another flow, then continues. |
 | **Do several at once** and **Wait for every lane** | **All steps** → **Advanced** | Runs several paths at once, then waits for all of them. |
 | Google Sheets, Calendar, Meet and Contacts steps | **All steps** | For example **Add a row** or **Create event**. |

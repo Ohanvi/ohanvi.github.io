@@ -77,7 +77,7 @@ Shiprocket जैसे किसी बाहरी ऐप में कोई 
 | **Action** | **All steps** → **Advanced** | एक एक्शन चलाता है। **This step will** में चुनें, जैसे **Send a WhatsApp template**, **Send a WhatsApp message**, **Create a CRM lead**, **Enrol in an email journey**, **Post to social**, Google Sheets या Calendar का एक्शन, या कोई कनेक्टर ऑपरेशन। |
 | **Continue only if…** | **All steps** → **Advanced** | कंडीशन पूरी न हो तो रन को रोक देता है। |
 | **Split into paths** | **All steps** → **Advanced** | रन को उस पहले रास्ते पर भेजता है जिसकी कंडीशन मेल खाती है, या हर उस रास्ते पर जो मेल खाता है। |
-| **Repeat for each** | **All steps** → **Advanced** | लिस्ट के हर आइटम के लिए अगले स्टेप दोहराता है। |
+| **Repeat for each** | **All steps** → **Advanced** | लिस्ट के हर आइटम के लिए अगले स्टेप दोहराता है। इसके अंदर का स्टेप मौजूदा आइटम को `{{item}}` के रूप में पढ़ता है। इसके अंदर **Split into paths** नहीं रखा जा सकता। जोड़ने की कोशिश करने पर बिल्डर यह बताता है, और पब्लिश करना इसे मना कर देता है। |
 | **Run another flow** | **All steps** → **Advanced** | कोई दूसरा फ़्लो चलाता है, फिर आगे बढ़ता है। |
 | **Do several at once** और **Wait for every lane** | **All steps** → **Advanced** | कई रास्ते एक साथ चलाता है, फिर सबके पूरे होने का इंतज़ार करता है। |
 | Google Sheets, Calendar, Meet और Contacts के स्टेप | **All steps** | जैसे **Add a row** या **Create event**। |

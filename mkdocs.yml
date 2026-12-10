@@ -357,6 +357,7 @@ nav:
           - Funnel: crm/read-the-funnel.md
           - Stages and fields: crm/set-up-stages-and-fields.md
           - Import leads and deals: crm/import-leads-and-deals.md
+          - Import leads from a Google Sheet: crm/import-leads-from-google-sheet.md
           - More screens:
               - Dashboard: crm/track-sales-performance.md
               - Accounts: crm/manage-accounts.md

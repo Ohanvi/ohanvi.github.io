@@ -20,6 +20,7 @@ description: Leads, deals and campaigns on your own stages, with bulk import and
 | **Funnel** | [Read the funnel and move leads on the board](../read-the-funnel.md) | You want to see where leads drop off. |
 | **Stages & fields** | [Set up stages and fields](../set-up-stages-and-fields.md) | You name your own stages and add the fields your team fills in. |
 | **Import** | [Import leads and deals](../import-leads-and-deals.md) | You bring many leads or deals in from a file. |
+| **Import** | [Import and sync leads from a Google Sheet](../import-leads-from-google-sheet.md) | Your leads live in a Google Sheet and you want CRM to follow it. |
 
 **Deals** and **Campaigns** open on **List**. Click **Board** to see the same records as columns, one per stage. **Stages & fields** is a button on each board. **Leads** shows each lead's phase track instead of a board.
 

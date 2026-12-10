@@ -77,7 +77,7 @@ Steps that suit automations:
 | --- | --- | --- |
 | **Wait** | **COMMON** | Pauses the flow. Set **Wait for** in minutes, hours or days. |
 | **Save to CRM** | **COMMON** | Creates or updates the contact in CRM. |
-| **Action** | **All steps** → **Advanced** | Runs one action. In **This step will**, choose, for example, **Send a WhatsApp template**, **Send a WhatsApp message**, **Create a CRM lead**, **Enrol in an email journey**, **Post to social**, a Google Sheets or Calendar action, or a connector operation. |
+| **Action** | **All steps** → **Advanced** | Runs one action. In **This step will**, choose, for example, **Send a WhatsApp template**, **Send a WhatsApp message**, **Create a CRM lead**, **Create or update a CRM lead**, **Enrol in an email journey**, **Post to social**, a Google Sheets or Calendar action, or a connector operation. |
 | **Continue only if…** | **All steps** → **Advanced** | Stops the run unless a condition holds. |
 | **Split into paths** | **All steps** → **Advanced** | Sends the run down the first path whose condition matches, or down every path that matches. |
 | **Repeat for each** | **All steps** → **Advanced** | Repeats the next steps for each item in a list. |

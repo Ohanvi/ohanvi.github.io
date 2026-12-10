@@ -90,4 +90,5 @@ To import the rows you fixed, upload the fixed file again. Rows already imported
 - [Move leads through your stages](move-leads-through-stages.md)
 - [Create and manage deals](manage-deals.md)
 - [Set up stages and fields](set-up-stages-and-fields.md)
+- [Import and sync leads from a Google Sheet](import-leads-from-google-sheet.md)
 - [Import and sync contacts](import-and-sync-contacts.md)

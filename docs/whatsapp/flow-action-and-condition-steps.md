@@ -26,7 +26,8 @@ Open **All steps** → **Advanced** → **Action**. In **This step will**, the l
 | **Check if they ordered recently** | Asks your store if this person ordered lately. | A connected store. |
 | **Start a chatbot conversation** | Opens one of your chatbots with this person. | A published chatbot. |
 | **Start the WhatsApp social assistant** | Messages you a template, then helps you draft a post. | An approved template. |
-| **Create a CRM lead** | Adds a lead to the CRM. | A first name. |
+| **Create a CRM lead** | Adds a lead to the CRM. | A first name or a full name. |
+| **Create or update a CRM lead** | Adds the lead, or updates the lead it already is. | A Lead ID or a phone. |
 | **Send a form** | Sends a form as a link or on WhatsApp. | A published form. |
 | **Enrol in an email journey** | Adds a person to an email journey. | A journey and an email address. |
 | **Post to social** | Creates a social post from a saved template. | A post template. |
@@ -133,8 +134,21 @@ The step messages you with the template. When you reply, the post-drafting chat 
 ### Create a CRM lead
 
 1. Choose **Create a CRM lead**.
-2. In **First name**, type the name. Required.
+2. In **First name**, type the name, or put the whole name in **Full name**. Ohanvi splits a full name into first and last.
 3. Fill in **Last name**, **Phone**, **Email** and **Company** if you have them.
+
+Each run adds a new lead, even for a person already in CRM. To update that lead instead, use **Create or update a CRM lead**.
+
+### Create or update a CRM lead
+
+1. Choose **Create or update a CRM lead**.
+2. Fill in **Lead ID** if your source has one, for example a sheet's lead number. It finds the same lead on every run.
+3. Fill in **Phone** or **Mobile**. Without a Lead ID, the phone finds the lead.
+4. Fill in the name and any of **Email**, **Company**, **Stage**, **Follow-up date**, **Remarks / description** and **City**.
+
+A value you fill in replaces the lead's value. A blank value never clears it. A converted lead is not changed. **Follow-up date** sets the lead's next planned call, written day first, like `12/01/2027 11:30`.
+
+Later steps read `{{N.outcome}}` (**CREATED**, **UPDATED**, **UNCHANGED** or **SKIPPED**), `{{N.leadId}}` and `{{N.note}}`, which says why a run was skipped. See [Import and sync leads from a Google Sheet](../crm/import-leads-from-google-sheet.md#how-rows-match-your-leads).
 
 ### Save the form to the CRM
 

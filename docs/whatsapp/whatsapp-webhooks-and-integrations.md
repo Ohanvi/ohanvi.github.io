@@ -129,7 +129,7 @@ To replace the URL, click **Create new URL**, then **Create new URL** again in t
 | **Connect a WhatsApp number first (WhatsApp → Configuration).** | No WhatsApp number is connected. | Connect your number, then open **BUSY** again. |
 | **BUSY has not called this URL yet.** | BUSY is not using the URL yet. | Check the values in BUSY's WhatsApp/SMS Configuration, then send an invoice from BUSY. |
 | BUSY says **Mobile Parameter name not found in specified API.** when you save the format | The URL does not contain the parameter names. | Add `&receiverMobileNo=&message=` to the end of the URL, with no spaces, then save. |
-| Nothing reaches **Recent activity** after an invoice | The URL was changed while pasting, or **Send SMS After Saving** is off for the series. | Paste the URL again instead of typing it. It must start with `https://app-server.ohanvi.com` and contain `/send?apiKey=`. Then check the series in **Voucher Series Configuration**. |
+| Nothing reaches **Recent activity** after an invoice | The URL was changed while pasting, or **Send SMS After Saving** is off for the series. | Paste the URL again instead of typing it. It must start with `https://developer-api.ohanvi.com` and contain `/send?apiKey=`. Then check the series in **Voucher Series Configuration**. |
 | BUSY shows **Service Not Running** or **Error starting SameSeries service** when it opens | A BUSY background service for its mobile app is not running. | Click **OK**. It does not affect WhatsApp messages. |
 | BUSY's **WhatsApp/SMS Configuration** screen says the feature needs an active subscription | Your BUSY License Subscription has ended. | Renew it in BUSY. The date shows in BUSY's title bar as **BLS upto**. |
 

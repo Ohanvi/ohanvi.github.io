@@ -74,7 +74,7 @@ Shiprocket जैसे किसी बाहरी ऐप में कोई 
 | --- | --- | --- |
 | **Wait** | **COMMON** | फ़्लो को कुछ देर रोकता है। **Wait for** में मिनट, घंटे या दिन सेट करें। |
 | **Save to CRM** | **COMMON** | CRM में कॉन्टैक्ट बनाता है या अपडेट करता है। |
-| **Action** | **All steps** → **Advanced** | एक एक्शन चलाता है। **This step will** में चुनें, जैसे **Send a WhatsApp template**, **Send a WhatsApp message**, **Create a CRM lead**, **Enrol in an email journey**, **Post to social**, Google Sheets या Calendar का एक्शन, या कोई कनेक्टर ऑपरेशन। |
+| **Action** | **All steps** → **Advanced** | एक एक्शन चलाता है। **This step will** में चुनें, जैसे **Send a WhatsApp template**, **Send a WhatsApp message**, **Create a CRM lead**, **Create or update a CRM lead**, **Enrol in an email journey**, **Post to social**, Google Sheets या Calendar का एक्शन, या कोई कनेक्टर ऑपरेशन। |
 | **Continue only if…** | **All steps** → **Advanced** | कंडीशन पूरी न हो तो रन को रोक देता है। |
 | **Split into paths** | **All steps** → **Advanced** | रन को उस पहले रास्ते पर भेजता है जिसकी कंडीशन मेल खाती है, या हर उस रास्ते पर जो मेल खाता है। |
 | **Repeat for each** | **All steps** → **Advanced** | लिस्ट के हर आइटम के लिए अगले स्टेप दोहराता है। |

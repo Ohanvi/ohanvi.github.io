@@ -36,7 +36,7 @@ Bring the leads in a Google Sheet into CRM and keep them up to date. At the end,
 
     [SCREENSHOT: Column mapping with each sheet header and its lead field dropdown]
 
-2. Pick from these fields: **First name**, **Last name**, **Full name**, **Phone**, **Mobile**, **Email**, **Company**, **Designation**, **Website**, **Industry**, **Stage**, **Rating**, **Address**, **City**, **State**, **Country**, **Pincode**, **Description** and **Lead ID**. Your own fields from **Stages & fields** are listed too.
+2. Pick from these fields: **First name**, **Last name**, **Full name**, **Phone**, **Mobile**, **Email**, **Company**, **Designation**, **Website**, **Industry**, **Stage**, **Rating**, **Address**, **City**, **State**, **Country**, **Pincode**, **Description**, **Follow-up date** and **Lead ID**. Your own fields from **Stages & fields** are listed too.
 3. Map a **Phone** or **Mobile** column, or a **Lead ID** column. A new row with neither a Lead ID nor a phone is skipped, so a later run cannot add it twice.
 
 ### Confirm consent and set the schedule
@@ -74,6 +74,7 @@ When a row matches a lead:
 - **Stage** must match a stage name or code on your board. An unknown stage, or a won stage, is reported in the summary and not applied. The rest of the row still imports.
 - If the sheet changes the phone of a **Lead ID**, the lead gets the new phone. If that new phone already belongs to another lead from the sheet, the row is skipped and named in the summary.
 - Two rows with different **Lead ID**s can share a phone, for example family members. Each becomes its own lead.
+- **Follow-up date** sets the lead's next planned call, the one under **Today's calls** and **Overdue** on the board, with its reminder. Write the day first: `12/01/2027`, `12 Jan 2027` or `12/01/2027 11:30`. A date without a time is due at 10:00. The same date on the next run adds nothing. A new date replaces the older follow-up.
 
 ## What else happens on import
 
@@ -86,6 +87,19 @@ When a row matches a lead:
 !!! warning "Import only people who agreed to be contacted"
     The consent box applies to every row, on every run. Add only people who agreed to hear from you to the sheet.
 
+## Add leads from a flow instead
+
+Use a flow when each new row should do more than add a lead, for example also send a WhatsApp welcome.
+
+1. Start the flow with **A row is added to a Google Sheet, or is due today**. See [Answer from a Google Sheet](../flows/answer-from-a-google-sheet.md).
+2. Add the **Create or update lead** step from the **CRM** group.
+3. Fill each field with a sheet column, for example **Phone** with `{{trigger.fields.phone}}`. Fill **Lead ID** or **Phone**: a row with neither is skipped.
+
+The step matches leads the same way as the import above. Later steps can read `{{N.outcome}}` (**CREATED**, **UPDATED**, **UNCHANGED** or **SKIPPED**) and `{{N.leadId}}`.
+
+!!! note "A flow sees new rows only"
+    The sheet trigger starts a flow once for each new row. A row edited later does not start it again. To carry edits into CRM, use the import above with **Keep in sync** on.
+
 ## Video walkthrough
 
 [VIDEO]
@@ -97,6 +111,7 @@ When a row matches a lead:
 | A lead did not update | The lead is converted, the cell was blank, or the stage did not match your board. | Converted leads are never changed. Fill the cell, or use a stage name from your board. |
 | A row was skipped | The row has no name, or a new row has neither a **Lead ID** nor a phone. | Add a name, and a phone or **Lead ID**, to the row. |
 | A row with a **Lead ID** was skipped | Its new phone already belongs to another lead from the sheet, or the **Lead ID** is longer than 1,000 characters. | Correct the phone or the **Lead ID** in the sheet. |
+| A follow-up date was not set | The date is not in a form Ohanvi reads. The summary names the row. | Write it day first, like `12/01/2027` or `12/01/2027 11:30`. |
 | The run stopped with an error about a field | A column is mapped to one of your own fields that no longer exists. | Add the field again in **Stages & fields**, or map that column to **Don't import**. |
 | The sheet is not in the Google file picker | The file is in another Google account. | Choose the Google account that can open the sheet. |
 | **Import now** cannot be clicked | The consent box is not ticked, or no column is mapped. | Tick the box after you check that everyone agreed, and map at least one column. |

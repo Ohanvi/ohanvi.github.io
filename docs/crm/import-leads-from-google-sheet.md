@@ -72,7 +72,7 @@ When a row matches a lead:
 - A blank cell never clears a value already in CRM.
 - A converted lead is never changed.
 - **Stage** must match a stage name or code on your board. An unknown stage, or a won stage, is reported in the summary and not applied. The rest of the row still imports.
-- If a **Lead ID** already belongs to a lead with a different phone, the row is skipped and named in the summary.
+- If the sheet changes the phone of a **Lead ID**, the lead gets the new phone. If that new phone already belongs to another lead from the sheet, the row is skipped and named in the summary.
 - Two rows with different **Lead ID**s can share a phone, for example family members. Each becomes its own lead.
 
 ## What else happens on import
@@ -96,7 +96,7 @@ When a row matches a lead:
 | --- | --- | --- |
 | A lead did not update | The lead is converted, the cell was blank, or the stage did not match your board. | Converted leads are never changed. Fill the cell, or use a stage name from your board. |
 | A row was skipped | The row has no name, or a new row has neither a **Lead ID** nor a phone. | Add a name, and a phone or **Lead ID**, to the row. |
-| A row with a **Lead ID** was skipped | The **Lead ID** belongs to a lead with a different phone. | Correct the **Lead ID** or the phone in the sheet. |
+| A row with a **Lead ID** was skipped | Its new phone already belongs to another lead from the sheet, or the **Lead ID** is longer than 1,000 characters. | Correct the phone or the **Lead ID** in the sheet. |
 | The run stopped with an error about a field | A column is mapped to one of your own fields that no longer exists. | Add the field again in **Stages & fields**, or map that column to **Don't import**. |
 | The sheet is not in the Google file picker | The file is in another Google account. | Choose the Google account that can open the sheet. |
 | **Import now** cannot be clicked | The consent box is not ticked, or no column is mapped. | Tick the box after you check that everyone agreed, and map at least one column. |

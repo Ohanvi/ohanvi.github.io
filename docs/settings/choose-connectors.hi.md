@@ -40,11 +40,23 @@ WhatsApp, AI और ईमेल के लिए आप तय कर सकत
 
 ### अपनी AI key इस्तेमाल करें { #use-your-own-ai-key }
 
-1. **AI** कार्ड पर **Connect your own AI key** पर क्लिक करें। **AI Connectors** पेज खुलता है।
-2. **Provider** में **Gemini**, **OpenAI** या **Anthropic** चुनें। **Credentials** में **API key** पेस्ट करें और एक **Model** चुनें। फिर **Test connection** पर क्लिक करें, और उसके बाद **Connect** पर।
-3. **Connectors** पर वापस जाएँ और **Refresh** पर क्लिक करें। कार्ड पर **Your key · connected** दिखता है।
+1. **Settings** खोलें, फिर **Integrations**, फिर **Your AI Key**। **Connect** पर क्लिक करें।
+2. **OpenAI**, **Gemini** या **Anthropic** चुनें। **API key** पेस्ट करें, **Model** चुनें, फिर **Test connection** और **Connect** पर क्लिक करें।
+3. कार्ड पर आपका provider **Connected** के साथ दिखता है और **4 features** की सूची खुल जाती है। हर switch शुरू में **बंद** होता है, इसलिए आपके चुनने तक कुछ भी आपकी key पर नहीं जाता।
+4. जो features आपकी key पर चलने चाहिए, उनके switch चालू करें:
 
-बाद में बदलाव करना हो, तो **Manage AI provider** पर क्लिक करें।
+| Switch | आपकी key पर क्या चलता है |
+| --- | --- |
+| **WhatsApp voice notes** | WhatsApp पर आए voice notes का text बनना। इसके लिए **OpenAI** या **Gemini** key चाहिए; **Anthropic** के साथ Ohanvi की key इस्तेमाल होती है। |
+| **WhatsApp tasks and attendance** | staff के खुले संदेश AI से पढ़ना। "2 done" या "in" जैसे छोटे commands में AI कभी नहीं लगता। |
+| **WhatsApp replies** | AI agent, smart replies और chatbot flows के AI steps, जो ग्राहकों को जवाब देते हैं। |
+| **Everything else** | Social posts, Google reviews, दूसरे AI agents, लिखने में मदद और images। |
+
+बंद switch वाला feature Ohanvi की key पर चलता है और आपके credits लगते हैं। चालू switch वाला feature आपकी key पर चलता है, और हर इस्तेमाल एक own-key AI message के रूप में बिल होता है। हर switch के नीचे एक पंक्ति बताती है कि वह किस key पर चल रहा है।
+
+अगर कोई feature **Settings › Features** में बंद है, तो उसकी पंक्ति धूसर दिखती है: इस सूची में चालू होने पर भी वह बिल्कुल नहीं चलता। अगर आपकी key काम करना बंद कर दे (balance नहीं, गलत key), तो ये features रुक जाते हैं और कारण बताते हैं। वे अपने आप Ohanvi की key पर नहीं जाते। Knowledge base search हमेशा Ohanvi के model से चलता है।
+
+key को बाद में जाँचने या बदलने के लिए उसी कार्ड पर **Test key**, **Change key** या **Disconnect** इस्तेमाल करें। Disconnect पहले पूछता है और आपके switches अगली बार के लिए रखता है।
 
 ### अपना ईमेल प्रोवाइडर इस्तेमाल करें { #use-your-own-email-provider }
 

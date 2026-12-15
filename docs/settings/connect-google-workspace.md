@@ -42,20 +42,18 @@ After you choose a file, flows and imports can use it at any hour, even when nob
 
 ### Open the Google Workspace screen
 
-1. Open **Connect** in the left rail, then select **Google Workspace** under **Connectors**.
-2. Read the cards. Each one shows its state, for example **Ready**, **Needs permission** or **Not connected**. **In flows** says what the service can do in a flow, for example **Add a row · Read rows · Create a spreadsheet** for Google Sheets.
+1. Open **Integrations** in the left rail, then select **Google Workspace** under **Connectors**.
+2. Use the filter pills (**All**, **Connected**, **Needs attention**) to see which services are ready or need action. Each card shows its state (**Ready**, **Needs permission**, **Reconnect needed**, or **Not connected**) and **In flows** says what the service can do in a flow.
 3. Read **Google accounts** at the bottom. It lists every Google account you connected.
 
 ### Connect a Google service
 
-1. On the card you need, click its button, for example **Connect Google Sheets**. To allow every service at once, click **Connect Google** at the top instead.
+1. On the card for the service you need, click its connect button, for example **Connect Google Sheets**.
 2. In the Google window, choose your Google account.
 3. Read the permissions Google lists and click **Continue**.
 4. Back in Ohanvi, the card reads **Ready** and the account is listed under **Google accounts**.
 
-To connect a second Google account, click **Add Google account** at the top.
-
-Google Analytics is not part of **Connect Google** or **Add Google account**. Google asks for it only from the **Google Analytics** card: click **Connect Google Analytics**, or **Grant Analytics access** when the account is already connected. See [Connect Google Analytics](connect-google-analytics.md).
+Each service connects on its own — to grant another service on the same account, click that service's card button (**Connect**, **Grant access**, or **Reconnect**). To add another Google account, click **Add Google account** beside **Google accounts**. Gmail connects directly from Gmail steps in flows and uses your own app in [Custom Auth](custom-auth.md).
 
 ### Choose a spreadsheet from Google Drive
 
@@ -127,6 +125,7 @@ Data already in Ohanvi, such as imported contacts and finished flow runs, stays 
 
 ## Related
 
+- [Custom Auth](custom-auth.md)
 - [Use your own Google app to connect Gmail](use-your-own-google-app.md)
 - [Connect Google Search Console](connect-google-search-console.md)
 - [Connect Google Analytics](connect-google-analytics.md)

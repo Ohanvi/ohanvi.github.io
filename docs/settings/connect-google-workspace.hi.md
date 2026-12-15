@@ -46,12 +46,12 @@ Ohanvi आपका पूरा Google Drive नहीं देख सकत�
 
 ### कोई Google सर्विस कनेक्ट करें { #connect-a-google-service }
 
-1. जो कार्ड आपको चाहिए, उसके बटन पर क्लिक करें, जैसे **Connect Google Sheets**। सारी सर्विस एक साथ चालू करनी हों, तो इसके बजाय ऊपर **Connect Google** पर क्लिक करें।
+1. जो कार्ड आपको चाहिए, उसके बटन पर क्लिक करें, जैसे **Connect Google Sheets**। हर सर्विस अपने कार्ड से अलग से कनेक्ट होती है।
 2. Google की विंडो में अपना Google अकाउंट चुनें।
 3. Google जो अनुमतियाँ दिखाए, उन्हें पढ़ें और **Continue** पर क्लिक करें।
 4. Ohanvi में वापस आने पर कार्ड पर **Ready** लिखा होगा और अकाउंट **Google accounts** में दिखेगा।
 
-दूसरा Google अकाउंट जोड़ने के लिए ऊपर **Add Google account** पर क्लिक करें।
+Gmail सीधे फ़्लो के Gmail स्टेप से कनेक्ट होता है और [Custom Auth](custom-auth.md) में आपके अपने Google ऐप का उपयोग करता है।
 
 ### Google Drive से स्प्रेडशीट चुनें { #choose-a-spreadsheet-from-google-drive }
 
@@ -123,6 +123,7 @@ Ohanvi आपका पूरा Google Drive नहीं देख सकत�
 
 ## संबंधित गाइड { #related }
 
+- [Custom Auth](custom-auth.md)
 - [अपने Google ऐप से Gmail कनेक्ट करें](use-your-own-google-app.md)
 - [Flow में Google Sheets, Calendar, Meet और Contacts के स्टेप जोड़ें](../whatsapp/flow-google-workspace-steps.md)
 - [कोई ऐप कनेक्ट करें और उसे Flow में इस्तेमाल करें](../flows/connect-apps-for-flows.md)

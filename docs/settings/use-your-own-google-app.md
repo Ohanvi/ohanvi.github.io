@@ -33,9 +33,10 @@ Before a flow can read your Gmail, Google needs to know that you allow it. You d
 
 A project is just a folder in Google where your app lives. It is free.
 
-1. In Ohanvi, open your flow and click the Google step, for example **A new email arrives in Gmail**.
-2. Click **Connect a new Google account**. The **Connect Google account** window opens.
-3. Click **Use your own Google app**. The window now shows an **Authorized redirect URI** and a short checklist. Keep this window open.
+You can set up your Google app either in **Integrations** → **Security** → **[Custom Auth](custom-auth.md)** before opening your flow, or directly from the Gmail flow step below.
+
+1. In Ohanvi, open your flow and click the Google step, for example **A new email arrives in Gmail** (or open **Integrations** → **Security** → **Custom Auth** → **Google** → **Set up**).
+2. In the flow step, click **Connect a new Google account**, then **Use your own Google app** (if you haven't already saved it in **Custom Auth**). The window shows an **Authorized redirect URI** and a short checklist. Keep this window open.
 4. Click **Open Google Cloud Credentials**. Google Cloud opens in a new tab.
 5. At the top of Google Cloud, click the project name, then click **New project**.
 6. In **Project name**, type `Ohanvi Gmail flow`, then click **Create**.
@@ -122,6 +123,7 @@ If your app is still in Testing mode, the connection stops after 7 days. To fix 
 
 ## Related
 
+- [Custom Auth](custom-auth.md)
 - [Connect Google Workspace](connect-google-workspace.md)
 - [Connect an app and use it in a flow](../flows/connect-apps-for-flows.md)
 - [Start a flow from an app event](../flows/start-a-flow-from-an-app-event.md)

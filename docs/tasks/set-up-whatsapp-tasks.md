@@ -26,13 +26,13 @@ Staff can reach Tasks in 2 ways. You pick one under **More settings → Number o
 The trade-off in plain terms:
 
 - **Separate number:** every message to it is read as a task command, so customers must not use it. The number must be set to **Automation flows only**. You publish the task flows once, and you can edit them like any other flow. Someone not on your staff list gets a short reply, at most once a day.
-- **Your business number:** customers and staff share the number. By default Tasks answers staff itself, using the login of the admin who turned it on. If that admin is switched off, replies stop until another admin clicks **Use my login**.
+- **Your business number:** customers and staff share the number. With **Staff messages through flows** off, Tasks answers staff itself, using the login of the admin who turned it on. If that admin is switched off, replies stop until another admin clicks **Use my login**. With it on, which is the default, flows answer, as in the next part.
 
 ### Let flows answer staff on your business number
 
 On your business number, you can have the same ready-made flows answer staff instead. Staff then get the same replies, and you can see and change every step in **Flows**. Your own commands also need this. See [Make your own command](set-your-own-command-words.md#make-your-own-command).
 
-1. Open **Settings → Features** and turn on **Staff messages through flows**. It is off for every team until you turn it on. See [Turn AI features on or off](../settings/turn-ai-features-on-or-off.md#open-features) for the **Features** page.
+1. Open **Settings → Features** and check that **Staff messages through flows** is on. It is on unless an administrator turned it off. See [Turn AI features on or off](../settings/turn-ai-features-on-or-off.md#open-features) for the **Features** page.
 2. Back in **WhatsApp tasks → Settings**, open **More settings → Number options** and click **Repair setup**. Ohanvi drafts the task flows for your business number.
 3. Open **Flows**, then review and publish each **WhatsApp tasks: …** flow.
 

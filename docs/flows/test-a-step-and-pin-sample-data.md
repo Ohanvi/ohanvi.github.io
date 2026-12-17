@@ -48,6 +48,11 @@ To change the sample by hand, click **Edit**. Change the JSON in **Edit sample e
 
 If you click **Cancel**, the step shows **Not run — nothing was sent.**
 
+If an earlier step has no sample yet, the step shows **Test step 2 · Get order first, so this step has data to work with.** (with the earlier step's number and name). For the trigger it reads **Get a sample event on the trigger first, so this step has data to work with.** Do that first, then test again.
+
+!!! note "Run test needs a published flow"
+    **Run test** in the **Logs** bar, in the **Test** tab and on a step runs the published version. On a draft, it shows **Publish first — Run test runs the published version.** After a run, a corner badge on each step shows the last run: a tick if it ran, a warning if it failed. A step that failed once and then passed on a retry shows the tick.
+
 !!! warning "A test does real work"
     Testing an action such as **Create an order** creates a real order in the app. Use a test account or test data.
 

@@ -125,6 +125,7 @@ Gmail सीधे फ़्लो के Gmail स्टेप से कने
 
 - [Custom Auth](custom-auth.md)
 - [अपने Google ऐप से Gmail कनेक्ट करें](use-your-own-google-app.md)
+- [अपने Microsoft ऐप से OneDrive, Excel, Outlook, Teams और Word कनेक्ट करें](use-your-own-microsoft-app.md)
 - [Flow में Google Sheets, Calendar, Meet और Contacts के स्टेप जोड़ें](../whatsapp/flow-google-workspace-steps.md)
 - [कोई ऐप कनेक्ट करें और उसे Flow में इस्तेमाल करें](../flows/connect-apps-for-flows.md)
 - [Flow टेम्प्लेट इस्तेमाल करें](../flows/use-flow-templates.md)

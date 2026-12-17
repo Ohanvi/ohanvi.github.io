@@ -29,7 +29,7 @@ Capital letters do not matter. A full stop or `!` at the end is ignored. A `?` a
 
 Your admin can remove a built-in word, for example when the team uses its own word instead. A removed word is no longer read as a command.
 
-Send `help` (or `menu`, or `?`) at any time. The reply lists the commands, your team's own words and the buttons **My tasks** and **Today**. Admins and managers also see their own commands under **Admins & managers:**.
+Send `help` (or `menu`, or `?`) at any time. The reply lists the commands in groups, such as **See your tasks**, **Update a task** and **Add new**, then your team's own words and the buttons **My tasks** and **Today**. Admins and managers also see their own commands under **Admins & managers**, with the projects and team attendance commands.
 
 ## Steps
 
@@ -98,6 +98,8 @@ With AI on, you can write it as you would say it: `Rahul, fix the printer by 5 p
 - For a due time, `by 5 pm today`, `by tomorrow 11 am` and `by EOD` work. A day with no hour means 6 PM that day.
 - If 2 people match the name, the reply asks you to send it again with the full name.
 - If no one on the staff list has that name, the message goes to the task assistant.
+- A small spelling mistake in the name still finds the person when you give a task, for example `prnv` for Pranav or `Sunta` for Sunita. The name must start with the same letter and have at least 3 letters. In a typed command, the name must match exactly.
+- Work with no name gets **Who should do …?** with an example to send again, for example `assign Send the invoice to Name`. A name with no work gets **What should … do?**. For yourself, **What is the task?** shows `add my task Call the supplier`. A reminder with nothing to remind about gets **What should I remind you about?**.
 - If your team turned on **Confirm before assigning**, you first get a draft with **Confirm**, **Edit** and **Cancel**. A draft more than a day old is dropped.
 - If your team allows only admins and managers to give tasks, you can still add tasks for yourself.
 
@@ -131,6 +133,10 @@ Send the document's name, for example `send the GST certificate` or `GST certifi
 
 Send `every Monday stock check` or `har Monday stock check`. The reply confirms the schedule and the first date. To end it, say `turn off` with its name, for example `turn off Monday stock check`. Your admin can also manage these in the **Recurring** tab.
 
+### Talk to the assistant (AI on)
+
+Say hello, or ask for today's date, for example `hi` or `aaj kya date hai`. The assistant answers in one short line, with the usual help buttons. A message that is not about tasks gets **I can only help with tasks. Type one of these:** followed by the commands you may use.
+
 ## Commands for admins and managers
 
 Admins can use these for everyone. A manager can use them for the people below them in HR.
@@ -141,6 +147,7 @@ Admins can use these for everyone. A manager can use them for the people below t
 | `pending team tasks` | Your team's open tasks. |
 | `completed team tasks` | Your team's finished tasks. |
 | `send task reminder` | Each person in your team gets their own list of open tasks. |
+| `send Asha task reminder` | Only Asha gets her list of open tasks. |
 | `@Ravi tasks` | One person's tasks. They are not messaged. |
 | `@Ravi 2 cancel` | Cancels task 2 on Ravi's list. |
 | `delete task 2 @Ravi` | Deletes task 2 on Ravi's list. It stays on the board under **Cancelled**. |
@@ -148,6 +155,12 @@ Admins can use these for everyone. A manager can use them for the people below t
 | `create project Website Redesign` | A new project. The reply gives its tag without spaces, `#WebsiteRedesign`. |
 
 After `send task reminder`, the reply is **Sent to … staff; … had no open tasks.** It works once an hour per team. A second try in the same hour gets **Already sent this hour. Try again next hour.**
+
+To send one person's list, write the name after `send`. These work the same way: `send Asha pending tasks`, `send pending tasks to Asha`, `send task reminder to Asha` and `Asha ko pending tasks bhejo`. Writing `send all pending tasks to all staff` or `send all task reminders` sends to the whole team. The reply to one person is **Sent Asha their open tasks: 3.** Each person can be sent their list once an hour.
+
+- You can send only to people in your own team. Others get **You can send reminders only to your own team.**
+- A person with no open tasks gets nothing. The reply is **Asha has no open tasks.** It does not use up the hour.
+- `send reminder to Asha` can also mean a new reminder for Asha, so an unknown name there goes to the task assistant.
 
 The `help` reply lists `assign … to … by …` under **Admins & managers:**. Staff can still give tasks while **Who can give tasks** is **Everyone**.
 

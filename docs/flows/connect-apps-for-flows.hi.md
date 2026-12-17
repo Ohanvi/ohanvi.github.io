@@ -56,6 +56,16 @@ Ohanvi सिर्फ़ वही स्प्रेडशीट और फ़
 6. **Who can build on this** में **Only me**, **Everyone in this organisation** या **A specific role** चुनें। रोल चुना हो, तो उसका नाम **Role** में लिखें।
 7. **Connect** पर क्लिक करें। **Connection saved.** मैसेज आता है और कनेक्शन लिस्ट में दिखने लगता है।
 
+### Microsoft 365 ऐप कनेक्ट करें { #connect-a-microsoft-365-app }
+
+OneDrive, Excel, Outlook, Teams और Word **आपके अपने Microsoft ऐप** से साइन इन करते हैं, इसलिए हर कंपनी अपना Client ID और secret इस्तेमाल करती है। Ohanvi का कोई साझा Microsoft ऐप नहीं है।
+
+1. फ़्लो स्टेप में कोई Microsoft ऐप चुनें और **Connect** पर क्लिक करें। अगर आपकी कंपनी ने अपना Microsoft ऐप अभी सेट अप नहीं किया है, तो स्टेप Client ID, secret और directory माँगता है। इन्हें सिर्फ़ एडमिन सेव कर सकता है।
+2. **Connect account** पर क्लिक करें और किसी Microsoft अकाउंट से साइन इन करें। Excel और Teams के लिए ऑफ़िस या स्कूल का अकाउंट चाहिए। Teams के लिए कंपनी की ओर से एडमिन की मंज़ूरी भी चाहिए।
+3. साइन-इन फ़ेल हो, तो संदेश कारण बताता है, जैसे secret की समय-सीमा ख़त्म होना या एडमिन की मंज़ूरी न मिलना।
+
+Microsoft की तरफ़ का सेट-अप देखने के लिए [अपने Microsoft ऐप से OneDrive, Excel, Outlook, Teams और Word कनेक्ट करें](../settings/use-your-own-microsoft-app.md) देखें। हर ऐप फ़्लो में क्या कर सकता है, यह जानने के लिए [फ़्लो में Microsoft 365 ऐप इस्तेमाल करें](use-microsoft-365-apps-in-flows.md) देखें।
+
 ### OAuth ऐप में साइन इन करें { #sign-in-to-an-oauth-app }
 
 1. कनेक्शन की रो में **Connect account** पर क्लिक करें। ऐप की मंज़ूरी वाली स्क्रीन नई विंडो में खुलती है।
@@ -126,4 +136,5 @@ Ohanvi कुछ ऐप को तय समय पर चेक करता �
 - [किसी ऐप के इवेंट से फ़्लो शुरू करें](start-a-flow-from-an-app-event.md)
 - [फ़्लो टेस्ट करें और फ़ेल हुए रन ठीक करें](test-and-monitor-flows.md)
 - [फ़्लो और फ़्लो की लिस्ट को समझें](flows-overview-and-list.md)
+- [फ़्लो में Microsoft 365 ऐप इस्तेमाल करें](use-microsoft-365-apps-in-flows.md)
 - [अपनी या Ohanvi की मैनेज की हुई सेवाएँ चुनें](../settings/choose-connectors.md)

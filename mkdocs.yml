@@ -291,6 +291,9 @@ plugins:
             'Read a PDF': 'फ़्लो में PDF पढ़ें'
             'Send mail bills on WhatsApp': 'मेल के बिल WhatsApp पर भेजें'
             'Send Drive files on WhatsApp': 'Drive की फ़ाइलें WhatsApp पर भेजें'
+            'Use Microsoft 365 apps': 'Microsoft 365 ऐप्स इस्तेमाल करें'
+            'Fill a Word template': 'Word टेम्पलेट भरें'
+            'Use your own Microsoft app': 'अपना Microsoft ऐप इस्तेमाल करें'
             'AI features': 'AI फ़ीचर'
             'Post a video': 'वीडियो पोस्ट करें'
             'WhatsApp tasks': 'WhatsApp पर टास्क'
@@ -489,6 +492,8 @@ nav:
       - Read a PDF: flows/read-a-pdf.md
       - Send mail bills on WhatsApp: flows/send-gmail-bills-on-whatsapp.md
       - Send Drive files on WhatsApp: flows/send-drive-files-on-whatsapp.md
+      - Use Microsoft 365 apps: flows/use-microsoft-365-apps-in-flows.md
+      - Fill a Word template: flows/fill-a-word-template.md
   - Social:
       - social/index.md
       - Set up:
@@ -650,6 +655,7 @@ nav:
           - Google Workspace: settings/connect-google-workspace.md
           - Custom Auth: settings/custom-auth.md
           - Use your own Google app: settings/use-your-own-google-app.md
+          - Use your own Microsoft app: settings/use-your-own-microsoft-app.md
           - Google Search Console: settings/connect-google-search-console.md
           - Google Analytics: settings/connect-google-analytics.md
           - Zapier: settings/connect-zapier.md

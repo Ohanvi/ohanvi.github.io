@@ -35,7 +35,7 @@ Use **Custom API call** to reach an app endpoint that has no ready-made action, 
 7. Click **+3 more fields** to show the optional fields:
     - **Query parameters** — a JSON object, for example `{ "limit": 10 }`.
     - **Headers** — a JSON object of extra headers. Sign-in headers are added for you.
-    - **Body** — the JSON to send with **POST**, **PUT** or **PATCH**.
+    - **Body** — the JSON to send with **POST**, **PUT** or **PATCH**. A `{{…}}` value inside a quoted text is written safely, so quotes and line breaks in it do not break the JSON. A value that holds a list or an object, for example `"items": {{trigger.items}}`, is sent as real JSON.
 8. Read the note under the form, for example **Signed with this account. The path stays on Canva's own address.**
 9. Under **3 · Test**, click **Test this step** to check the call. Then click **Save** and **Publish**.
 

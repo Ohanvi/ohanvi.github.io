@@ -22,7 +22,8 @@ Open **WhatsApp** in the left rail, then select **Ads Manager** → **Setup**. T
 | **Connect your FB account** | Step 1. Shows **DONE** or **PENDING**. |
 | **Select your Ad Page** | Step 2. Shows **DONE** or **PENDING**. |
 | **Link WhatsApp number** | Step 3. Shows **DONE** or **PENDING**. |
-| **Setup complete** | Appears when all 3 steps are **DONE**. |
+| **Choose your ad account** | Step 4. Shows **DONE** or **PENDING**. |
+| **Setup complete** | Appears when all 4 steps are **DONE**. |
 | **How to run ads — step by step** | A short guide you open with **Show steps** and close with **Hide**. |
 
 ## Steps
@@ -149,7 +150,7 @@ Ad analytics and ad launching stop until you connect again. Your Page, terms acc
 |-------|-------|-----|
 | **Please select OPT-IN to all for Business and Page to proceed.** | On Meta's screen, not every Business and Page was opted in. | Click **Continue with Facebook** again. Choose **Opt in to all current and future** for both. |
 | **Facebook closed without connecting.** | The Facebook window was closed, or Meta showed **Invalid Scopes**. | Click **Continue with Facebook** again. If **Invalid Scopes** shows, click **Use the Business login**. |
-| **Facebook is connected, but ads access is still pending** | The login did not include permission to manage ads. | Your Page and WhatsApp steps still work. Ad creation turns on when Meta approves the permission. |
+| **Facebook is connected, but ads access is still pending** | The login did not include permission to manage ads. | Your Page and WhatsApp steps still work. Ad creation turns on when Meta approves the permission. Connecting again does not change this, so leave the connection as it is. |
 | **Facebook login could not start. Reload the page and try again.** | The login did not open in the browser. | Reload the page and click **Continue with Facebook**. |
 | **Enter the code Meta sent to your WhatsApp.** | **Verify** was clicked with an empty code field. | Type the code from WhatsApp, or click **Resend**. |
 | The Page list is empty, or a Page is greyed out with **no WhatsApp number**. | Meta has not given Page access, or the Page has no linked number. | Click **Re-approve permissions on Facebook**. Then link the number for that Page. |

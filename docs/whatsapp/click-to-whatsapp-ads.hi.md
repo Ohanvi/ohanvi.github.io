@@ -94,7 +94,7 @@ Meta विज्ञापन को जाँचता है, आमतौर 
 
     ![तारीखों की रेंज, स्टेटस फ़िल्टर और Number of Leads, Click-Through Rate, Cost Per Lead और Total Spend टाइल वाला Ads Manager](../assets/screenshots/whatsapp-ads-1-manager.png)
 2. विज्ञापन से किसने आपको मैसेज किया, यह देखने के लिए **Leads** खोलें। नाम, फ़ोन या विज्ञापन से सर्च करें, या **Download Report** पर क्लिक करें।
-3. उन्हें **Inbox** से जवाब दें, बिल्कुल किसी भी दूसरी चैट की तरह।
+3. उन्हें **Inbox** से जवाब दें, बिल्कुल किसी भी दूसरी चैट की तरह। AI से जवाब दिलवाना हो, तो देखें [विज्ञापन से आए ग्राहकों को AI से जवाब दें](answer-ad-leads-with-ai.md)।
 
 ## वीडियो वॉकथ्रू { #video-walkthrough }
 

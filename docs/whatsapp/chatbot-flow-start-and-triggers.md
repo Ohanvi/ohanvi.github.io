@@ -105,8 +105,8 @@ An intent sends the customer to a step when the message matches a phrase. The bo
     - **Let the AI answer**
 5. In **After how many tries**, type a number, for example `3`.
 
-!!! note "Some trigger settings may not be live yet"
-    [VERIFY: whether intents, session timeout and the not-understood reply already run in live chats. The builder stores them with the flow.]
+!!! note "After the session timeout"
+    The next message starts fresh. If it matches a keyword, that flow starts. If not, the number's AI agent answers when **Who answers incoming messages** is set to **AI replies**. See [Answer ad leads with AI](answer-ad-leads-with-ai.md#what-happens-in-special-cases).
 
 ### Save and test
 

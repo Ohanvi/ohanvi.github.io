@@ -111,6 +111,7 @@ plugins:
             'Read a campaign report': 'कैंपेन रिपोर्ट पढ़ें'
             'Ads Manager': 'Ads Manager'
             'Run Click-to-WhatsApp ads': 'Click-to-WhatsApp विज्ञापन चलाएँ'
+            'Answer ad leads with AI': 'विज्ञापन से आए ग्राहकों को AI से जवाब दें'
             'Set up Ads Manager': 'Ads Manager सेट करें'
             'Create an ad': 'विज्ञापन बनाएँ'
             'Manage your ads': 'अपने विज्ञापन मैनेज करें'
@@ -408,6 +409,7 @@ nav:
       - Ads Manager:
           - whatsapp/ads-manager/index.md
           - Run Click-to-WhatsApp ads: whatsapp/click-to-whatsapp-ads.md
+          - Answer ad leads with AI: whatsapp/answer-ad-leads-with-ai.md
           - Set up Ads Manager: whatsapp/ads-manager/set-up-ads-manager.md
           - Create an ad: whatsapp/ads-manager/create-an-ad.md
           - Manage your ads: whatsapp/ads-manager/manage-your-ads.md

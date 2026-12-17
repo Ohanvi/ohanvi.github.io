@@ -22,7 +22,8 @@ description: Facebook कनेक्ट करें, अपना Page और 
 | **Connect your FB account** | स्टेप 1। यहाँ **DONE** या **PENDING** दिखता है। |
 | **Select your Ad Page** | स्टेप 2। यहाँ **DONE** या **PENDING** दिखता है। |
 | **Link WhatsApp number** | स्टेप 3। यहाँ **DONE** या **PENDING** दिखता है। |
-| **Setup complete** | तीनों स्टेप **DONE** होने पर दिखता है। |
+| **Choose your ad account** | स्टेप 4। यहाँ **DONE** या **PENDING** दिखता है। |
+| **Setup complete** | चारों स्टेप **DONE** होने पर दिखता है। |
 | **How to run ads — step by step** | एक छोटी गाइड। इसे **Show steps** से खोलें और **Hide** से बंद करें। |
 
 ## स्टेप { #steps }
@@ -149,7 +150,7 @@ Click to WhatsApp विज्ञापन इन शर्तों के ब�
 |-------|-------|-----|
 | **Please select OPT-IN to all for Business and Page to proceed.** | Meta की स्क्रीन पर हर Business और Page को ऑप्ट-इन नहीं किया गया था। | **Continue with Facebook** पर फिर से क्लिक करें। दोनों के लिए **Opt in to all current and future** चुनें। |
 | **Facebook closed without connecting.** | Facebook की विंडो बंद हो गई, या Meta ने **Invalid Scopes** दिखाया। | **Continue with Facebook** पर फिर से क्लिक करें। **Invalid Scopes** दिखे तो **Use the Business login** पर क्लिक करें। |
-| **Facebook is connected, but ads access is still pending** | लॉगिन में विज्ञापन संभालने की परमिशन शामिल नहीं थी। | आपके Page और WhatsApp के स्टेप फिर भी काम करते हैं। Meta के परमिशन मंज़ूर करते ही विज्ञापन बनाना चालू हो जाएगा। |
+| **Facebook is connected, but ads access is still pending** | लॉगिन में विज्ञापन संभालने की परमिशन शामिल नहीं थी। | आपके Page और WhatsApp के स्टेप फिर भी काम करते हैं। Meta के परमिशन मंज़ूर करते ही विज्ञापन बनाना चालू हो जाएगा। दोबारा कनेक्ट करने से यह नहीं बदलता, इसलिए कनेक्शन वैसा ही रहने दें। |
 | **Facebook login could not start. Reload the page and try again.** | ब्राउज़र में लॉगिन नहीं खुला। | पेज रीलोड करें और **Continue with Facebook** पर क्लिक करें। |
 | **Enter the code Meta sent to your WhatsApp.** | कोड वाला बॉक्स खाली छोड़कर **Verify** पर क्लिक कर दिया गया। | WhatsApp पर आया कोड लिखें, या **Resend** पर क्लिक करें। |
 | Page की लिस्ट खाली है, या कोई Page **no WhatsApp number** के साथ ग्रे दिख रहा है। | Meta ने Page का एक्सेस नहीं दिया, या उस Page से कोई नंबर लिंक नहीं है। | **Re-approve permissions on Facebook** पर क्लिक करें। फिर उस Page के लिए नंबर लिंक करें। |

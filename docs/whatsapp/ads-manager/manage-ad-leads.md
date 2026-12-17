@@ -95,8 +95,9 @@ The **ASSIGNED TO** column is read-only in this tab.
 
 | Issue | Cause | Fix |
 |-------|-------|-----|
-| **Connect your Meta ad account** with a **Set up now** button | Setup is not finished and no leads exist yet. | Click **Set up now** and finish the 3 steps in **Setup**. |
+| **Connect your Meta ad account** with a **Set up now** button | Setup is not finished and no leads exist yet. | Click **Set up now** and finish the steps in **Setup**. |
 | **No leads yet** | Nobody has messaged you from an ad yet. | Check that your ad is **Active** in **Ads Manager**. Leads land here as soon as someone messages. |
+| A person messaged from an ad but is not in the list | The ad details did not reach Ohanvi with the message. | Click **Sync**. It pulls in ad leads that messaged you but are missing here. |
 | **Could not load leads** | The list did not load. | Click **Retry**. If it keeps failing, reload the page. |
 | **Could not download the leads report.** | The Excel file could not be built. | Click **Download Report** again. If it fails twice, click **Refresh** first. |
 | **ASSIGNED TO** shows **—** | No team member is assigned to the lead. | Assign the chat from the **Inbox**. |
@@ -104,6 +105,7 @@ The **ASSIGNED TO** column is read-only in this tab.
 
 ## Related
 
+- [Answer ad leads with AI](../answer-ad-leads-with-ai.md)
 - [Create an ad](create-an-ad.md)
 - [Manage lead forms](manage-lead-forms.md)
 - [Manage your ads](manage-your-ads.md)

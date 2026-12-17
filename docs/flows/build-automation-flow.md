@@ -69,6 +69,8 @@ To change the trigger later, click the trigger node at the start of the canvas.
 3. Click the new step. Its settings open in the **Step** panel on the right, on the **Setup** tab.
 4. Fill in its fields. Repeat for each step.
 
+On a flow with no steps, the button that opens the right panel first asks you to pick the trigger. With nothing selected, the right panel shows only the list of steps. The menus of a step open next to your pointer, from the step's **⋯** button or a right-click. [VERIFY: the ⋯ button and right-click on a step]
+
 To run an action in an outside app, such as Shiprocket, open it under **Apps**. See [Add an app step to a flow](add-an-app-step.md).
 
 Steps that suit automations:
@@ -156,6 +158,12 @@ The API key comes from **Connect** → **Zapier** or **Connect** → **Pabbly**.
 
 A step that blocks publishing is marked on the canvas. Select it to read why.
 
+### Connect every step
+
+Every step has to be wired to the trigger, through the steps before it. A step with no wire into it is drawn cut off on the canvas. Ohanvi refuses to publish the flow, because the run would still reach that step by its position, not by where it is drawn.
+
+The message names the step, for example **"Wait" and 3 steps after it aren't connected to the flow.** To fix it, draw a wire into the step from the step it should follow, or delete it, or deactivate it. A deactivated step is parked and is not counted.
+
 !!! warning "A published flow acts on real data"
     From now on, every matching event starts a run. Messages it sends cannot be taken back. Test with a small audience first.
 
@@ -187,6 +195,7 @@ A step that blocks publishing is marked on the canvas. Select it to read why.
 | **Path A has no condition, so it takes every record and the paths after it never run.** | With **Pick one path**, a path without a rule comes before others. | Add a rule to that path, or move the catch-all to a **No match** path. |
 | **Path A has no condition, so it always runs and 'Everything else' never does.** | With **Run every matching path**, a path without a rule runs every time. | Add a rule to that path, or remove the **Everything else** path. |
 | **Steps come after these parallel paths, so add 'Wait for every lane' before them; without it they would start while the paths are still running.** | Steps follow the paths with no **Wait for every lane** between them. | Add a **Wait for every lane** step after the paths. |
+| **"Wait" isn't connected to the flow. It would still run, by its position, not where it's drawn.** | A step has no wire coming into it, so the canvas draws it cut off. | Draw a wire into the step from the step it should follow, or delete or deactivate it. See [Connect every step](#connect-every-step). |
 | Scheduled flow never runs | Schedules fire only when the schedule scanner is on for your workspace. | Ask your admin or support to check it. |
 
 ## Related

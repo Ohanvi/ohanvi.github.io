@@ -285,6 +285,8 @@ plugins:
             'Answer from a Google Sheet': 'Google Sheet से जवाब दें'
             'Wait for a button tap': 'बटन टैप का इंतज़ार करें'
             'Parse CSV and flatten JSON': 'CSV पढ़ें और JSON फ़्लैट करें'
+            'Run Python in a Code step': 'Code स्टेप में Python चलाएँ'
+            'Use ChatGPT, Claude and Gemini': 'ChatGPT, Claude और Gemini इस्तेमाल करें'
             'Track parcels with Blue Dart': 'Blue Dart से पार्सल ट्रैक करें'
             'AI features': 'AI फ़ीचर'
             'Post a video': 'वीडियो पोस्ट करें'
@@ -476,6 +478,8 @@ nav:
       - Use text rules in conditions: flows/use-text-rules-in-conditions.md
       - Start from a webhook: flows/start-a-flow-from-a-webhook.md
       - Parse CSV and flatten JSON: flows/parse-csv-build-csv-and-flatten-json.md
+      - Run Python in a Code step: flows/run-python-in-a-code-step.md
+      - Use ChatGPT, Claude and Gemini: flows/use-chatgpt-claude-gemini-steps.md
       - Use Tasks and HR steps: flows/use-tasks-and-hr-steps-in-flows.md
       - Answer from a Google Sheet: flows/answer-from-a-google-sheet.md
       - Track parcels with Blue Dart: flows/track-parcels-with-blue-dart.md

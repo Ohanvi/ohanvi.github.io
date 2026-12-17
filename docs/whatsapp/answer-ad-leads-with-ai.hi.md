@@ -36,15 +36,22 @@ WhatsApp को ऐसे सेट करें कि विज्ञापन
 3. **AI agent for this number** में अपना एजेंट चुनें।
 4. **Save** पर क्लिक करें।
 
+    ![Who answers incoming messages, जिसमें AI replies चुना है, और नीचे AI agent for this number की लिस्ट और Save बटन](../assets/screenshots/whatsapp-ai-ad-leads-1-who-answers.png)
+
 इस सेटिंग में भी आपके चैटबॉट फ़्लो चलते रहते हैं। जो मैसेज किसी फ़्लो से मिलता है, वह फ़्लो के पास जाता है। बाकी मैसेज AI एजेंट को मिलते हैं।
 
 ### ऑफ़र वाला फ़्लो बनाएँ { #create-the-offer-flow }
 
 1. **WhatsApp** → **Flows** खोलें और एक फ़्लो बनाएँ। देखें [WhatsApp चैटबॉट फ़्लो बनाएँ](../create-whatsapp-flow.md)।
-2. **Start WhatsApp flow** चुनें।
+2. खाली कैनवस पर **Add first step…** पर क्लिक करें। **What triggers this flow?** के नीचे **When a WhatsApp message matches** चुनें।
+
+    ![What triggers this flow? पैनल, जिसकी लिस्ट में When a WhatsApp message matches है](../assets/screenshots/whatsapp-ai-ad-leads-2-trigger.png)
+
 3. **Keywords** में वे शब्द लिखें जो लोग इस ऑफ़र के लिए लिखते हैं: `know the price, 499 offer, teeth cleaning, book my slot`।
 4. **Match when the message** को **Has the keyword as a word** पर रहने दें।
 5. **Start building** पर क्लिक करें।
+
+    ![Start a WhatsApp flow विंडो, जिसमें कीवर्ड भरे हैं और Has the keyword as a word चुना है](../assets/screenshots/whatsapp-ai-ad-leads-3-keywords.png)
 
 कीवर्ड चुनते समय ये बातें ध्यान रखें:
 
@@ -54,10 +61,15 @@ WhatsApp को ऐसे सेट करें कि विज्ञापन
 
 ### AI स्टेप जोड़ें { #add-the-ai-step }
 
-1. शुरुआत के ठीक बाद **AI reply** स्टेप जोड़ें। यह फ़्लो का पहला और इकलौता स्टेप हो सकता है।
+1. शुरुआत के बाद **+** पर क्लिक करें, **Search nodes…** में `AI reply` लिखें और **AI reply** चुनें। यह फ़्लो का पहला और इकलौता स्टेप हो सकता है।
+
+    ![What happens next? पैनल, जिसमें सर्च में AI reply लिखा है और सबसे ऊपर AI reply स्टेप है](../assets/screenshots/whatsapp-ai-ad-leads-4-add-ai-reply.png)
+
 2. **AI agent** में अपना एजेंट चुनें, या **The one set in WhatsApp settings** रहने दें।
 3. **Guidance for this reply (optional)** में लिखें कि विज्ञापन में क्या वादा किया गया है।
 4. **Save** पर क्लिक करें, फिर **Publish** पर।
+
+    ![कैनवस पर कीवर्ड वाली शुरुआत और AI reply स्टेप, और पैनल में AI agent और Guidance for this reply](../assets/screenshots/whatsapp-ai-ad-leads-5-ai-reply-step.png)
 
 यह निर्देश कॉपी करके बदल सकते हैं:
 
@@ -88,7 +100,12 @@ Then ask which day suits them. If they ask for a person, hand the chat over.
 | 4 | `Hi` | नंबर के AI एजेंट का जवाब। |
 | 5 | `I want to talk to a person` | चैट **Inbox** में **Requesting** में आ जाती है। |
 
-फिर फ़्लो चेक करें: **Flows** में उसकी पंक्ति पर क्लिक करें और **Recent runs** खोलें। रन तब दिखता है जब उसकी चैट खत्म हो जाती है। रन में AI स्टेप पर **Answered in chat** लिखा हो सकता है। यह सामान्य है। इसका मतलब है कि ग्राहक को जवाब चैट में ही मिल गया।
+फिर फ़्लो चेक करें: **Flows** में उसकी पंक्ति पर क्लिक करें और **Recent runs** खोलें। रन तब दिखता है जब उसकी चैट खत्म हो जाती है। AI स्टेप देखने के लिए **View details** पर क्लिक करें।
+
+![हरे टिक वाला पूरा हुआ रन, और AI reply स्टेप पर Answered in the WhatsApp chat that started this run वाला नोट](../assets/screenshots/whatsapp-ai-ad-leads-6-run.png)
+
+!!! note "लाल नोट कोई गड़बड़ी नहीं है"
+    **Answered in the WhatsApp chat that started this run, so the questions were not sent again.** का मतलब है कि ग्राहक को जवाब चैट में मिल चुका है। ऊपर का हरा टिक बताता है कि रन सफल रहा।
 
 ## खास हालात में क्या होता है { #what-happens-in-special-cases }
 

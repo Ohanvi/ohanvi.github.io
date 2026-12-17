@@ -26,6 +26,8 @@ Open **WhatsApp** in the left rail, then select **Ads Manager** → **Setup**. T
 | **Setup complete** | Appears when all 4 steps are **DONE**. |
 | **How to run ads — step by step** | A short guide you open with **Show steps** and close with **Hide**. |
 
+![The Set up Ads Manager banner with the 4 steps, where Step 3 is PENDING and the others are DONE](../../assets/screenshots/ads-manager-setup-02-steps.png)
+
 ## Steps
 
 ### Connect your Facebook account

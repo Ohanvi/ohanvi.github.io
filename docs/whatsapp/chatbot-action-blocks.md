@@ -104,6 +104,8 @@ What comes after the block decides how long the AI stays in the chat:
 
 If the AI gives no answer, Ohanvi asks it again after about 10 seconds. If there is still no answer, the flow moves to the next step. With no next step, the chat goes to your team.
 
+![A flow with one AI reply step, and its panel with AI agent and Guidance for this reply](../assets/screenshots/whatsapp-ai-ad-leads-5-ai-reply-step.png)
+
 For a full example with keywords, guidance and test messages, see [Answer ad leads with AI](answer-ad-leads-with-ai.md).
 
 ### Continue in another flow

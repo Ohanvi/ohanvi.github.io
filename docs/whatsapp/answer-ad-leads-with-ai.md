@@ -36,15 +36,22 @@ The example is a dental clinic that runs an ad for teeth cleaning at ₹499. Use
 3. In **AI agent for this number**, choose your agent.
 4. Click **Save**.
 
+    ![Who answers incoming messages with AI replies selected, the AI agent for this number list and the Save button](../assets/screenshots/whatsapp-ai-ad-leads-1-who-answers.png)
+
 Your chatbot flows still run in this mode. A message that matches a flow goes to the flow. The AI agent gets the rest.
 
 ### Create the offer flow
 
 1. Open **WhatsApp** → **Flows** and create a flow. See [Create a WhatsApp chatbot flow](../create-whatsapp-flow.md).
-2. Choose **Start WhatsApp flow**.
+2. On the blank canvas, click **Add first step…**. Under **What triggers this flow?**, choose **When a WhatsApp message matches**.
+
+    ![The What triggers this flow? panel with When a WhatsApp message matches in the list](../assets/screenshots/whatsapp-ai-ad-leads-2-trigger.png)
+
 3. In **Keywords**, type the words people use for this offer: `know the price, 499 offer, teeth cleaning, book my slot`.
 4. Leave **Match when the message** on **Has the keyword as a word**.
 5. Click **Start building**.
+
+    ![Start a WhatsApp flow window with the keywords filled in and Has the keyword as a word selected](../assets/screenshots/whatsapp-ai-ad-leads-3-keywords.png)
 
 Choose keywords with these rules:
 
@@ -54,10 +61,15 @@ Choose keywords with these rules:
 
 ### Add the AI step
 
-1. Add an **AI reply** step right after the start. It can be the first and only step of the flow.
+1. Click **+** after the start, type `AI reply` in **Search nodes…** and choose **AI reply**. It can be the first and only step of the flow.
+
+    ![The What happens next? panel with AI reply typed in the search box and the AI reply step at the top](../assets/screenshots/whatsapp-ai-ad-leads-4-add-ai-reply.png)
+
 2. In **AI agent**, choose your agent, or leave **The one set in WhatsApp settings**.
 3. In **Guidance for this reply (optional)**, type what this ad promised.
 4. Click **Save**, then **Publish**.
+
+    ![The flow on the canvas with the keyword start and the AI reply step, and the step panel with AI agent and Guidance for this reply](../assets/screenshots/whatsapp-ai-ad-leads-5-ai-reply-step.png)
 
 Guidance you can copy and change:
 
@@ -88,7 +100,12 @@ Use a phone whose chat nobody on your team has taken over. If someone has, resol
 | 4 | `Hi` | An answer from the number's AI agent. |
 | 5 | `I want to talk to a person` | The chat moves to **Requesting** in the **Inbox**. |
 
-Then check the flow: click its row in **Flows** and open **Recent runs**. A run is listed once its chat has ended. In the run, the AI step can read **Answered in chat**. That is normal. It means the customer got the answer in the chat itself.
+Then check the flow: click its row in **Flows** and open **Recent runs**. A run is listed once its chat has ended. Click **View details** to see the AI step.
+
+![A finished run with a green tick, and the AI reply step with the note Answered in the WhatsApp chat that started this run](../assets/screenshots/whatsapp-ai-ad-leads-6-run.png)
+
+!!! note "The red note is not an error"
+    **Answered in the WhatsApp chat that started this run, so the questions were not sent again.** means the customer already got the answer in the chat. The green tick at the top shows that the run succeeded.
 
 ## What happens in special cases
 

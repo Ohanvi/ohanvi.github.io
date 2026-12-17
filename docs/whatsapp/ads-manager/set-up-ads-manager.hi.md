@@ -26,6 +26,8 @@ description: Facebook कनेक्ट करें, अपना Page और 
 | **Setup complete** | चारों स्टेप **DONE** होने पर दिखता है। |
 | **How to run ads — step by step** | एक छोटी गाइड। इसे **Show steps** से खोलें और **Hide** से बंद करें। |
 
+![Set up Ads Manager बैनर, जिसमें 4 स्टेप हैं। स्टेप 3 PENDING है और बाकी DONE हैं](../../assets/screenshots/ads-manager-setup-02-steps.png)
+
 ## स्टेप { #steps }
 
 ### अपना Facebook अकाउंट कनेक्ट करें { #connect-your-facebook-account }

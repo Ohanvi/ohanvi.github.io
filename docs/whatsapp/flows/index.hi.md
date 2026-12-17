@@ -24,6 +24,7 @@ description: फ़्लो अपने-आप चलने वाली च�
 | [Ask Question, Location, Media और Wait & Branch](../chatbot-ask-and-wait-blocks.md) | आप चाहते हैं कि बॉट लोकेशन, फ़ाइल या जवाब माँगे। |
 | [एक्शन ब्लॉक](../chatbot-action-blocks.md) | आप चाहते हैं कि बॉट कॉन्टैक्ट को टैग करे, API कॉल करे या एजेंट को बातचीत सौंपे। |
 | [Action स्टेप और Condition के नियम](../flow-action-and-condition-steps.md) | आप कोई बना-बनाया एक्शन चलाना चाहते हैं, Zapier या Pabbly को कॉल करना चाहते हैं, या किसी बात के सच होने पर ही आगे बढ़ना चाहते हैं। |
+| [विज्ञापन से आए ग्राहकों को AI से जवाब दें](../answer-ad-leads-with-ai.md) | आप चाहते हैं कि विज्ञापन पर टैप करने वाले हर व्यक्ति को AI जवाब दे। |
 | [स्टोर एक्शन ब्लॉक](../chatbot-store-action-blocks.md) | आप चाहते हैं कि बॉट ऑर्डर, रिटर्न और पते संभाले। |
 | [Google Workspace के स्टेप](../flow-google-workspace-steps.md) | आप Google Sheets, Calendar, Meet या Contacts इस्तेमाल करना चाहते हैं। |
 | [इंटीग्रेशन और एडवांस्ड स्टेप](../chatbot-integration-and-advanced-steps.md) | आप स्प्लिट टेस्ट करना, वेबहुक कॉल करना या CRM में सेव करना चाहते हैं। |

@@ -23,7 +23,7 @@ Add blocks that do something in the background of a chat: save a value on the co
 | **Connect Flow** | Runs another flow, then comes back. |
 | **API Request** | Calls an external API and keeps the reply. |
 | **Chat with agent** | Hands the chat over to a human. |
-| **AI Reply** | Lets AI write the reply. |
+| **AI reply** | Lets an AI agent write the reply. |
 | **Jump to flow** | Moves the conversation to another flow. It does not come back. |
 | **End** | Ends the conversation. |
 
@@ -90,10 +90,23 @@ The conversation moves to **Requesting** in **WhatsApp** → **Inbox**, where an
 
 ### Let AI reply
 
-1. Add an **AI Reply** block.
-2. Read the note: **The AI writes this reply**. The wording varies per customer. Test before publishing.
-3. In **Guidance for the AI (optional)**, tell the AI what to answer, for example `Answer questions about our return policy in one short paragraph.`
-4. In **Model (optional)**, type a model name. Leave it empty to use the default.
+1. Add an **AI reply** block. It can be the first step of the flow. The AI then answers the message that started it.
+2. Read the note: **An AI agent writes this reply**. The wording varies per customer. Test before publishing.
+3. In **AI agent**, choose one of your published agents, or leave **The one set in WhatsApp settings**.
+4. In **Guidance for this reply (optional)**, tell the AI what to answer, for example `Answer questions about our return policy in one short paragraph.`
+
+What comes after the block decides how long the AI stays in the chat:
+
+| After the AI reply block | What the customer gets |
+| --- | --- |
+| Nothing | The AI answers, then keeps listening and answers the next questions too. |
+| Another step | The AI answers once, then the flow moves on. |
+
+If the AI gives no answer, Ohanvi asks it again after about 10 seconds. If there is still no answer, the flow moves to the next step. With no next step, the chat goes to your team.
+
+![A flow with one AI reply step, and its panel with AI agent and Guidance for this reply](../assets/screenshots/whatsapp-ai-ad-leads-5-ai-reply-step.png)
+
+For a full example with keywords, guidance and test messages, see [Answer ad leads with AI](answer-ad-leads-with-ai.md).
 
 ### Continue in another flow
 
@@ -132,7 +145,7 @@ The conversation moves there and does not return. To come back afterwards, use *
 | **No other flows to jump to yet.** | Your workspace has only this flow. | Create and save a second flow, then reopen **Jump to flow**. |
 | **No other flows to run yet.** | Your workspace has only this flow. | Create a second flow, then reopen **Connect Flow**. |
 | **Could not publish — the step that needs fixing is marked on the canvas** | A block is incomplete, for example no tag name. | Open the marked card, fill in the missing field, save and publish. |
-| The AI answers differently each time | **AI Reply** writes new wording for each customer. | Add clear **Guidance for the AI (optional)**, and test several times before you publish. |
+| The AI answers differently each time | **AI reply** writes new wording for each customer. | Add clear **Guidance for this reply (optional)**, and test several times before you publish. |
 | The bot does not continue after **Chat with agent** | The chat is now with an agent. The flow stops there. | Reply from **WhatsApp** → **Inbox**. |
 | The API reply is not used in a later message | The reply is not saved under the name the message uses. | Check **Save the answer as** and use the same name in small letters, for example `{{orderId}}`. |
 

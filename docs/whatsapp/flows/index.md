@@ -24,6 +24,7 @@ Flows are automatic chats. A chatbot flow answers customers for you, asks questi
 | [Ask Question, Location, Media and Wait & Branch](../chatbot-ask-and-wait-blocks.md) | You want the bot to ask for a location, a file or a reply. |
 | [Action blocks](../chatbot-action-blocks.md) | You want the bot to tag a contact, call an API or hand over to an agent. |
 | [Action step and Condition rules](../flow-action-and-condition-steps.md) | You want to run a ready-made action, call Zapier or Pabbly, or continue only if something is true. |
+| [Answer ad leads with AI](../answer-ad-leads-with-ai.md) | You want AI to answer everyone who taps your ad. |
 | [Store action blocks](../chatbot-store-action-blocks.md) | You want the bot to handle orders, returns and addresses. |
 | [Google Workspace steps](../flow-google-workspace-steps.md) | You want to use Google Sheets, Calendar, Meet or Contacts. |
 | [Integration and advanced steps](../chatbot-integration-and-advanced-steps.md) | You want to split tests, call a webhook or save to CRM. |

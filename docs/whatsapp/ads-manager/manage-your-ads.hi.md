@@ -218,7 +218,8 @@ description: Ads Manager में अपने विज्ञापन, ऐड
 | समस्या | कारण | समाधान |
 |-------|-------|-----|
 | **Connect and Setup Meta Ad Account to continue!** | सेटअप पूरा नहीं हुआ है। | मैसेज पर क्लिक करके **Setup** खोलें, फिर सारे स्टेप पूरे करें। |
-| **Could not load ads**, साथ में **Could not fetch ads from the Meta ad account.** | Meta से जवाब नहीं आया, या कनेक्शन की मियाद खत्म हो गई। | **Retry** पर क्लिक करें। बार-बार हो तो **Setup** में दोबारा कनेक्ट करें। |
+| **Could not load ads**, साथ में **Could not fetch ads from the Meta ad account.** | Meta से जवाब नहीं आया, कनेक्शन की मियाद खत्म हो गई, या कनेक्शन को अभी विज्ञापनों का एक्सेस नहीं मिला है। | **Retry** पर क्लिक करें। बार-बार हो तो **Setup** खोलें। वहाँ **Facebook is connected, but ads access is still pending** लिखा हो, तो Meta की मंज़ूरी का इंतज़ार करें; दोबारा कनेक्ट करने से फ़ायदा नहीं होगा। न लिखा हो, तो दोबारा कनेक्ट करें। तब तक **Leads** टैब काम करता है। |
+| **No ad account connected yet** | कोई ad account नहीं चुना गया है। | **Open Setup** पर क्लिक करें और **Choose your ad account** पूरा करें। |
 | **No ads yet** | ad account में अभी कोई विज्ञापन नहीं है। | **Create Ad** पर क्लिक करें। नया विज्ञापन यहाँ तुरंत दिख जाता है। |
 | **Nothing matches this filter** | स्टेटस फ़िल्टर या सर्च की वजह से कोई पंक्ति नहीं दिख रही। | **All** पर क्लिक करें और सर्च बॉक्स खाली करें। |
 | **Status** के बगल में लाल घेरा | Meta को विज्ञापन में कोई समस्या मिली है। | घेरे पर टैप करें, Meta का बताया कारण पढ़ें, विज्ञापन ठीक करें और दोबारा बनाएँ। |

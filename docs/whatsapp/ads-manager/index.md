@@ -18,6 +18,7 @@ description: Connect Meta, create ads, and track spend, leads, audiences and web
 | [Manage your ads](manage-your-ads.md) | You check status, spend and results, or pause and edit an ad. |
 | [Use ad creatives](use-ad-creatives.md) | You compare pictures, videos and ad copy. |
 | [Automate your ads](automate-your-ads.md) | You set rules that change or pause ads for you. |
+| [Answer ad leads with AI](../answer-ad-leads-with-ai.md) | You want AI to answer everyone who taps your ad. |
 | [Manage ad leads](manage-ad-leads.md) | You see who messaged you from an ad. |
 | [Manage lead forms](manage-lead-forms.md) | You use lead form ads and check their forms. |
 | [Build ad audiences](build-ad-audiences.md) | You make custom, website or lookalike audiences. |

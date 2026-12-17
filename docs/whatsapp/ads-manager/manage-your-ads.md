@@ -218,7 +218,8 @@ The button is off while the table is empty.
 | Issue | Cause | Fix |
 |-------|-------|-----|
 | **Connect and Setup Meta Ad Account to continue!** | Setup is not finished. | Click the message to open **Setup**, then finish all steps. |
-| **Could not load ads**, with **Could not fetch ads from the Meta ad account.** | Meta did not answer, or the connection expired. | Click **Retry**. If it repeats, reconnect in **Setup**. |
+| **Could not load ads**, with **Could not fetch ads from the Meta ad account.** | Meta did not answer, the connection expired, or the connection has no ads access yet. | Click **Retry**. If it repeats, open **Setup**. If it says **Facebook is connected, but ads access is still pending**, wait for Meta's approval; connecting again does not help. Otherwise, reconnect. Your **Leads** tab works in the meantime. |
+| **No ad account connected yet** | No ad account is chosen. | Click **Open Setup** and finish **Choose your ad account**. |
 | **No ads yet** | The ad account has no ads. | Click **Create Ad**. A new ad appears here straight away. |
 | **Nothing matches this filter** | The status filter or search hides every row. | Click **All** and clear the search box. |
 | A red circle beside **Status** | Meta found a problem with the ad. | Tap the circle, read Meta's reason, fix the ad and create it again. |

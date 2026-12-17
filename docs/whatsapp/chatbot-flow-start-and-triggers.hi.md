@@ -105,8 +105,8 @@ description: चैटबॉट का Flow Start ब्लॉक सेट क�
     - **Let the AI answer**
 5. **After how many tries** में एक नंबर लिखें, जैसे `3`।
 
-!!! note "कुछ ट्रिगर सेटिंग्स अभी लाइव न हों"
-    [VERIFY: whether intents, session timeout and the not-understood reply already run in live chats. The builder stores them with the flow.]
+!!! note "सेशन टाइमआउट के बाद"
+    अगला मैसेज नए सिरे से शुरू होता है। वह किसी कीवर्ड से मिले, तो वह फ़्लो शुरू होता है। न मिले, तो नंबर का AI एजेंट जवाब देता है, बशर्ते **Who answers incoming messages** में **AI replies** चुना हो। देखें [विज्ञापन से आए ग्राहकों को AI से जवाब दें](answer-ad-leads-with-ai.md#what-happens-in-special-cases)।
 
 ### सेव करें और टेस्ट करें { #save-and-test }
 

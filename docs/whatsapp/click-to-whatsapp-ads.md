@@ -95,7 +95,7 @@ Meta reviews the ad, usually within 24 hours. Until then it shows **In review**.
     ![Ads Manager with the date range, the status filters and the Number of Leads, Click-Through Rate, Cost Per Lead and Total Spend tiles](../assets/screenshots/whatsapp-ads-1-manager.png)
 
 2. Open **Leads** to see who messaged you from an ad. Search by name, phone or ad, or click **Download Report**.
-3. Reply to them from the **Inbox**, like any other chat.
+3. Reply to them from the **Inbox**, like any other chat. To have AI answer them, see [Answer ad leads with AI](answer-ad-leads-with-ai.md).
 
 ## Video walkthrough
 

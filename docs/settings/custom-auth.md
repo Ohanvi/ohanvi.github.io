@@ -1,6 +1,6 @@
 ---
 title: Custom Auth
-description: Set up and manage your own Google Cloud and Microsoft Entra sign-in apps under Integrations → Custom Auth so Gmail in flows and Microsoft 365 services can connect.
+description: Set up and manage your own Google Cloud, Microsoft Entra and Zoho sign-in apps under Integrations → Custom Auth so Gmail, Microsoft 365 and Zoho CRM in flows can connect.
 ---
 
 # Custom Auth
@@ -13,6 +13,7 @@ description: Set up and manage your own Google Cloud and Microsoft Entra sign-in
 | --- | --- | --- |
 | **Google** | **Gmail (in flows)** | Required for Gmail steps and triggers in flows. Once you save your own app, **every** Google service in your organisation (**Sheets**, **Calendar**, **Meet**, **Forms**, **Contacts**, **Search Console**, **Analytics**, **Drive**) signs in through it instead of Ohanvi's shared app. Connect them from [Google Workspace](connect-google-workspace.md). |
 | **Microsoft** | **OneDrive**, **Excel**, **Outlook**, **Teams**, **Word** | Required before anyone can connect a Microsoft 365 account in flows. |
+| **Zoho CRM** | **Zoho CRM (in flows)** | Required before anyone can connect a Zoho CRM account in flows. |
 
 ## Before you start
 
@@ -49,12 +50,24 @@ description: Set up and manage your own Google Cloud and Microsoft Entra sign-in
 7. Open **API permissions** → **Add a permission** → **Microsoft Graph** → **Delegated permissions**, add the permissions for the Microsoft services you use (you can expand **Required Microsoft Graph permissions** inside the popup for the exact list), and grant admin consent.
 8. Paste the **Application (client) ID**, optional **Directory (tenant) ID** (leave blank for `common`, or enter your tenant GUID / `organizations`), and **Client secret** into the Ohanvi popup, then click **Save app**.
 
+## Set up a Zoho CRM sign-in app (for Zoho CRM in flows)
+
+1. On the **Zoho CRM** card, click **Set up** (or **Manage**). The **Zoho CRM sign-in app** popup opens.
+2. Read **Pick your own data centre**. Choose the **Data centre** your Zoho account lives in, the domain you see when you log in. A wrong one makes sign-in fail.
+3. Copy the **Redirect URI** shown in the popup using **Copy**.
+4. Open the **Zoho API Console** for your data centre and choose **Add Client**, then **Server-based Applications**.
+5. Paste the Redirect URI into **Authorized Redirect URIs**.
+6. Copy the **Client ID** and **Client Secret**, paste them into the Ohanvi popup, and click **Save app**.
+
+Changing the **Data centre** later makes existing connections reconnect. For what you can do once it is saved, see [Use Zoho CRM in flows](../flows/use-zoho-crm-in-flows.md).
+
 ## Update or remove an app
 
 - **Keep your existing secret on update**: Ohanvi encrypts and never displays a saved **Client secret** back. When updating an app with the same Client ID, leave **Client secret** blank to keep the existing secret.
 - **Remove an app**: Click **Remove app** in the bottom-left of the popup and confirm in the dialog.
     - Removing the **Google** app disconnects **Gmail** in flows until you set up an app again. Other Google accounts connected through your app must be reconnected with Ohanvi's shared app.
     - Removing the **Microsoft** app stops **OneDrive**, **Excel**, **Outlook**, **Teams**, and **Word** connections until an app is saved and reconnected.
+    - Removing the **Zoho CRM** app stops Zoho CRM connections, and flows that use them fail until you set up an app again.
 
 ## Troubleshooting
 
@@ -71,3 +84,4 @@ description: Set up and manage your own Google Cloud and Microsoft Entra sign-in
 - [Use your own Google app to connect Gmail](use-your-own-google-app.md)
 - [Connect Google Workspace](connect-google-workspace.md)
 - [Connect an app and use it in a flow](../flows/connect-apps-for-flows.md)
+- [Use Zoho CRM in flows](../flows/use-zoho-crm-in-flows.md)

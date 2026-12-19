@@ -293,6 +293,9 @@ plugins:
             'Send mail bills on WhatsApp': 'मेल के बिल WhatsApp पर भेजें'
             'Send Drive files on WhatsApp': 'Drive की फ़ाइलें WhatsApp पर भेजें'
             'Use Microsoft 365 apps': 'Microsoft 365 ऐप्स इस्तेमाल करें'
+            'Use WooCommerce steps': 'WooCommerce के स्टेप इस्तेमाल करें'
+            'Use HubSpot steps': 'HubSpot के स्टेप इस्तेमाल करें'
+            'Use Zoho CRM': 'Zoho CRM इस्तेमाल करें'
             'Fill a Word template': 'Word टेम्पलेट भरें'
             'Use your own Microsoft app': 'अपना Microsoft ऐप इस्तेमाल करें'
             'AI features': 'AI फ़ीचर'
@@ -495,6 +498,9 @@ nav:
       - Send mail bills on WhatsApp: flows/send-gmail-bills-on-whatsapp.md
       - Send Drive files on WhatsApp: flows/send-drive-files-on-whatsapp.md
       - Use Microsoft 365 apps: flows/use-microsoft-365-apps-in-flows.md
+      - Use WooCommerce steps: flows/use-woocommerce-steps-in-flows.md
+      - Use HubSpot steps: flows/use-hubspot-steps-in-flows.md
+      - Use Zoho CRM: flows/use-zoho-crm-in-flows.md
       - Fill a Word template: flows/fill-a-word-template.md
   - Social:
       - social/index.md

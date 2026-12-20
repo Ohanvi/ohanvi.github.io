@@ -16,7 +16,6 @@ Ohanvi warns you before your credits run out, and stops paid actions once they d
 
 - **Empty** means your spendable balance is ₹0 or less. Expired credits do not count. Credits expire 1 year after they are added.
 - **Low** means your balance will not last to the end of this month at your current daily spend. With no spend yet this month, only an empty balance counts as low.
-- During a free trial, an empty balance does not stop anything.
 
 ## Steps
 
@@ -82,7 +81,7 @@ Before a WhatsApp broadcast, campaign or test message goes out, Ohanvi checks yo
 | Credits box shows **—** instead of an amount | The balance could not be read. This is not the same as ₹0. | Refresh the page. Sends are not blocked just because the balance failed to load. |
 | The AI agent stopped answering customers | Your credits are empty, so AI replies are paused. | Recharge. AI replies resume on the next message. |
 | Event photos show **Waiting for credit** | Your credits are empty, so face recognition is paused. | Recharge. The photos are face-matched within about 15 minutes. |
-| You never got the low-balance email | You have not recharged yet, you are on a free trial, or the email already went out for this low spell. | Watch the **Credits** box and the **Credits** page instead. |
+| You never got the low-balance email | You have not recharged yet, or the email already went out for this low spell. | Watch the **Credits** box and the **Credits** page instead. |
 
 ## Related
 

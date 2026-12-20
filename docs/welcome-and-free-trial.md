@@ -1,11 +1,11 @@
 ---
-title: Start your free trial
-description: Read the welcome screen after sign-up, choose how many users you need, pick a plan or skip, and carry on with your 14-day free trial.
+title: Choose a plan after sign-up
+description: Read the welcome screen after sign-up, choose how many users you need, and pick a plan, or skip for now and start on Pay as you go.
 ---
 
-# Start your free trial
+# Choose a plan after sign-up
 
-Right after you create an account, the **Welcome aboard** screen starts your 14-day free trial. You can pick a plan now or skip and subscribe later. The trial runs either way. Takes about 1 minute.
+Right after you create an account, the **Welcome aboard** screen opens. You can pick a plan now, or skip for now and start on **Pay as you go**. You can subscribe any time later from **Plans & Pricing**. Current prices are on [ohanvi.com/pricing](https://ohanvi.com/pricing). Takes about 1 minute.
 
 ## Before you start
 
@@ -16,8 +16,7 @@ Right after you create an account, the **Welcome aboard** screen starts your 14-
 ### Read the welcome screen
 
 1. After sign-up, the **Welcome aboard** screen opens.
-2. Read the line under it. It says your account is ready and your 14-day free trial has started.
-3. Read the note that follows. Your trial runs either way. Subscribing now only means you keep going without a break when the trial ends.
+2. Read the line under it. It says your account is ready.
 
 ### Choose how many users
 
@@ -32,17 +31,17 @@ Right after you create an account, the **Welcome aboard** screen starts your 14-
 3. Complete payment. See [Manage your plan and users](billing/manage-plan-and-users.md).
 4. To go back, click **Back**.
 
-### Skip and keep the trial
+### Skip for now
 
-1. Click **Continue on the free trial**, or **Skip — continue on the free trial**.
-2. Ohanvi opens **Home**. Your trial keeps running.
+1. Click the skip option at the bottom of the screen.
+2. Ohanvi opens **Home**. Your account is on **Pay as you go** until you choose a plan.
 
 ## Troubleshooting
 
 | Issue | Cause | Fix |
 | --- | --- | --- |
-| **No plans are available yet.** | No plans are published for your account. | Click **Continue on the free trial** and check again later. |
-| You skipped the plan screen. | You chose the free trial. | Subscribe any time from **Plans & Pricing**. See [Plans and pricing](billing/plans-and-pricing.md). |
+| **No plans are available yet.** | No plans are published for your account. | Skip for now and check again later. |
+| You skipped the plan screen. | Your account is on **Pay as you go**. | Subscribe any time from **Plans & Pricing**. See [Plans and pricing](billing/plans-and-pricing.md). |
 
 ## Related
 

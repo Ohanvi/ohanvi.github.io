@@ -117,7 +117,7 @@ Each ad that produced a lead has its own card.
 3. Read the message funnel from left to right. Use the chips in the table below.
 4. Read the money row when spend is available. It shows **Spent**, **Per lead**, and **Per chat** when Meta counted chats.
 5. Read **Read rate**. It is the share of sent messages that were read.
-6. In the lead list, read **Free to reply** with the time left, for example **· 3h left**. It shows while a lead's 72-hour ad window is open. You can answer in this window without a paid template.
+6. In the lead list, read **Free to reply** with the time left, for example **· 3h left**. It shows while the free window from the ad is open. Meta opens it when you reply to a chat that started from a click-to-WhatsApp ad, and it can stay open for up to 7 days. You can answer in this window without a paid template.
 
 | Chip | What it counts |
 |------|----------------|

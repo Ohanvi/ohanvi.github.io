@@ -64,9 +64,8 @@ Recharge, and within about 15 minutes the waiting photos are face-matched on the
 
 Waiting photos in an expired event, or in an event in the Bin, keep waiting. Photos in an event you restore from the Bin carry on after you recharge.
 
-## Free trial and Shopify billing
+## Shopify billing
 
-- **Free trial.** Events usage is free during your free trial. Your statement still lists each use, with no charge, marked free during trial.
 - **Billed through Shopify.** A workspace billed through Shopify is not charged for Events at the moment. See [Manage a plan billed through Shopify](../billing/shopify-billed-accounts.md).
 
 ## How a month adds up

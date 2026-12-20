@@ -62,6 +62,6 @@ Plans & Pricing shows every plan with what it includes. You can pick a ready pla
 ## Related
 
 - [Manage your plan and users](manage-plan-and-users.md)
-- [Start your free trial](../welcome-and-free-trial.md)
+- [Choose a plan after sign-up](../welcome-and-free-trial.md)
 - [Add funds to your account](../add-funds.md)
 - [Events pricing and usage](../event-photos/pricing-and-usage.md)

@@ -62,6 +62,6 @@ Plans & Pricing पेज पर हर प्लान दिखता है, 
 ## संबंधित गाइड { #related }
 
 - [अपना प्लान और यूज़र मैनेज करें](manage-plan-and-users.md)
-- [अपना फ़्री ट्रायल शुरू करें](../welcome-and-free-trial.md)
+- [साइन-अप के बाद प्लान चुनें](../welcome-and-free-trial.md)
 - [अपने अकाउंट में पैसे जोड़ें](../add-funds.md)
 - [Events की कीमत और इस्तेमाल](../event-photos/pricing-and-usage.md)

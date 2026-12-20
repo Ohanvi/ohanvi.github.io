@@ -61,7 +61,7 @@ Linking the number to your Page is what makes an ad open a chat with you.
 Choose how Meta is paid for your ad spend:
 
 - **Add Meta payment method**: add a card on the ad account at Meta. Meta bills the card directly.
-- **Pay with Ohanvi**: Meta bills Ohanvi, and the spend comes off your Ohanvi credits. Set a **Spend cap**. Meta stops delivering the ads when the cap is reached. Your cap is limited by your credits balance. On the free trial, **Pay with Ohanvi** is refused, so add a Meta payment method instead [VERIFY: refusal message on trial].
+- **Pay with Ohanvi**: Meta bills Ohanvi, and the spend comes off your Ohanvi credits. Set a **Spend cap**. Meta stops delivering the ads when the cap is reached. Your cap is limited by your credits balance.
 
 To add credits, click **Buy Credits**. The **Add money to Ads Credits** window opens. Type an **Amount (₹)** and click **Pay with Razorpay**.
 

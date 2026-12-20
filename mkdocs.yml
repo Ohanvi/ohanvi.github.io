@@ -50,7 +50,7 @@ plugins:
             'Home': 'मुख्य पृष्ठ'
             'Getting Started': 'शुरुआत करें'
             'Sign up for Ohanvi': 'Ohanvi पर साइन अप करें'
-            'Start your free trial': 'अपना फ़्री ट्रायल शुरू करें'
+            'Choose a plan after sign-up': 'साइन-अप के बाद प्लान चुनें'
             'Join a team': 'किसी टीम से जुड़ें'
             'Sign up as a partner': 'पार्टनर के रूप में साइन अप करें'
             'Sign in to Ohanvi': 'Ohanvi में साइन इन करें'
@@ -336,7 +336,7 @@ nav:
   - Home: index.md
   - Getting Started:
       - Sign up for Ohanvi: sign-up.md
-      - Start your free trial: welcome-and-free-trial.md
+      - Choose a plan after sign-up: welcome-and-free-trial.md
       - Join a team: join-a-team.md
       - Sign up as a partner: partner-sign-up.md
       - Sign in to Ohanvi: sign-in.md

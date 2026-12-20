@@ -88,8 +88,8 @@ description: API key बनाएँ, तैयार रिक्वेस्�
 - **Charged on delivery**
 - **Recipients in E.164 (8–15 digits)** — देश का कोड ज़रूर डालें, जैसे +919876543210।
 - **Templates open conversations outside the 24-hour window** — **Text** सिर्फ़ कस्टमर के आखिरी मैसेज के 24 घंटे के अंदर भेजें। देखें [WhatsApp मैसेज टेम्प्लेट बनाएँ](../whatsapp/create-message-template.md)।
-- **A utility template sent through the API costs Meta's rate plus 8 paise** आपके क्रेडिट से कटता है।
-- **Pay as you go includes 10,000 API messages a month.** पेड प्लान पर कोई सीमा नहीं है। **Pay as you go** पर 10,000 के बाद कॉल नहीं चलतीं, और प्लान चुनने का मैसेज आता है।
+- **API से भेजा गया यूटिलिटी टेम्प्लेट आपके क्रेडिट से कटता है**: Meta की दर और हमारी फ़ीस। देखें [ohanvi.com/pricing](https://ohanvi.com/pricing)।
+- **Pay as you go पर API मैसेज की महीने की एक सीमा है।** उसके बाद कॉल नहीं चलतीं, और प्लान चुनने का मैसेज आता है। पेड प्लान पर कोई सीमा नहीं है।
 
 ## वीडियो वॉकथ्रू { #video-walkthrough }
 

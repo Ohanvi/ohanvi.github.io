@@ -136,8 +136,6 @@ Authentication templates cannot have a media header or call-to-action buttons.
 
 3. To save without sending to Meta, click **Save as Draft** instead. The template shows **Draft** until you submit it.
 
-On the free trial, the form shows **Free trial: a “Powered by Ohanvi” footer is added to your templates.**
-
 Meta usually decides within a few minutes, sometimes up to 24 hours. Ohanvi checks the status for you. To check now, click the **Sync from Meta — pull the latest approval status** icon beside the search field. You can sync again after 2 minutes.
 
 ## Template statuses

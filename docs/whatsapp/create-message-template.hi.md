@@ -135,8 +135,6 @@ Authentication Template में मीडिया हेडर या कॉ�
 
 3. Meta को भेजे बिना सेव करना हो, तो **Save as Draft** पर क्लिक करें। जब तक आप इसे भेजते नहीं, Template **Draft** दिखाएगा।
 
-फ़्री ट्रायल में फ़ॉर्म पर यह लिखा आता है: **Free trial: a “Powered by Ohanvi” footer is added to your templates.**
-
 Meta आमतौर पर कुछ मिनटों में फ़ैसला कर देता है। कभी-कभी 24 घंटे तक लग जाते हैं। Ohanvi खुद स्टेटस देखता रहता है। अभी देखना हो, तो सर्च फ़ील्ड के बगल में **Sync from Meta — pull the latest approval status** आइकन पर क्लिक करें। आप 2 मिनट बाद फिर सिंक कर सकते हैं।
 
 ## Template के स्टेटस { #template-statuses }

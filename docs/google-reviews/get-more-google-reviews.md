@@ -12,7 +12,7 @@ Set up a review page that is linked to your Google listing, then share its QR co
 - You can see **Google Reviews** under **More** on the left rail. If not, ask your admin to give your role access. See [Team, roles and permissions](../settings/roles-and-permissions.md).
 - Your organisation's name and address are filled in on your Ohanvi account. Ohanvi uses them to find your business on Google.
 - Your business has a listing on Google Maps.
-- For AI drafts, the branch has the **Google Reviews Annual Pack**, or your credits cover ₹5 a request. For voice input, your credits cover ₹3 a use, or ₹2 with the Annual Pack. See [Add funds](../add-funds.md) and [Buy the Annual Pack for a branch](buy-the-annual-pack.md).
+- For AI drafts, the branch has the **Google Reviews Annual Pack**, or your credits cover a draft request. For voice input, your credits cover a voice input. See [Add funds](../add-funds.md) and [Buy the Annual Pack for a branch](buy-the-annual-pack.md).
 - If you have several branches, each branch has its own review page. Pick the branch in **Branch:** at the top of the screen. See [Manage branches](manage-branches.md).
 
 ## Steps
@@ -148,15 +148,15 @@ Names, questions and answers show on your public page, so a swear word or slur i
 | Setting | What it allows |
 | --- | --- |
 | Staff names in drafts | Off by default. When off, staff names customers tap reach only your private notes and stats. Google doesn't allow asking for specific content, such as staff names, in reviews. When on, a draft may mention a staff member the customer picked. |
-| Voice input | On by default. Each voice input (one tap of **Speak instead**) costs ₹3 + GST, paid from your credits, or ₹2 + GST with the **Google Reviews Annual Pack**. It is charged whether the customer's phone or our AI turns the speech into text. Each branch takes up to 100 voice inputs a day, with or without the pack. |
+| Voice input | On by default. Each voice input (one tap of **Speak instead**) is charged from your credits, at a lower rate with the **Google Reviews Annual Pack**. It is charged whether the customer's phone or our AI turns the speech into text. Each branch takes up to 100 voice inputs a day, with or without the pack. |
 | Business name | Up to 120 characters. |
 | Page language | 11 languages: English, हिन्दी (Hindi), Hinglish (Hindi in English letters), मराठी (Marathi), ગુજરાતી (Gujarati), বাংলা (Bengali), தமிழ் (Tamil), తెలుగు (Telugu), ಕನ್ನಡ (Kannada), മലയാളം (Malayalam) and ਪੰਜਾਬੀ (Punjabi). |
-| Daily AI limit | 1 to 1000 draft requests a day. The default is 200. One tap of **Write my review** is 1 request: ₹5 + GST paid from your credits, or free with the **Google Reviews Annual Pack**. The limit applies with the pack too. |
+| Daily AI limit | 1 to 1000 draft requests a day. The default is 200. One tap of **Write my review** is 1 request, charged from your credits, or free with the **Google Reviews Annual Pack**. The limit applies with the pack too. |
 | Accent colour | One of the colours shown, or **Default**. |
 | Logo | Set in the flyer, with **Change logo in Flyer**. Until you add one, **Settings** shows your business initials in its place. |
 
 !!! tip "Unlimited drafts for a busy branch"
-    The **Google Reviews Annual Pack** gives one branch unlimited AI drafts and voice input at ₹2 + GST for 1 year, for ₹1,000 + GST from your credits. Buy it with **Buy Annual Pack** under **Settings**. See [Buy the Annual Pack for a branch](buy-the-annual-pack.md).
+    The **Google Reviews Annual Pack** gives one branch unlimited AI drafts and lower-priced voice input for 1 year, paid from your credits. Prices are on [ohanvi.com/pricing/google-reviews](https://ohanvi.com/pricing/google-reviews). Buy it with **Buy Annual Pack** under **Settings**. See [Buy the Annual Pack for a branch](buy-the-annual-pack.md).
 
 ### Show reviews on your website
 
@@ -251,7 +251,7 @@ For every rating:
 !!! warning "Why drafts don't stuff keywords"
     Google removes reviews that look alike or repeat the same phrases, and can put a warning on your profile. Drafts mention your name, service and area once, the way a customer would, and each draft is worded differently. Don't edit your own page or flyer to push keywords into reviews.
 
-When drafts are not available, the page offers only **Write it myself**. That happens when **AI review drafts** is off, the **Daily AI limit** is reached, or the branch has no **Google Reviews Annual Pack** and your credits can't cover ₹5.
+When drafts are not available, the page offers only **Write it myself**. That happens when **AI review drafts** is off, the **Daily AI limit** is reached, or the branch has no **Google Reviews Annual Pack** and your credits can't cover a draft request.
 
 ### Voice input
 
@@ -259,7 +259,7 @@ When **Voice input** is on, customers see **Speak instead** next to **In your ow
 
 - On phones that type speech themselves, the button reads **Listening… tap to stop** while the customer speaks.
 - On other phones, the page records up to 1 minute. It shows **Recording** with a timer and a **Stop** button, then **Turning your voice into text…**.
-- Either way, each voice input (one tap of **Speak instead**, until it stops listening or recording) costs ₹3 + GST, paid from your credits, or ₹2 + GST on a branch with the **Google Reviews Annual Pack**. A pause while speaking is not a new voice input.
+- Either way, each voice input (one tap of **Speak instead**, until it stops listening or recording) is charged from your credits, at a lower rate on a branch with the **Google Reviews Annual Pack**. A pause while speaking is not a new voice input.
 - Each branch takes up to 100 voice inputs a day, with or without the pack.
 
 The recording is never stored. It is turned into text and dropped.
@@ -348,14 +348,14 @@ Make a new code if your link was shared somewhere you don't want it.
 | **Suggest with AI** gives no questions | The AI model didn't answer. | Try again in a minute, or check the model in **Google Reviews** → **Settings**. |
 | **Use up to 12 names.**, **Each name must be 2 to 40 characters.** or **You already have this name.** | A group has too many names, a name is too short or too long, or it is a repeat. | Remove or shorten names, then click **Save names**. |
 | **Choose one of the listed languages.** | The page language isn't one of the 11 languages. | Pick a language from **Page language**. |
-| Customers don't see **Speak instead** | **Voice input** is off, their phone can neither type speech nor record, your credits can't cover a voice input (₹3, or ₹2 with the Annual Pack), or the branch has had 100 voice inputs today. | Turn on **Voice input** under **More settings**, or [add funds](../add-funds.md). After 100 voice inputs, voice comes back the next day. Customers can still type. |
+| Customers don't see **Speak instead** | **Voice input** is off, their phone can neither type speech nor record, your credits can't cover a voice input, or the branch has had 100 voice inputs today. | Turn on **Voice input** under **More settings**, or [add funds](../add-funds.md). After 100 voice inputs, voice comes back the next day. Customers can still type. |
 | Customers see **Voice input isn't available right now. Please type instead.** | The branch has had 100 voice inputs today. | No fix needed. Customers can type, and voice input comes back the next day. |
 | The website widget reads **These reviews are not available.** | **Website widget** or **Page is live** is off, or the page has no review link. | Turn on **Website widget** and **Page is live**, click **Save settings**, and finish setup. |
 | The website widget reads **No Google reviews to show yet.** | Google returned no reviews for your listing. | No fix needed. Reviews show once Google has them, within a day. |
 | The website widget reads **Please try again in a few minutes.** | The widget was loaded many times from one network in a few minutes. | Wait 5 minutes and reload the page. |
 | **No review link yet** | No listing is confirmed and no link is pasted. The page stays closed. | Click **Find my business**, or paste your review link. |
 | Customers see **This review link is not active** | **Page is live** is off, a new QR code was made, or no review link is set. | Turn on **Page is live**, share the current link, or finish setup. |
-| Customers see **Drafts aren't available right now. Tap Write it myself; a few words are enough.** | **AI review drafts** is off, the **Daily AI limit** is reached, or the branch has no **Google Reviews Annual Pack** and your credits can't cover ₹5. | Turn on **AI review drafts**, raise the **Daily AI limit**, [add funds](../add-funds.md), or [buy the Annual Pack for the branch](buy-the-annual-pack.md). Customers can still post their own words. |
+| Customers see **Drafts aren't available right now. Tap Write it myself; a few words are enough.** | **AI review drafts** is off, the **Daily AI limit** is reached, or the branch has no **Google Reviews Annual Pack** and your credits can't cover a draft request. | Turn on **AI review drafts**, raise the **Daily AI limit**, [add funds](../add-funds.md), or [buy the Annual Pack for the branch](buy-the-annual-pack.md). Customers can still post their own words. |
 | Drafts don't mention the staff member the customer tapped | **Staff names in drafts** is off. It is off by default, because Google doesn't allow asking for specific content in reviews. | No fix needed. The name is in your private notes and stats. To let drafts mention it, turn on **Staff names in drafts** and click **Save settings**. |
 | Customers see **Too many tries. Please wait a few minutes, or write it yourself.** | Many draft requests came from one network in a few minutes. | Wait 5 minutes. Customers on their own mobile data are not affected. |
 | A printed QR code stopped working | A new QR code was made. | Print the current QR code or flyer. |

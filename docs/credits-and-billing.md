@@ -7,66 +7,31 @@ description: Understand how Ohanvi's prepaid credits work, what they are spent o
 
 Ohanvi runs on prepaid credits. You add money to your account, it becomes credits, and each paid action takes a little from that balance. The **Credits** page shows what you have, what you used, and every rupee in and out.
 
+!!! info "Prices are on ohanvi.com"
+    This help center explains how billing works, not what it costs. Current prices are on [ohanvi.com/pricing](https://ohanvi.com/pricing). The **Credits** page shows the rate behind every charge on your account.
+
 ## What credits are
 
 - **1 credit = ₹1.**
 - Credits are **prepaid**. You add them first (a recharge, also called "add funds"), and charges come off the balance as they happen.
 - Credits are spent on **WhatsApp messages, extra usage, email, AI and Events** (Event Photos).
 - Credits stay valid for **one year** from the date they are added.
-- **18% GST** is charged when you recharge, not when you spend. See [Add funds to your account](add-funds.md).
+- **GST** is charged when you recharge, not when you spend. See [Add funds to your account](add-funds.md).
 
-## Messages inside a customer chat
+## What is charged from your credits
 
-When a customer messages you, WhatsApp opens a 24-hour window. From **1 October 2026**, Meta charges for some messages sent inside it:
-
-| Message | What is charged |
+| Charge | When it comes off your credits |
 | --- | --- |
-| **Replies inside the window**, typed by your team or sent by a bot | The **first 1,000 each calendar month are free**. After that, Meta's rate for each one, which is **11.5 paise** in India. |
-| **Utility templates sent inside the window** | Meta's rate from the first message, **11.5 paise** in India. |
-| **Conversations started from a Click-to-WhatsApp ad** | Still free for the whole 72-hour window. |
+| **WhatsApp messages** | When a message is sent. Meta's charge depends on the message category and the recipient's country. Some messages inside an open 24-hour chat window are free from Meta up to a monthly limit per number; see [Meta's pricing page](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing). |
+| **Bot and automatic messages** | When a bot or automation sends a message, after any allowance your plan includes. |
+| **AI** | For each AI agent reply, and for **Speak and translate** in the inbox. Nothing is charged when no speech is heard, when the AI fails, or when the text is already in that language. See [Speak and translate in the inbox](whatsapp/speak-and-translate-in-the-inbox.md). |
+| **Email** | For each email sent through Ohanvi's email sender. |
+| **Google Reviews** | For AI review drafts and voice input on your review page, unless a branch has the **Google Reviews Annual Pack**. See [Buy the Annual Pack for a branch](google-reviews/buy-the-annual-pack.md). |
+| **Events** | For photo storage and face recognition, on top of your plan fee. See [Events pricing and usage](event-photos/pricing-and-usage.md). |
 
-While a chat's window is open, its header shows how many of those free messages are left this month on that WhatsApp number, for example **844 of 1,000 free left**. It goes down as messages are sent.
+While a chat's window is open, its header shows how many of Meta's free messages are left this month on that WhatsApp number, for example **844 of 1,000 free left**. It goes down as messages are sent.
 
-!!! note "This is Meta's charge, not ours"
-    These charges are Meta's. We add **no markup** on them: the amount taken from your credits is Meta's rate and nothing more. If a bot sends the message, your plan's **automated message** allowance and rate still apply as they do today.
-
-## AI in the inbox
-
-**Speak and translate** in the WhatsApp inbox takes these amounts from your credits:
-
-| Action | What is charged |
-| --- | --- |
-| **Speech** (speaking a reply) | **₹1.50** per started minute of recording. |
-| **Voice note** (your reply spoken back in the customer's language) | **1.5 paise** per character, charged when the voice note is made, even if you discard the preview. |
-| **Text translation** | **20 paise** each: a draft, or a message into one language. A message is charged the first time only; reopening it is free for your whole team. |
-
-Nothing is charged when no speech is heard, when the AI fails, or when the text is already in that language. Rates can differ on custom plans. See [Speak and translate in the inbox](whatsapp/speak-and-translate-in-the-inbox.md).
-
-## Google Reviews
-
-Your Google review page is paid from your credits at these prices:
-
-| Action | What is charged |
-| --- | --- |
-| **AI review drafts** (a customer taps **Write my review**) | **₹5 + GST** per request that returns drafts, up to 3 drafts. Free on a branch with the **Google Reviews Annual Pack**. |
-| **Voice input** (a customer speaks their review) | **₹3 + GST** per voice input (one tap of **Speak instead**), or **₹2 + GST** on a branch with the Annual Pack. Charged whether the customer's phone or our AI turns the speech into text. |
-| **Google Reviews Annual Pack** | **₹1,000 + GST** per branch, for 1 year. See [Buy the Annual Pack for a branch](google-reviews/buy-the-annual-pack.md). |
-
-GST was paid when you added funds, so your credits go down by the price before GST: ₹5, ₹3, ₹2 or ₹1,000. A draft request that returns no drafts costs nothing. Voice input is hidden when your credits can't pay for it. **Suggest with AI** questions and AI flyer backgrounds are free. See [Add-on packs and usage limits](billing/packs-and-usage-limits.md).
-
-## Events
-
-Event Photos is charged from your credits, on top of your plan fee, at your plan's rates:
-
-| Usage | What is charged |
-| --- | --- |
-| **Storage** | Per GB-month on the original photos, billed each day. A photo's first 90 days are at the active rate, from **₹5** on **Pay as you go** to **₹3** on Growth and up. From day 91 it is at the lower archive rate. |
-| **Face recognition** | Once per photo, from **12 paise** on **Pay as you go** to **5 paise** on Growth and up. Guest selfies are free. |
-
-Each upload is billed for storage for at least a minimum period: 90, 60 or 30 days, depending on your plan. When your credits are empty, only face recognition pauses. New photos wait, marked **Waiting for credit**, until you recharge. See [Events pricing and usage](event-photos/pricing-and-usage.md) for every plan's rates.
-
-!!! note "Charges show as a preview for now"
-    Until Events billing is switched on, Events charges show on **Plan & usage** as a preview. Nothing is taken from your credits.
+For every current price, see [ohanvi.com/pricing](https://ohanvi.com/pricing).
 
 ## Before you start
 

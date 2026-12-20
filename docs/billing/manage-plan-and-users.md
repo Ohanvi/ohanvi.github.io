@@ -1,6 +1,6 @@
 ---
 title: Manage your plan and users
-description: See your current Ohanvi plan and user count, switch to another plan, undo a pending change, cancel, and understand trial, grace and expiry.
+description: See your current Ohanvi plan and user count, switch to another plan, undo a pending change, cancel, and understand grace and expiry.
 ---
 
 # Manage your plan and users
@@ -24,7 +24,7 @@ Use the **Billing** page to see which plan your workspace is on and how many use
 
     | Field | What it tells you |
     | --- | --- |
-    | Plan name and status badge | Your plan, for example **Pay as you go**, and whether it is on trial, active or overdue. |
+    | Plan name and status badge | Your plan, for example **Pay as you go**, and whether it is active or overdue. |
     | **Billed monthly** | How often the plan is billed. |
     | **Users** | Active users against the plan's limit, for example **4 of 5**. |
     | **Cycle** | The billing period, for example **Monthly**. |
@@ -69,7 +69,6 @@ A plan you picked but that is not active yet shows under the plan card as **Movi
 
 | Status | What you see | What you can do |
 | --- | --- | --- |
-| Trial | In the last days, a banner **[n] days left in your free trial — pick a plan to keep every module.** Nothing is charged automatically during the trial. | Click **View plans** and pick a plan. |
 | Active | No banner. | Use every module in your plan. |
 | Grace (payment overdue) | A banner **Your payment is overdue. Access ends in [n] days — renew to stay active.** You keep full access for the grace period of [LIMIT] days, and get a reminder email every 3 days. | Click **Renew now**, or pay the open invoice under **Invoices**. |
 | Expired or cancelled | A banner **Your subscription has ended. Choose a plan to restore access to your modules.** Actions in paid modules are refused with **No active licence for your organisation — contact your administrator to renew.** | Click **Choose a plan**. |

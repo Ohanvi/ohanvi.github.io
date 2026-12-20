@@ -26,7 +26,7 @@ The buttons at the top of the page:
 
 ### Read your plan
 
-The first card shows your plan's name, marked **Your plan**, and its Events rates. On **Starter** it reads **Storage ₹4 per GB-month for a photo's first 90 days, then ₹3. Face recognition 6 paise per photo. Each upload is billed for at least 60 days.**
+The first card shows your plan's name, marked **Your plan**, and its Events rates. For example: **Storage ₹… per GB-month for a photo's first 90 days, then ₹…. Face recognition … paise per photo. Each upload is billed for at least … days.**
 
 Under it, the card reads **Events usage is charged from your wallet, on top of your plan fee.** and shows your **Wallet balance**. The wallet is your credit balance.
 

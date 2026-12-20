@@ -88,8 +88,8 @@ On the **Docs** tab, click **Tally scripts** to download 2 Windows scripts that 
 - **Charged on delivery**
 - **Recipients in E.164 (8–15 digits)** — include the country code, for example +919876543210.
 - **Templates open conversations outside the 24-hour window** — use **Text** only within 24 hours of the customer's last message. See [Create a WhatsApp message template](../whatsapp/create-message-template.md).
-- **A utility template sent through the API costs Meta's rate plus 8 paise** from your credits.
-- **Pay as you go includes 10,000 API messages a month.** Paid plans have no limit. Past 10,000 on **Pay as you go**, calls are refused with a message to choose a plan.
+- **A utility template sent through the API is charged from your credits**: Meta's rate plus our fee. See [ohanvi.com/pricing](https://ohanvi.com/pricing).
+- **Pay as you go has a monthly limit on API messages.** Past it, calls are refused with a message to choose a plan. Paid plans have no limit.
 
 ## Video walkthrough
 

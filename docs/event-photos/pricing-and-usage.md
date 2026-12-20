@@ -1,11 +1,14 @@
 ---
 title: Events pricing and usage
-description: What Event Photos costs on each plan, how photo storage and face recognition are charged from your credits, and what happens when credits run out.
+description: How photo storage and face recognition are charged from your credits, and what happens when credits run out.
 ---
 
 # Events pricing and usage
 
 Event Photos is charged by use, on top of your plan fee. You pay for the storage your photos take up and for face recognition, once per photo. Both come out of your prepaid credits, at your plan's rates.
+
+!!! info "Prices are on ohanvi.com"
+    This help center explains how billing works, not what it costs. Current prices are on [ohanvi.com/pricing](https://ohanvi.com/pricing). The **Credits** page shows the rate behind every charge on your account.
 
 !!! note "Charges show as a preview for now"
     Until Events billing is switched on, **Plan & usage** shows **Preview: these charges aren't being taken yet.** Your usage is measured and priced, but nothing comes off your credits, and face recognition never pauses. Usage from the preview is not charged later.
@@ -15,21 +18,11 @@ Event Photos is charged by use, on top of your plan fee. You pay for the storage
 - **Your plan fee.** You pay it as you do today. See [Compare plans and pricing](../billing/plans-and-pricing.md).
 - **Events usage.** Storage and face recognition, charged from your credits at your plan's rates, on top of the plan fee.
 
-For example, on **Starter** you pay the ₹599 plan fee. If your Events usage that month comes to ₹200, you pay ₹799 in all.
-
 The app calls your credit balance the **wallet** on the Events pages. It is the same balance. See [Credits and billing in Ohanvi](../credits-and-billing.md).
 
-## Rates by plan
+## Rates
 
-| | Pay as you go | Starter | Growth | Scale | Pro |
-| --- | --- | --- | --- | --- | --- |
-| **Plan fee** (per month) | ₹0 | ₹599 | ₹1,099 | ₹2,599 | ₹5,099 |
-| **Minimum storage period** per upload | 90 days | 60 days | 30 days | 30 days | 30 days |
-| **Active storage**, per GB-month (a photo's first 90 days) | ₹5 | ₹4 | ₹3 | ₹3 | ₹3 |
-| **Archive storage**, per GB-month (from day 91) | ₹3.5 | ₹3 | ₹2 | ₹2 | ₹2 |
-| **Face recognition**, per photo | 12 paise | 6 paise | 5 paise | 5 paise | 5 paise |
-
-Enterprise gets the Pro rates. If your workspace has custom prices, they can differ. **Plan & usage** always shows the rates you are charged. See [Read your Events plan and usage](plan-and-usage.md).
+Each plan has its own rates for active storage, archive storage and face recognition, and its own minimum storage period. **Plan & usage** always shows the rates you are charged. See [Read your Events plan and usage](plan-and-usage.md). Current prices are on [ohanvi.com/pricing](https://ohanvi.com/pricing).
 
 ## How storage is charged
 
@@ -46,7 +39,7 @@ Enterprise gets the Pro rates. If your workspace has custom prices, they can dif
 
 Each upload is billed for at least your plan's minimum storage period, counting the upload day. If you delete a photo sooner, its storage is still billed until that period ends.
 
-For example, on **Starter** the period is 60 days. A photo uploaded on 1 November and deleted on 10 November is billed until 30 December.
+For example, with a 60-day period, a photo uploaded on 1 November and deleted on 10 November is billed until 30 December.
 
 The same applies when you delete an event, or when an event leaves the Bin for good.
 
@@ -73,28 +66,18 @@ Waiting photos in an expired event, or in an event in the Bin, keep waiting. Pho
 
 ## Free trial and Shopify billing
 
-- **Free trial.** Events usage is free during your free trial. Your statement still lists each use, at ₹0, marked free during trial.
+- **Free trial.** Events usage is free during your free trial. Your statement still lists each use, with no charge, marked free during trial.
 - **Billed through Shopify.** A workspace billed through Shopify is not charged for Events at the moment. See [Manage a plan billed through Shopify](../billing/shopify-billed-accounts.md).
 
-## A month on the Starter plan
+## How a month adds up
 
-A studio on **Starter** in November (30 days):
+Your Events usage for a month is the sum of:
 
-- It stores 30 GB of photos less than 90 days old all month.
-- It stores 10 GB of older photos, which are in archive.
-- On 15 November it uploads a wedding: 2,500 photos, 20 GB. The wedding is stored for 16 days in November.
+- **Active storage**: the GB in their first 90 days × your active rate, for each day stored.
+- **Archive storage**: the GB from day 91 × your archive rate, for each day stored.
+- **Face recognition**: the photos checked × your rate per photo.
 
-| Charge | How it is worked out | Amount |
-| --- | --- | --- |
-| Active storage, 30 GB all month | 30 GB × ₹4 | ₹120.00 |
-| Active storage, the 20 GB wedding | 20 GB × ₹4 × 16 ÷ 30 days | ₹42.67 |
-| Archive storage, 10 GB all month | 10 GB × ₹3 | ₹30.00 |
-| Face recognition, the wedding's photos | 2,500 photos × 6 paise | ₹150.00 |
-| **Events usage, from your credits** | | **₹342.67** |
-| **Plan fee** | | **₹599.00** |
-| **Total for November** | | **₹941.67** |
-
-From the wedding photos' day 91, they are billed at the archive rate. Its 20 GB then costs ₹3 per GB-month instead of ₹4: ₹60 a month.
+Your plan fee is added on top. **Plan & usage** shows the running total for the month.
 
 ## Where to see your charges
 
@@ -121,7 +104,7 @@ No. Archive is only a lower price. Photos don't move, and open and download as b
 Delete photos and events you no longer need. They stop counting once the minimum storage period has passed. An event in the Bin still counts until it is deleted for good.
 
 **Does a bigger plan cost less for Events?**
-Growth, Scale and Pro have lower rates and a 30-day minimum storage period. Compare them on **Plan & usage** under **Compare plans**.
+Rates and the minimum storage period differ by plan. Compare them on **Plan & usage** under **Compare plans**, or on [ohanvi.com/pricing](https://ohanvi.com/pricing).
 
 **Are guest selfies charged?**
 No. Only the photos in your events are charged.

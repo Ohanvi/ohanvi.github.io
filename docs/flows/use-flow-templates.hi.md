@@ -33,6 +33,9 @@ description: Start from library खोलें, तैयार स्टार
 | **Send an instant Google Meet link** | फ़ॉर्म सबमिट होते ही Meet रूम बना देता है और लिंक WhatsApp पर भेजता है। कैलेंडर इनवाइट नहीं बनता। |
 | **Turn Google Form responses into CRM leads** | आपके Google Form पर जवाब आने पर उस व्यक्ति को CRM में लीड के रूप में सेव करता है। साथ ही जवाब को Google Sheet में जोड़ता है। |
 | **Save Google Form responses to Google Contacts** | आपके Google Form पर जवाब आने पर उस व्यक्ति को Google Contacts में जोड़ता है। वह पहले से मौजूद हो, तो उसकी जानकारी अपडेट कर देता है। |
+| **AI receptionist for a clinic** | कोई आपके WhatsApp नंबर पर मैसेज करे, तो AI एजेंट उसका अपॉइंटमेंट बुक, आगे-पीछे या कैंसल करता है। फ़ोटो या न चलने वाले वॉइस नोट पर नरमी से कहता है कि कृपया टाइप करें। एजेंट मदद न कर पाए, तो आपकी टीम को Telegram पर अलर्ट जाता है। देखें [AI रिसेप्शनिस्ट बनाएँ](build-an-ai-receptionist.md)। |
+| **Appointment reminder on WhatsApp** | जिस अपॉइंटमेंट का समय अभी तय है, उसका रिमाइंडर देय होने पर आपके Approved टेम्प्लेट से भेजता है। देखें [AI रिसेप्शनिस्ट बनाएँ](build-an-ai-receptionist.md#send-reminders-through-a-flow)। |
+| **Missed appointment follow-up** | अपॉइंटमेंट मिस के रूप में मार्क होने पर 1 घंटा रुकता है, फिर WhatsApp पर मरीज़ को नया समय सुझाता है। |
 | **Publish everywhere** | पोस्ट तैयार होने पर उसे चुने हुए हर चैनल पर भेजता है। फिर दर्ज करता है कि कैसा रहा। |
 | **Only promote big posts** | पोस्ट तैयार होने पर पहले एक शर्त जाँचता है। शर्त लागू न हो, तो चुपचाप रुक जाता है। |
 | **Give drafts a breather** | ड्राफ़्ट बनने पर उसके साथ कुछ करने से पहले थोड़ी देर रुकता है। |

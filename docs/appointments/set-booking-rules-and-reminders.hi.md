@@ -54,6 +54,10 @@ description: तय करें कि बुकिंग कब अपने-�
 
 Ohanvi टेम्प्लेट के पहले वेरिएबल में सर्विस का नाम भरता है। दूसरे में अपॉइंटमेंट की तारीख और समय भरता है, आपके बिज़नेस के टाइमज़ोन के हिसाब से। इस बीच अपॉइंटमेंट कैंसल हो गया या आगे-पीछे हो गया, तो रिमाइंडर नहीं जाता।
 
+#### फ़्लो से रिमाइंडर भेजें { #send-reminders-through-a-flow }
+
+मैसेज बदलना हो या स्टेप जोड़ने हों, तो **Let an automation flow send the reminder** चालू करें। स्विच के पास लिखा होता है: **Needs a live flow that starts on "Appointment reminder is due". Without one, the template above is sent as usual.** फिर **Appointment reminder on WhatsApp** रेसिपी से एक फ़्लो पब्लिश करें। देखें [क्लिनिक या सैलून के लिए AI रिसेप्शनिस्ट बनाएँ](../flows/build-an-ai-receptionist.md#send-reminders-through-a-flow)।
+
 ### कैंसिलेशन और नो-शो के नियम सेट करें { #set-cancellation-and-no-show-rules }
 
 1. **Cancellations and no-shows** में **Cancellation notice (minutes, 0 = any time)** पर लिखें कि अपॉइंटमेंट से कितनी देर पहले तक ग्राहक WhatsApp चैट से कैंसल कर सकते हैं।
@@ -82,3 +86,4 @@ Ohanvi टेम्प्लेट के पहले वेरिएबल म
 - [प्रोवाइडर और काम के घंटे जोड़ें](add-providers.md)
 - [WhatsApp पर बुकिंग लें](take-bookings-on-whatsapp.md)
 - [अपॉइंटमेंट मैनेज करें](manage-appointments.md)
+- [क्लिनिक या सैलून के लिए AI रिसेप्शनिस्ट बनाएँ](../flows/build-an-ai-receptionist.md)

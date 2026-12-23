@@ -54,6 +54,10 @@ Reminders are off by default. The switch explains: **Off by default. Reminders a
 
 Ohanvi fills the template's first variable with the service name and the second with the appointment date and time, in your business timezone. A reminder is not sent if the appointment was cancelled or moved in the meantime.
 
+#### Send reminders through a flow
+
+To change the message or add steps, turn on **Let an automation flow send the reminder**. The switch explains: **Needs a live flow that starts on "Appointment reminder is due". Without one, the template above is sent as usual.** Then publish a flow from the **Appointment reminder on WhatsApp** recipe. See [Build an AI receptionist for a clinic or salon](../flows/build-an-ai-receptionist.md#send-reminders-through-a-flow).
+
 ### Set cancellation and no-show rules
 
 1. Under **Cancellations and no-shows**, in **Cancellation notice (minutes, 0 = any time)**, type how long before the appointment customers can still cancel from the WhatsApp chat.
@@ -82,3 +86,4 @@ Ohanvi fills the template's first variable with the service name and the second 
 - [Add providers and working hours](add-providers.md)
 - [Take bookings on WhatsApp](take-bookings-on-whatsapp.md)
 - [Manage appointments](manage-appointments.md)
+- [Build an AI receptionist for a clinic or salon](../flows/build-an-ai-receptionist.md)

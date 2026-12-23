@@ -36,6 +36,10 @@ description: Start from library खोलें, तैयार स्टार
 | **Publish everywhere** | पोस्ट तैयार होने पर उसे चुने हुए हर चैनल पर भेजता है। फिर दर्ज करता है कि कैसा रहा। |
 | **Only promote big posts** | पोस्ट तैयार होने पर पहले एक शर्त जाँचता है। शर्त लागू न हो, तो चुपचाप रुक जाता है। |
 | **Give drafts a breather** | ड्राफ़्ट बनने पर उसके साथ कुछ करने से पहले थोड़ी देर रुकता है। |
+| **AI receptionist for a clinic** | कोई आपके WhatsApp नंबर पर मैसेज करे, तो AI एजेंट उसका अपॉइंटमेंट बुक, आगे-पीछे या कैंसल करता है। फ़ोटो या न चलने वाले वॉइस नोट पर नरमी से कहता है कि कृपया टाइप करें। एजेंट मदद न कर पाए, तो आपकी टीम को Telegram पर अलर्ट जाता है। देखें [AI रिसेप्शनिस्ट बनाएँ](build-an-ai-receptionist.md)। |
+| **Appointment reminder on WhatsApp** | जिस अपॉइंटमेंट का समय अभी तय है, उसका रिमाइंडर देय होने पर आपके Approved टेम्प्लेट से भेजता है। देखें [AI रिसेप्शनिस्ट बनाएँ](build-an-ai-receptionist.md#send-reminders-through-a-flow)। |
+| **Missed appointment follow-up** | अपॉइंटमेंट मिस के रूप में मार्क होने पर 1 घंटा रुकता है, फिर WhatsApp पर मरीज़ को नया समय सुझाता है। |
+| **Ask for a Google review after an appointment** | अपॉइंटमेंट पूरा मार्क होने पर 2 घंटे रुकता है, फिर ग्राहक को WhatsApp पर आपका Google रिव्यू लिंक भेजता है। आपका रिव्यू पेज सेट न हो, तो नहीं भेजता। देखें [अपॉइंटमेंट के बाद Google रिव्यू माँगें](../google-reviews/ask-for-a-review-after-an-appointment.md)। |
 
 ### ऐप रेसिपी { #app-recipes }
 

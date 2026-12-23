@@ -1,11 +1,16 @@
 ---
 title: Automate store messages with flows
-description: Finish and publish the ready-made store automations, such as order confirmation, payment received, abandoned checkout recovery, refund update and COD verification, or build your own from store events.
+description: Every store message is sent by a flow you publish - finish the ready-made Shopify and WooCommerce automations, build the WhatsApp Store checkout, cart, bill, shipping and order messages in your own words, or build your own from store events.
 ---
 
 # Automate store messages with flows
 
 Send WhatsApp messages to shoppers when something happens in your store, such as a new order or an unfinished checkout. At the end, the store automations you want are checked, tested and running on real orders.
+
+!!! warning "Only published flows send store messages"
+    Since December 2026, Ohanvi has no built-in store messages. Nothing is sent for a store event unless you publish a flow for it. If a store had no published flow for a moment, such as order confirmation, its shoppers stop getting that message until you publish one.
+
+When a store event starts a flow, the shopper's chat in the inbox shows **Flow started — [flow name]**.
 
 ## Before you start
 
@@ -45,6 +50,25 @@ When you open **Flows**, Ohanvi adds 15 store automations as drafts. They send n
 
 !!! note "Added to existing accounts"
     If your account already had the store automations, **Payment received**, **Refund update** and **Delivery attempt failed** are added as drafts the next time you open **Flows**. Your existing automations keep their names, so the cancellation one may still read **Cancellation and refund update**. It sends cancellations only.
+
+## WhatsApp Store messages
+
+Orders placed inside WhatsApp, through your [WhatsApp Store](../store/index.md), have their own events and steps. There are no ready-made drafts or templates for them: you write every word in the flow step. A step left blank sends nothing.
+
+| Event (start the flow with it) | Step to add | What the customer gets |
+| --- | --- | --- |
+| **A customer sends a cart in WhatsApp** | **Start checkout** | Checkout starts; the address form then comes as a store message. |
+| **The WhatsApp Store has a message ready for a customer** | **Send the store message** | The address form, the payment choice, the bill, the cash-on-delivery confirmation, or the answer to a tap or reply, in your words. `{{trigger.needs}}` names the fields to fill. |
+| **A customer sends a cart in WhatsApp**, then a **Delay** | **Send a cart reminder** | A reminder about the cart. It stops by itself once they order or write again. |
+| **A bill is sent in WhatsApp**, then a **Delay** | **Remind about an unpaid bill** | One reminder while the bill can still be paid. |
+| **A WhatsApp Store order is paid**, **is cancelled**, **refund starts**, **order's address is changed** | **Send an order update** | What happened to the order. |
+| **A WhatsApp Store order ships, is out for delivery or is delivered** | **Send a shipping update** | The update with the tracking link. |
+| **A WhatsApp Store delivery fails** | **Ask what to do about a failed delivery** | Three buttons: deliver again, change address, call us. The answer goes to the courier. |
+| **A WhatsApp Store order's invoice is ready** | **Send the invoice** | The invoice PDF. |
+| **A WhatsApp Store credit note is issued** | **Send the credit note** | The credit note PDF. |
+| **A product is back in stock** | **Send back-in-stock message** (a chatbot's **Tell me when it's back** step saves the request) | Back in stock, to whoever asked to be told. |
+
+These messages go inside the customer's 24-hour WhatsApp window, as replies. After 24 hours, add your own approved template step. **Store** → **Settings** → **Messages Ohanvi sends for you** shows which moments have a live flow. See [Payments, accounts and store settings](../store/payments-accounts-and-settings.md).
 
 ## Steps
 

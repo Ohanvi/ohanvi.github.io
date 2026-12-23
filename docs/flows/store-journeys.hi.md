@@ -1,11 +1,16 @@
 ---
 title: फ़्लो से स्टोर के मैसेज ऑटोमेट करें
-description: ऑर्डर कन्फ़र्मेशन, छोड़े हुए चेकआउट की याद दिलाना और COD वेरिफ़िकेशन जैसे तैयार स्टोर ऑटोमेशन पूरे करके पब्लिश करें। या स्टोर इवेंट से अपना ऑटोमेशन बनाएँ।
+description: हर स्टोर मैसेज आपके पब्लिश किए फ़्लो से जाता है - तैयार Shopify और WooCommerce ऑटोमेशन पूरे करें, WhatsApp Store के चेकआउट, कार्ट, बिल, शिपिंग और ऑर्डर मैसेज अपने शब्दों में बनाएँ, या स्टोर इवेंट से अपना फ़्लो बनाएँ।
 ---
 
 # फ़्लो से स्टोर के मैसेज ऑटोमेट करें { #automate-store-messages-with-flows }
 
 आपके स्टोर में कुछ होने पर खरीदारों को WhatsApp मैसेज भेजें, जैसे नया ऑर्डर आना या चेकआउट अधूरा छूट जाना। इस गाइड के अंत तक आपके चुने हुए स्टोर ऑटोमेशन जाँचे और टेस्ट किए जा चुके होंगे, और असली ऑर्डर पर चल रहे होंगे।
+
+!!! warning "सिर्फ़ पब्लिश किए फ़्लो स्टोर मैसेज भेजते हैं"
+    दिसंबर 2026 से Ohanvi में कोई बिल्ट-इन स्टोर मैसेज नहीं है। किसी स्टोर इवेंट पर तभी कुछ जाता है जब आपने उसके लिए फ़्लो पब्लिश किया हो। अगर किसी मौके, जैसे ऑर्डर कन्फ़र्मेशन, के लिए पब्लिश किया फ़्लो नहीं था, तो जब तक आप फ़्लो पब्लिश न करें, खरीदारों को वह मैसेज नहीं मिलेगा।
+
+जब कोई स्टोर इवेंट फ़्लो शुरू करता है, तो इनबॉक्स में खरीदार की चैट में **Flow started — [flow name]** दिखता है।
 
 ## शुरू करने से पहले { #before-you-start }
 
@@ -36,6 +41,25 @@ description: ऑर्डर कन्फ़र्मेशन, छोड़े 
 | **Reorder reminder** | डिलीवरी के एक महीने बाद खरीदार को दोबारा ऑर्डर करने की याद दिलाता है। |
 
 **Welcome new customer**, **Browse nudge** और **Reorder reminder** मार्केटिंग मैसेज हैं। इन्हें सिर्फ़ उन कॉन्टैक्ट को भेजें जिन्होंने ऑप्ट-इन किया है।
+
+## WhatsApp Store के मैसेज { #whatsapp-store-messages }
+
+WhatsApp के अंदर, आपके [WhatsApp Store](../store/index.md) से दिए गए ऑर्डर के अपने इवेंट और स्टेप हैं। इनके लिए कोई तैयार ड्राफ़्ट या टेम्प्लेट नहीं है: हर शब्द आप फ़्लो स्टेप में लिखते हैं। खाली छोड़ा स्टेप कुछ नहीं भेजता।
+
+| इवेंट (फ़्लो इससे शुरू करें) | जोड़ने वाला स्टेप | ग्राहक को क्या मिलता है |
+| --- | --- | --- |
+| **A customer sends a cart in WhatsApp** | **Start checkout** | चेकआउट शुरू होता है; फिर पते का फ़ॉर्म स्टोर मैसेज के रूप में आता है। |
+| **The WhatsApp Store has a message ready for a customer** | **Send the store message** | पते का फ़ॉर्म, पेमेंट का चुनाव, बिल, कैश-ऑन-डिलीवरी कन्फ़र्मेशन, या किसी टैप या जवाब का उत्तर, आपके शब्दों में। `{{trigger.needs}}` बताता है कि कौन-सी जानकारी भरनी है। |
+| **A customer sends a cart in WhatsApp**, फिर **Delay** | **Send a cart reminder** | कार्ट की याद। ऑर्डर करने या फिर से लिखने पर अपने-आप रुक जाता है। |
+| **A bill is sent in WhatsApp**, फिर **Delay** | **Remind about an unpaid bill** | बिल चुकाने का समय रहते एक याद। |
+| **A WhatsApp Store order is paid**, **is cancelled**, **refund starts**, **order's address is changed** | **Send an order update** | ऑर्डर के साथ क्या हुआ। |
+| **A WhatsApp Store order ships, is out for delivery or is delivered** | **Send a shipping update** | ट्रैकिंग लिंक के साथ अपडेट। |
+| **A WhatsApp Store delivery fails** | **Ask what to do about a failed delivery** | तीन बटन: फिर से डिलीवर करें, पता बदलें, हमें कॉल करें। जवाब कूरियर को जाता है। |
+| **A WhatsApp Store order's invoice is ready** | **Send the invoice** | इनवॉइस PDF। |
+| **A WhatsApp Store credit note is issued** | **Send the credit note** | क्रेडिट नोट PDF। |
+| **A product is back in stock** | **Send back-in-stock message** (चैटबॉट का **Tell me when it's back** स्टेप अनुरोध सेव करता है) | जिसने बताने को कहा था, उसे स्टॉक वापस आने की खबर। |
+
+ये मैसेज ग्राहक की 24 घंटे वाली WhatsApp विंडो में जवाब के रूप में जाते हैं। 24 घंटे के बाद अपना Approved टेम्प्लेट स्टेप जोड़ें। **Store** → **Settings** → **Messages Ohanvi sends for you** में दिखता है कि किन मौकों का फ़्लो लाइव है। देखें [पेमेंट, अकाउंट और स्टोर सेटिंग](../store/payments-accounts-and-settings.md)।
 
 ## स्टेप { #steps }
 

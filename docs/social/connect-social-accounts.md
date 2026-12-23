@@ -19,7 +19,7 @@ Connect each social network you post to from the **Social Connections** page. Wh
 | --- | --- | --- |
 | **Google Business** | A **Business Location** | Local posts (standard, event, offer and alert), read and reply to reviews, performance metrics |
 | **Facebook** | A **Page** | Text, link and image posts, scheduled publishing, post engagement metrics |
-| **Instagram** | A **Business or Creator account** | Single-image posts, scheduled publishing |
+| **Instagram** | A **Business or Creator account** | Single-image posts, scheduled publishing; with **Direct Instagram login**, also direct messages in the [Instagram inbox](use-instagram-inbox.md) and [comments](reply-to-instagram-comments.md) |
 | **LinkedIn** | A **Company Page or Profile** | Text, link and image posts from a company page or from your own profile |
 | **Threads** | A **Profile** | Text, image and video posts, post insights |
 | **X** | A **Profile** | Text and image posts, scheduled publishing, post engagement metrics |
@@ -102,6 +102,8 @@ To reconnect, click **Reconnect** on the card and repeat the connect steps. If y
 ## Related
 
 - [Create and publish a social post](create-social-post.md)
+- [Use the Instagram inbox](use-instagram-inbox.md)
+- [Reply to Instagram comments](reply-to-instagram-comments.md)
 - [Manage your Google Business Profile](manage-google-business-profile.md)
 - [Social overview](index.md)
 

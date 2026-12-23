@@ -48,6 +48,25 @@ plugins:
           site_name: ओहानवी हेल्प सेंटर
           nav_translations:
             'Home': 'मुख्य पृष्ठ'
+            'AI Hub': 'AI हब'
+            'Make and publish an AI agent': 'AI एजेंट बनाएँ और पब्लिश करें'
+            'Train how the AI answers': 'AI के जवाब देने का तरीका सिखाएँ'
+            'Add to the Knowledge Base': 'नॉलेज बेस में जोड़ें'
+            'Set up AI calling': 'AI कॉलिंग सेट करें'
+            'Make AI calls and read the call log': 'AI कॉल करें और कॉल लॉग देखें'
+            'Older WhatsApp AI pages': 'पुराने WhatsApp AI पेज'
+            'Set up the WhatsApp AI agent': 'WhatsApp AI एजेंट सेट करें'
+            'AI Agent (now in AI Hub)': 'AI एजेंट (अब AI हब में)'
+            'IVR Calls': 'IVR कॉल'
+            'Set up IVR calls': 'IVR कॉल सेट करें'
+            'Send IVR calls': 'IVR कॉल भेजें'
+            'Build an IVR call flow': 'IVR कॉल फ़्लो बनाएँ'
+            'Read replies and the call log': 'जवाब और कॉल लॉग देखें'
+            'Store': 'स्टोर'
+            'Set up your WhatsApp Store': 'अपना WhatsApp स्टोर सेट करें'
+            'Manage store orders': 'स्टोर के ऑर्डर मैनेज करें'
+            'Products, coupons and carts': 'प्रोडक्ट, कूपन और कार्ट'
+            'Payments, accounts and settings': 'पेमेंट, अकाउंट और सेटिंग'
             'Getting Started': 'शुरुआत करें'
             'Sign up for Ohanvi': 'Ohanvi पर साइन अप करें'
             'Choose a plan after sign-up': 'साइन-अप के बाद प्लान चुनें'
@@ -179,6 +198,8 @@ plugins:
             'Social': 'सोशल'
             'Connect social accounts': 'सोशल अकाउंट कनेक्ट करें'
             'Use the Social sidebar': 'सोशल साइडबार का इस्तेमाल करें'
+            'Use the Instagram inbox': 'Instagram इनबॉक्स इस्तेमाल करें'
+            'Reply to Instagram comments': 'Instagram कमेंट का जवाब दें'
             'Insights': 'इनसाइट्स'
             'Read social insights': 'सोशल इनसाइट्स पढ़ें'
             'Explore Insights charts and one channel': 'इनसाइट्स के चार्ट और एक चैनल देखें'
@@ -447,10 +468,7 @@ nav:
           - Integration and advanced steps: whatsapp/chatbot-integration-and-advanced-steps.md
           - Test with the chat simulator: whatsapp/test-a-flow-with-the-chat-simulator.md
       - Contact: whatsapp/manage-whatsapp-contacts.md
-      - AI Agent:
-          - whatsapp/ai-agent/index.md
-          - Set up the AI agent: whatsapp/set-up-ai-agent.md
-          - Review and correct AI answers: whatsapp/review-and-correct-ai-agent-answers.md
+      - AI Agent (now in AI Hub): whatsapp/ai-agent/index.md
       - Catalog: whatsapp/set-up-whatsapp-catalog.md
       - Manage:
           - whatsapp/manage/index.md
@@ -468,6 +486,28 @@ nav:
           - Health, alerts and billing: whatsapp/health-notifications-and-billing.md
           - Media Library: whatsapp/manage-media-library.md
           - Recycle Bin: whatsapp/restore-deleted-items.md
+  - AI Hub:
+      - ai-hub/index.md
+      - Make and publish an AI agent: ai-hub/make-an-ai-agent.md
+      - Train how the AI answers: ai-hub/train-ai.md
+      - Add to the Knowledge Base: ai-hub/knowledge-base.md
+      - Set up AI calling: ai-hub/set-up-ai-calling.md
+      - Make AI calls and read the call log: ai-hub/make-ai-calls.md
+      - Older WhatsApp AI pages:
+          - Set up the WhatsApp AI agent: whatsapp/set-up-ai-agent.md
+          - Review and correct AI answers: whatsapp/review-and-correct-ai-agent-answers.md
+  - IVR Calls:
+      - ivr/index.md
+      - Set up IVR calls: ivr/set-up-ivr-calling.md
+      - Send IVR calls: ivr/send-ivr-calls.md
+      - Build an IVR call flow: ivr/build-an-ivr-call-flow.md
+      - Read replies and the call log: ivr/read-ivr-replies-and-call-log.md
+  - Store:
+      - store/index.md
+      - Set up your WhatsApp Store: store/set-up-whatsapp-store.md
+      - Manage store orders: store/manage-store-orders.md
+      - Products, coupons and carts: store/products-coupons-and-carts.md
+      - Payments, accounts and settings: store/payments-accounts-and-settings.md
   - Flows:
       - flows/index.md
       - Understand flows and the Flows list: flows/flows-overview-and-list.md
@@ -511,6 +551,9 @@ nav:
           - Connect social accounts: social/connect-social-accounts.md
           - Use the Social sidebar: social/use-the-social-sidebar.md
       - Home: social/use-social-home.md
+      - Instagram:
+          - Use the Instagram inbox: social/use-instagram-inbox.md
+          - Reply to Instagram comments: social/reply-to-instagram-comments.md
       - Insights:
           - social/insights/index.md
           - Read social insights: social/view-social-insights.md

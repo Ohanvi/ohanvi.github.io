@@ -19,7 +19,7 @@ description: Google Business, Facebook, Instagram, LinkedIn, Threads या X �
 | --- | --- | --- |
 | **Google Business** | एक **Business Location** | लोकल पोस्ट (स्टैंडर्ड, इवेंट, ऑफ़र और अलर्ट), रिव्यू पढ़ना और जवाब देना, परफ़ॉर्मेंस मेट्रिक्स देखना |
 | **Facebook** | एक **Page** | टेक्स्ट, लिंक और इमेज पोस्ट, शेड्यूल करके पब्लिश करना, पोस्ट एंगेजमेंट मेट्रिक्स देखना |
-| **Instagram** | एक **Business or Creator account** | सिंगल-इमेज पोस्ट, शेड्यूल करके पब्लिश करना |
+| **Instagram** | एक **Business or Creator account** | सिंगल-इमेज पोस्ट, शेड्यूल करके पब्लिश करना; **Direct Instagram login** से, [Instagram इनबॉक्स](use-instagram-inbox.md) में डायरेक्ट मैसेज और [कमेंट](reply-to-instagram-comments.md) भी |
 | **LinkedIn** | एक **Company Page or Profile** | कंपनी पेज से या अपनी प्रोफ़ाइल से टेक्स्ट, लिंक और इमेज पोस्ट |
 | **Threads** | एक **Profile** | टेक्स्ट, इमेज और वीडियो पोस्ट, पोस्ट इनसाइट्स देखना |
 | **X** | एक **Profile** | टेक्स्ट और इमेज पोस्ट, शेड्यूल करके पब्लिश करना, पोस्ट एंगेजमेंट मेट्रिक्स देखना |
@@ -99,5 +99,7 @@ Facebook, Instagram और LinkedIn का एक्सेस नेटवर्
 ## संबंधित गाइड { #related }
 
 - [सोशल पोस्ट बनाएँ और पब्लिश करें](create-social-post.md)
+- [Instagram इनबॉक्स इस्तेमाल करें](use-instagram-inbox.md)
+- [Instagram कमेंट का जवाब दें](reply-to-instagram-comments.md)
 - [अपनी Google Business Profile मैनेज करें](manage-google-business-profile.md)
 - [Social का ओवरव्यू](index.md)

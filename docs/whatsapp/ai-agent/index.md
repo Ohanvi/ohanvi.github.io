@@ -1,24 +1,19 @@
 ---
-title: AI Agent
-description: The AI Agent answers customer questions on WhatsApp using what you teach it about your business. A guide for every task in WhatsApp AI Agent.
+title: AI Agent (now in AI Hub)
+description: The WhatsApp AI Agent screen has moved. WhatsApp AI replies are now set up in AI Hub - AI Agents, Train AI and Knowledge Base.
 ---
 
-# AI Agent
+# AI Agent (now in AI Hub)
 
-The AI Agent answers customer questions on WhatsApp using what you teach it about your business. You can test it and publish it when you are ready.
+The **AI Agent** and **AI Vendors** screens under **WhatsApp** are gone. Your WhatsApp customers are now answered by an AI Hub agent, and old links open **AI Hub** → **AI Agents**.
 
-**Where to find it:** open **WhatsApp** in the left rail, then select **AI Agent**.
+**Where to find it:** click **AI Hub** in the left rail.
 
-![The AI Agent screen with its sections on the left and the Test your Agent panel on the right](../../assets/screenshots/whatsapp-ai-agent-0-overview.png)
-
-## Guides
-
-| Guide | Use it when |
+| You want to | Go to |
 | --- | --- |
-| [Set up the AI agent](../set-up-ai-agent.md) | You are building and publishing your agent. |
-| [Review and correct AI answers](../review-and-correct-ai-agent-answers.md) | You want to see why the agent answered a certain way and fix it. |
+| Make the agent, test it and publish it | [Make and publish an AI agent](../../ai-hub/make-an-ai-agent.md) |
+| Turn AI replies on for a WhatsApp number, set the greeting, tone and handoff, and rate answers | [Train how the AI answers](../../ai-hub/train-ai.md) |
+| Teach it your website, files, FAQs and prices | [Add to the Knowledge Base](../../ai-hub/knowledge-base.md) |
+| Let it answer and make phone calls | [Set up AI calling](../../ai-hub/set-up-ai-calling.md) |
 
-## Before you start
-
-- Your WhatsApp number is connected to Ohanvi. See [Connect your WhatsApp number](../connect-whatsapp-number.md).
-- Your role has access to this screen. If you do not see it, ask your admin.
+See [AI Hub](../../ai-hub/index.md) for everything in one place.

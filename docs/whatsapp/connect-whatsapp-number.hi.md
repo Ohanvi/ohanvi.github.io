@@ -1,6 +1,6 @@
 ---
 title: अपना WhatsApp नंबर कनेक्ट करें
-description: अपना WhatsApp Business नंबर Facebook, वेरिफ़ाइड नंबर या Cloud API क्रेडेंशियल से Ohanvi में जोड़ें, उसे चालू करें और अपने नंबर संभालें।
+description: अपना WhatsApp Business नंबर Ohanvi से जोड़ें - उसे WhatsApp Business ऐप पर रखें, पूरी तरह लाएँ, नया नंबर जोड़ें या Cloud API क्रेडेंशियल इस्तेमाल करें - फिर उसे चालू, वेरिफ़ाई और मैनेज करें।
 ---
 
 # अपना WhatsApp नंबर कनेक्ट करें { #connect-your-whatsapp-number }
@@ -18,58 +18,86 @@ description: अपना WhatsApp Business नंबर Facebook, वेरि�
 
 ### कनेक्ट करने का तरीका चुनें { #choose-how-to-connect }
 
-1. लेफ़्ट रेल में **WhatsApp** खोलें, फिर **Dashboard** चुनें। जब तक कोई नंबर कनेक्ट नहीं होता, यहाँ **Connect WhatsApp** स्क्रीन खुलती है।
-2. **How do you want to connect?** के नीचे कोई एक तरीका चुनें:
+1. लेफ़्ट रेल में **WhatsApp** खोलें, फिर **Dashboard** चुनें। नंबर कनेक्ट होने तक यहाँ **Connect your WhatsApp number** स्क्रीन खुलती है। ऊपर के स्टेज **Connect**, **Verify** और **Go live** हैं।
+2. **Is this number on WhatsApp today?** का जवाब दें। एक कार्ड चुनें:
 
-    | तरीका | कब चुनें |
-    | --- | --- |
-    | **New number** | आप Meta के पॉपअप से नया नंबर बनाना और वेरिफ़ाई करना चाहते हैं। |
-    | **Verified number** | आपका नंबर Meta पर पहले से वेरिफ़ाइड है। एक्सेस टोकन अपने-आप आ जाता है। |
-    | **WhatsApp Business app** | आप अपने फ़ोन से चैट करते रहना चाहते हैं। कैंपेन, बॉट और शेयर्ड इनबॉक्स के लिए Ohanvi वही नंबर इस्तेमाल करता है। |
-    | **Cloud API credentials** | Meta से मिला परमानेंट एक्सेस टोकन और ID आपके पास पहले से हैं। |
+    | जवाब | क्या होता है | आपको चाहिए |
+    | --- | --- | --- |
+    | **Yes — on the WhatsApp Business app** (Recommended) | अपने फ़ोन से चैट करते रहें। Ohanvi उसी नंबर को कैंपेन, बॉट और शेयर्ड इनबॉक्स के लिए इस्तेमाल करता है। | WhatsApp Business खुला हुआ आपका फ़ोन। |
+    | **Yes — and I'll move it fully to Ohanvi** | नंबर फ़ोन ऐप से हटकर सिर्फ़ यहाँ चलता है। ज़्यादा मैसेज वाली टीमों के लिए सबसे अच्छा। | पहले WhatsApp ऐप से नंबर डिलीट करना। |
+    | **No — it's a new number** | ऐसा नंबर जो कभी WhatsApp पर नहीं रहा। Meta उस पर 6 अंकों का कोड भेजेगा। | वह फ़ोन जिस पर इस नंबर के SMS या कॉल आते हैं। |
+    | **I have Cloud API credentials** (डेवलपर के लिए) | Meta ऐप पहले से है? अपना access token, WABA ID और Phone Number ID पेस्ट करें और तुरंत लाइव हों। | Meta का स्थायी System User token। |
 
-बाद में दूसरा या तीसरा नंबर जोड़ना हो, तो **Configuration** में **Add number** पर क्लिक करें। वही पेज और वही तरीके खुलेंगे। देखें [कई WhatsApp नंबर चलाएँ](run-multiple-whatsapp-numbers.md)।
+3. **Continue** पर क्लिक करें। ऊपर की लाइन में आपका जवाब दिखता है, जैसे **New number · Change**। दोबारा चुनने के लिए उस पर क्लिक करें।
 
-आप प्रोफ़ाइल मेन्यू से भी शुरू कर सकते हैं। अपने नाम के पहले अक्षरों पर क्लिक करें, फिर **Settings** → **Connectors** खोलें। इसके बाद **WhatsApp (Meta)** कार्ड पर **Set up WhatsApp** पर क्लिक करें।
+![Connect your WhatsApp number, जिसमें सवाल Is this number on WhatsApp today और उसके चार जवाब हैं](../assets/screenshots/whatsapp-connect-1-question.png)
 
-### नया नंबर कनेक्ट करें { #connect-a-new-number }
+बाद में दूसरा या तीसरा नंबर जोड़ने के लिए **Configuration** में **Add number** पर क्लिक करें। वही स्क्रीन **Add a WhatsApp number** के रूप में खुलती है — **Connect another number. Your existing numbers stay as they are.** देखें [कई WhatsApp नंबर चलाएँ](run-multiple-whatsapp-numbers.md)।
 
-1. **New number** चुनें। **Business details** स्टेप खुलेगा।
-2. **WhatsApp phone number** में देश चुनें और नंबर लिखें।
-3. **Business display name** में वह नाम लिखें जो ग्राहकों को दिखेगा।
-4. **Business website (optional)** में अपनी ऑफ़िशियल वेबसाइट डालें। न डालें, तो Meta बाद में ऑफ़िशियल दस्तावेज़ माँगेगा।
-5. **Business category** में सबसे मिलती-जुलती कैटेगरी चुनें। फिर **Next step** पर क्लिक करें। **Link Facebook** स्टेप खुलेगा।
-6. **Continue with Facebook** पर क्लिक करें। Meta का पॉपअप खुलेगा।
-7. पॉपअप में अपने Meta Business Manager एडमिन के नाम से साइन इन करें और परमिशन दें।
-8. अपना बिज़नेस पोर्टफ़ोलियो चुनें। फिर नया WhatsApp Business अकाउंट और प्रोफ़ाइल बनाएँ।
-9. **Add a new number** चुनें। **Text message** या **Phone call** चुनें, फिर Meta जो कोड भेजे, वह डालें।
-10. पॉपअप के सारे स्टेप पूरे करें। Ohanvi कनेक्शन सेव कर लेगा और आपका **Dashboard** खोल देगा।
+!!! note "कंप्यूटर इस्तेमाल करें"
+    Facebook से कनेक्ट करना वेब ऐप पर काम करता है। मोबाइल पर स्क्रीन **Connecting with Facebook works on the web app** दिखाती है। अपने कंप्यूटर के ब्राउज़र में Ohanvi खोलें, या Cloud API क्रेडेंशियल इस्तेमाल करें।
 
-!!! tip "सुझाव"
-    Meta के **Get a free WhatsApp number** ऑप्शन से मिला नंबर Click-to-WhatsApp ऐड के लिए इस्तेमाल नहीं हो सकता। कनेक्ट करने के बाद उसके लिए ऑफ़िशियल दस्तावेज़ भी देने पड़ते हैं। इसकी जगह **Add a new number** चुनें।
+### WhatsApp Business ऐप वाला नंबर कनेक्ट करें { #connect-a-number-on-the-whatsapp-business-app }
+
+आपका नंबर फ़ोन पर ही रहता है, और Ohanvi आपकी चैट और कॉन्टैक्ट ले आता है।
+
+1. **Yes — on the WhatsApp Business app** चुनें और **Continue** पर क्लिक करें।
+2. **You need** जाँचें: WhatsApp Business ऐप पर आपका नंबर, वर्ज़न 2.24.17 या नया, और वह फ़ोन आपके हाथ में। उस पर एक कोड स्कैन करना होगा।
+3. **Continue with Facebook** पर क्लिक करें। Facebook विंडो खुलती है। उसमें लॉग इन करें और अपना बिज़नेस चुनें, फिर **Connect your existing WhatsApp Business app** चुनें और अपना नंबर डालें।
+4. फ़ोन पर WhatsApp का मैसेज खोलें और QR कोड स्कैन करें।
+5. पूछे जाने पर **Share chat history** चुनें, ताकि पिछले 6 महीने की चैट Ohanvi में आ जाएँ।
+6. **Number connected** का इंतज़ार करें। फिर स्क्रीन पर **Importing your chats…** और **Importing your phone contacts…** प्रोग्रेस के साथ दिखते हैं। पूरा होने पर आपकी चैट Team Inbox में और फ़ोन के कॉन्टैक्ट Ohanvi में होते हैं।
+
+ध्यान रखें:
+
+- फ़ोन से भेजे मैसेज मुफ़्त रहते हैं।
+- ग्रुप चैट और कॉल सिर्फ़ फ़ोन पर रहते हैं।
+- फ़ोन पर ब्रॉडकास्ट लिस्ट सिर्फ़ पढ़ने लायक हो जाती हैं।
+- लिंक्ड डिवाइस (WhatsApp Web, डेस्कटॉप) एक बार साइन आउट होते हैं। उन्हें फिर से लिंक करें।
+- हर 14 दिन में कम से कम एक बार फ़ोन पर ऐप खोलें, वरना लिंक बंद हो जाता है।
+- Ohanvi इस नंबर से एक सेकंड में 20 मैसेज तक भेजता है।
+
+अगर नंबर पर्सनल WhatsApp पर है, तो पहले फ़ोन पर उसे Business ऐप में ले जाएँ।
+
+### नया नंबर कनेक्ट करें, या नंबर पूरी तरह Ohanvi पर लाएँ { #connect-a-new-number-or-move-a-number-fully-to-ohanvi }
+
+1. **No — it's a new number** चुनें (या WhatsApp ऐप से नंबर डिलीट करने के बाद **Yes — and I'll move it fully to Ohanvi**) और **Continue** पर क्लिक करें।
+2. **Your business details** में **WhatsApp number**, **Business name** (WhatsApp पर ग्राहकों को दिखता है), **Business category** और **Website (recommended)** भरें। वेबसाइट से Meta बिना दस्तावेज़ माँगे मंज़ूरी दे पाता है। हम ये Meta के पॉपअप में भर देते हैं, ताकि आपको दोबारा न लिखना पड़े।
+3. **HAVE THESE READY** जाँचें: आपके Meta बिज़नेस का एडमिन Facebook लॉगिन, और कोड पाने के लिए इस नंबर वाला फ़ोन।
+4. **Continue with Facebook** पर क्लिक करें। पॉपअप खुलता है (लगभग 2 मिनट)। उसमें:
+    1. लॉग इन करें और Meta जो परमिशन माँगे, दें।
+    2. अपना मौजूदा बिज़नेस पोर्टफ़ोलियो चुनें — आपकी जानकारी पहले से भरी होती है।
+    3. नया WhatsApp Business अकाउंट और प्रोफ़ाइल बनाएँ — अगर आपने पहले कोई और WhatsApp टूल इस्तेमाल किया हो तो यही सबसे अच्छा है।
+    4. **Add a new number** चुनें और Meta का भेजा कोड डालें।
+5. पॉपअप पूरा करें। Ohanvi कनेक्शन सेव करके आपका **Dashboard** खोलता है।
+
+![नए नंबर के लिए Your business details, जिसमें WhatsApp number, Business name, Website, Business category और Continue with Facebook हैं](../assets/screenshots/whatsapp-connect-2-new-number.png)
+
+!!! tip ""Get a free WhatsApp number" न चुनें"
+    इससे Click-to-WhatsApp विज्ञापन नहीं चलते, और Meta बाद में दस्तावेज़ माँगता है। इसकी जगह **Add a new number** चुनें।
 
 ### Meta पर पहले से वेरिफ़ाइड नंबर कनेक्ट करें { #connect-a-number-already-verified-on-meta }
 
-1. **Verified number** चुनें।
-2. **WhatsApp phone number**, **Business display name** और **Business category** भरें।
-3. **Continue with Facebook** पर क्लिक करें।
-4. पॉपअप में अपना मौजूदा बिज़नेस पोर्टफ़ोलियो, WhatsApp Business अकाउंट और फ़ोन नंबर चुनें। यहाँ कोई कोड नहीं डालना पड़ता।
+अगर आपका नंबर पहले से WhatsApp Business Platform पर है, जैसे किसी दूसरे प्रोवाइडर के पास, तो token Meta से अपने-आप आ जाता है।
 
-जानकारी खुद डालनी हो, तो **Enter API credentials manually** पर क्लिक करें। **Phone Number ID**, **WABA ID**, **Meta Business Manager ID** और **Access Token** भरें, फिर **Save & Connect** पर क्लिक करें।
+1. **Continue with Facebook** पर क्लिक करें और अपना मौजूदा बिज़नेस पोर्टफ़ोलियो, WhatsApp Business अकाउंट और फ़ोन नंबर चुनें। कोड की ज़रूरत नहीं।
+2. जानकारी हाथ से डालने के लिए **Enter API credentials manually** पर क्लिक करें। **Phone Number ID**, **WABA ID**, **Meta Business Manager ID** और **Access Token** भरें, फिर **Save & Connect** पर क्लिक करें।
+
+किसी दूसरे प्रोवाइडर से नंबर लाने के लिए देखें [अपना नंबर Ohanvi पर लाएँ](migrate-to-ohanvi.md)।
 
 ### Cloud API क्रेडेंशियल से कनेक्ट करें { #connect-with-cloud-api-credentials }
 
-1. **Cloud API credentials** चुनें।
+1. **I have Cloud API credentials** चुनें और **Continue** पर क्लिक करें।
 2. अपना **Permanent access token** पेस्ट करें।
-3. **WhatsApp Business Account ID (WABA ID)**, **Phone Number ID** और **Meta Business Manager ID** भरें।
-4. **Configuration name** वैसा ही रखें या बदल दें। पहले से **Cloud API** लिखा होता है।
-5. **Webhook verify token** कॉपी करें। यही टोकन Meta → App Dashboard → WhatsApp → Configuration → Webhooks में पेस्ट करें।
-6. **Verify & Connect WhatsApp** पर क्लिक करें। Meta टोकन मान ले, तो **Opening your dashboard…** दिखेगा।
+3. **WhatsApp Business Account ID (WABA ID)**, **Phone Number ID** और, चाहें तो, **Meta Business Manager ID** भरें।
+4. **Configuration name** रहने दें या बदलें। डिफ़ॉल्ट **Cloud API** है।
+5. **Webhook verify token** कॉपी करें। वही token Meta → App Dashboard → WhatsApp → Configuration → Webhooks में पेस्ट करें।
+6. **Verify & Connect WhatsApp** पर क्लिक करें। Meta token मान ले, तो **Opening your dashboard…** दिखता है।
 
-!!! warning "चेतावनी: स्थायी टोकन इस्तेमाल करें"
-    Meta Developer Console → API Setup से कॉपी किया टोकन 24 घंटे में एक्सपायर हो जाता है, और मैसेज जाना बंद हो जाता है। Meta Business Settings से परमानेंट System User टोकन इस्तेमाल करें।
+!!! warning "स्थायी token इस्तेमाल करें"
+    Meta Developer Console → API Setup से कॉपी किए token 24 घंटे में खत्म हो जाते हैं, और मैसेज जाना बंद हो जाता है। Meta Business Settings का स्थायी System User token इस्तेमाल करें। Meta के स्टेप के लिए **Meta: create a System User token** पर क्लिक करें।
 
-अभी तक Meta अकाउंट नहीं है? **No credentials? Get Cloud API access →** पर क्लिक करें। **Cloud API Access** पेज खुलेगा। आप चाहें तो **Apply for Assisted Setup** चुनें, तो Ohanvi टीम आपका Meta सेट कर देगी। या **How to apply on Meta yourself** के स्टेप खुद फ़ॉलो करें।
+Meta अकाउंट अभी नहीं है? **No credentials? Get Cloud API access →** पर क्लिक करें। **Cloud API Access** पेज खुलता है। Ohanvi टीम से Meta सेट करवाने के लिए **Apply for Assisted Setup** चुनें, या **How to apply on Meta yourself** फ़ॉलो करें।
 
 ### नंबर चालू करें { #activate-the-number }
 
@@ -81,6 +109,18 @@ Meta ने नंबर अभी चालू नहीं किया है
 4. **Register & activate your number** के नीचे 6 अंकों का PIN सेट करें। यह Meta की टू-स्टेप वेरिफ़िकेशन का PIN है। फिर **Register & Activate** पर क्लिक करें।
 
 PIN संभालकर रखें। आगे कभी नंबर दोबारा रजिस्टर करना पड़े, तो यह PIN चाहिए होगा।
+
+### Meta जिस नंबर के बारे में पूछे, उसे वेरिफ़ाई करें { #verify-a-number-meta-asks-about }
+
+कभी-कभी Meta किसी कनेक्टेड नंबर को दोबारा वेरिफ़ाई करवाना चाहता है। तब तक उससे मैसेज रुके रहते हैं। **Configuration** में उस नंबर पर **Meta wants this number verified** दिखता है।
+
+1. नीचे-बाएँ कोने में अपने नाम के अक्षरों पर क्लिक करें, फिर **Settings** → **WhatsApp** → **Configuration**।
+2. नंबर पर **Verify number** पर क्लिक करें।
+3. **SMS** या **Voice call** चुनें, फिर **Send code** पर क्लिक करें। **Code sent by SMS to [नंबर].** या **Meta is calling [नंबर] with the code.** लाइन दिखती है। Meta का कोड पहले से है? उसे सीधे डालें। कोड लगभग 10 मिनट चलता है।
+4. Meta का 6 अंकों का कोड लिखें। नंबर पर **Number verified.** दिखता है।
+5. अगर **Verified. Register to start sending** दिखे, तो **Two-step verification PIN** लिखें। अगर इस नंबर का पहले से two-step PIN है, तो वही PIN डालें। वरना नया चुनें और संभालकर रखें। **Register** पर क्लिक करें। **Number registered. It can send messages now.** मैसेज दिखता है।
+
+सिर्फ़ एडमिन नंबर वेरिफ़ाई और रजिस्टर कर सकते हैं। बाकी लोगों को **Ask an admin to verify this number.** दिखता है।
 
 ### Cloud API में मदद लें { #get-help-with-the-cloud-api }
 
@@ -119,6 +159,9 @@ Meta बातचीत का चार्ज अलग से लेता ह
 
 | समस्या | कारण | समाधान |
 | --- | --- | --- |
+| WhatsApp Business ऐप पॉपअप के बाद **Number not found yet** | Facebook पूरा हुआ, पर Meta ने अभी Ohanvi में आपका नंबर नहीं दिखाया। | **Check again** पर क्लिक करें। 24 घंटे में सेटअप पूरा करें ताकि आपकी चैट आ सकें। |
+| **The popup closed before you finished** | Facebook विंडो जल्दी बंद हो गई। कुछ सेव नहीं हुआ। | **Continue with Facebook** फिर से क्लिक करें और हर स्टेप पूरा करें। |
+| **Meta wants this number verified** | Meta ने नंबर रोक दिया है। | [Meta जिस नंबर के बारे में पूछे, उसे वेरिफ़ाई करें](#verify-a-number-meta-asks-about) देखें। |
 | **Facebook sign-up did not complete. Please try again.** | Meta का पॉपअप बीच में बंद हो गया, या परमिशन नहीं दी गईं। | **Continue with Facebook** पर फिर से क्लिक करें और पॉपअप के सारे स्टेप पूरे करें। app.ohanvi.com के लिए पॉपअप की परमिशन दें। |
 | **Access token is required. Connect with Facebook or paste your Meta token.** | Facebook से टोकन नहीं आया, और आपने भी कोई टोकन पेस्ट नहीं किया। | Facebook पॉपअप पूरा करें, या परमानेंट टोकन पेस्ट करें। |
 | किसी नंबर पर **Access token expired or revoked** | टोकन कुछ समय वाला था, या Meta में हटा दिया गया। मैसेज और कॉल फ़ेल हो जाते हैं। | **Fix now** पर क्लिक करें। फिर नया परमानेंट टोकन पेस्ट करें, या Facebook से दोबारा कनेक्ट करें। |

@@ -18,13 +18,21 @@ Keep your products on WhatsApp, run offers, and win back customers who sent a ca
 1. Open **Store** in the left rail (under **More** if it is not pinned), then select **Products**.
 2. Click **Add product**.
 3. Fill in the name, MRP, price, photos, options (like size or colour), stock, HSN and GST.
-4. Save. Products with a photo go to Meta for review. Products without one stay off WhatsApp.
+4. Save. Products with a photo go to Meta for review. Products without one stay off WhatsApp. The **WhatsApp** column shows where each product is: **On WhatsApp**, **In Meta review**, **Rejected by Meta** (with the reason), **Approved · out of stock** or **Not on WhatsApp**.
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![Store Products with the product list and Import products](../assets/screenshots/store-products-1-list.png) -->
+![Store Products with Add product, Import, the search box and the WhatsApp status of each product](../assets/screenshots/store-products-1-list.png)
+
+| Callout | What it shows |
+| --- | --- |
+| 1 | **Add product**. |
+| 2 | **Import**, which opens **Import products**. |
+| 3 | **Search name, SKU or catalog id**. |
+| 4 | Tick boxes, to pick products for **Show on WhatsApp**, **Put on sale** or delete. |
+| 5 | The **WhatsApp** status of each product. |
 
 ### Import products
 
-1. Click **Import products**.
+1. Click **Import** at the top right of the list. The **Import products** window opens.
 2. Pick where from:
     - **From your online store or WhatsApp** — click **Bring in from [store]** for Shopify, WooCommerce or your WhatsApp catalog.
     - **From a file** — click **Download template**, fill it in, then **Choose a CSV or Excel file**. Only name, MRP, price, HSN and GST are needed.

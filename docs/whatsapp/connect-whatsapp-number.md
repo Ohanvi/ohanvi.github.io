@@ -32,6 +32,12 @@ Link your WhatsApp Business number to Ohanvi so you can message customers from t
 
 ![Connect your WhatsApp number with the question Is this number on WhatsApp today and its four answers](../assets/screenshots/whatsapp-connect-1-question.png)
 
+| Callout | What it shows |
+| --- | --- |
+| 1 | The stages: **Connect**, **Verify** and **Go live**. |
+| 2 | The four answers to **Is this number on WhatsApp today?** |
+| 3 | **Continue**. |
+
 To add a second or third number later, click **Add number** in **Configuration**. The same screen opens as **Add a WhatsApp number** — **Connect another number. Your existing numbers stay as they are.** See [Run several WhatsApp numbers](run-multiple-whatsapp-numbers.md).
 
 !!! note "Use a computer"
@@ -72,6 +78,13 @@ If it is on personal WhatsApp, move it to the Business app on the phone first.
 5. Finish the popup. Ohanvi saves the connection and opens your **Dashboard**.
 
 ![Your business details for a new number with WhatsApp number, Business name, Website, Business category and Continue with Facebook](../assets/screenshots/whatsapp-connect-2-new-number.png)
+
+| Callout | What it shows |
+| --- | --- |
+| 1 | Your answer, for example **New number · Change**. Click it to pick again. |
+| 2 | **Your business details**: **WhatsApp number**, **Business name**, **Website (recommended)** and **Business category**. |
+| 3 | **HAVE THESE READY**. |
+| 4 | **Continue with Facebook**. |
 
 !!! tip "Avoid "Get a free WhatsApp number""
     It can't run Click-to-WhatsApp ads, and Meta asks for documents later. Choose **Add a new number** instead.
@@ -136,15 +149,23 @@ Meta bills conversation charges separately. The Ohanvi platform fee applies to b
 ### Manage your numbers
 
 1. Click your initials in the bottom-left corner, then click **Settings**.
-2. Select **WhatsApp**, then **Configuration**. The page title reads **WhatsApp numbers**. Each number is a row with a badge, its label, a **Default** tag on one number, the phone number and its quality rating.
+2. Select **WhatsApp**, then **Configuration**. Your numbers are listed on the left, with **All** and **Not connected** above them. Each number is a row with a badge, its label, a **Default** tag on one number, the phone number and its quality rating.
 
-    <!-- SCREENSHOT TODO: add the image, then restore this line: <!-- SCREENSHOT TODO: add the image, then restore this line: ![WhatsApp numbers with the list of numbers and the detail pane of the selected number](../assets/screenshots/whatsapp-numbers-1-list.png) --> -->
+    ![WhatsApp Configuration with the list of numbers on the left, the Default tag, the quality rating and the open number on the right](../assets/screenshots/whatsapp-numbers-1-list.png)
+
+    | Callout | What it shows |
+    | --- | --- |
+    | 2 | **Configuration** under **SETTINGS**. |
+    | 3 | Your connected numbers: badge, label, **Default** tag, phone number and quality rating. |
+    | 4 | **Search label or number**. |
+    | 5 | The open number, with **Edit** and **Disconnect**. |
+    | 6 | **Add number**. |
 
 3. Click a number to see its details on the right. Use the buttons at the top of the pane:
     - **Make default** — send campaigns, broadcasts and first messages from this number. The default number shows **Default**.
     - **Edit** — change the label, the badge colour, the name, the IDs or the token. Click **Save**.
     - **Disconnect** — stop using this number in Ohanvi. Its chats stay in the inbox.
-4. To add another number, click **Add number** at the top right. The **Connect WhatsApp** page opens with the options above.
+4. To add another number, click **Add number** at the top right. The **Add a WhatsApp number** page opens with the options above.
 5. If a number is in your WhatsApp Business Account and customers are writing to it but it is not connected, it shows under **In your WhatsApp account, not connected**. Click **Connect**, type a **Label** and click **Connect**. No codes or tokens are needed.
 
 The **Call settings** section of a number lets customers call it. It needs Calling API access approved by Meta first. See [Use WhatsApp Calling](whatsapp-calling.md).

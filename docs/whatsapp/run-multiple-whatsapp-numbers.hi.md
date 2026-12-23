@@ -31,9 +31,17 @@ WhatsApp की 24 घंटे की विंडो आपके पूरे
 ### अपने नंबर खोलें { #open-your-numbers }
 
 1. नीचे-बाएँ कोने में अपने इनिशियल पर क्लिक करें, फिर **Settings** पर क्लिक करें।
-2. **WhatsApp** चुनें, फिर **Configuration**। पेज का टाइटल **WhatsApp numbers** होता है।
+2. **WhatsApp** चुनें, फिर **Configuration**। बाईं ओर आपके नंबरों की लिस्ट होती है, ऊपर **All** और **Not connected** के साथ।
 
-    <!-- SCREENSHOT TODO: add the image, then restore this line: ![WhatsApp numbers with the list of numbers on the left, the Default tag, quality rating and the detail pane on the right](../assets/screenshots/whatsapp-numbers-1-list.png) -->
+    ![WhatsApp Configuration, जिसमें बाईं ओर नंबरों की लिस्ट, Default टैग, क्वालिटी रेटिंग और दाईं ओर खुला नंबर है](../assets/screenshots/whatsapp-numbers-1-list.png)
+
+    | कॉलआउट | क्या दिखाता है |
+    | --- | --- |
+    | 2 | **SETTINGS** में **Configuration**। |
+    | 3 | आपके जुड़े नंबर: बैज, लेबल, **Default** टैग, फ़ोन नंबर और क्वालिटी रेटिंग। |
+    | 4 | **Search label or number**। |
+    | 5 | खुला हुआ नंबर, **Edit** और **Disconnect** के साथ। |
+    | 6 | **Add number**। |
 
 3. बाईं तरफ़ की लिस्ट देखें। हर पंक्ति में बैज, लेबल, फ़ोन नंबर और नंबर की क्वालिटी रेटिंग दिखती है। एक नंबर पर **Default** टैग भी होता है।
 4. कोई नंबर खोजना हो, तो **Search label or number** में टाइप करें।
@@ -41,8 +49,8 @@ WhatsApp की 24 घंटे की विंडो आपके पूरे
 
 ### नंबर जोड़ें { #add-a-number }
 
-1. ऊपर दाईं तरफ़ **Add number** पर क्लिक करें। **Connect WhatsApp** पेज खुलेगा।
-2. **How do you want to connect?** में **New number**, **Verified number**, **WhatsApp Business app** या **Cloud API credentials** चुनें।
+1. ऊपर दाईं तरफ़ **Add number** पर क्लिक करें। **Add a WhatsApp number** पेज खुलेगा।
+2. **Is this number on WhatsApp today?** का जवाब दें: **Yes — on the WhatsApp Business app**, **Yes — and I'll move it fully to Ohanvi**, **No — it's a new number**, या **I have Cloud API credentials**।
 3. चुने हुए तरीके के स्टेप पूरे करें। देखें [अपना WhatsApp नंबर कनेक्ट करें](connect-whatsapp-number.md)।
 4. नंबर को एक लेबल दें। यही इनबॉक्स में बैज बनेगा।
 
@@ -57,7 +65,13 @@ WhatsApp की 24 घंटे की विंडो आपके पूरे
 2. लिस्ट में **In your WhatsApp account, not connected** खोजें। ऐसे नंबर पर **Receiving messages** टैग होता है।
 3. सिर्फ़ यही नंबर देखने के लिए लिस्ट के ऊपर **Not connected** पर क्लिक करें।
 
-    <!-- SCREENSHOT TODO: add the image, then restore this line: ![The list with a not connected number marked Receiving messages and a Connect button](../assets/screenshots/whatsapp-numbers-2-not-connected.png) -->
+    ![लिस्ट में एक नंबर जो जुड़ा नहीं है, Receiving messages टैग और Connect बटन के साथ](../assets/screenshots/whatsapp-numbers-2-not-connected.png)
+
+    | कॉलआउट | क्या दिखाता है |
+    | --- | --- |
+    | 2 | **In your WhatsApp account, not connected**, **Receiving messages** टैग के साथ। |
+    | 3 | **Not connected**, सिर्फ़ ये नंबर देखने के लिए। |
+    | 4 | **Connect**। |
 
 4. उस नंबर पर **Connect** पर क्लिक करें। **Name this number** खुलेगा।
 5. **Label** में कोई नाम लिखें, जैसे `Sales`। इसका पहला अक्षर इनबॉक्स के हर मैसेज पर इस नंबर का बैज बनता है।
@@ -74,10 +88,18 @@ WhatsApp की 24 घंटे की विंडो आपके पूरे
 | --- | --- |
 | **Number details** | वह जानकारी जो Ohanvi, Meta से पढ़ता है: **Verified name**, **Display name status**, **Quality rating**, **Messaging limit**, **Throughput**, **Phone verification**, **Platform**, **Account mode** और **Official business account**। |
 | **IDs and connection** | **Phone number ID**, आपका **WhatsApp Business Account**, **Business verification**, **Access token**, **Graph API version** और **Webhook**। इसे खोलने के लिए इस पर क्लिक करें। |
+| **Who answers incoming messages** | इस नंबर पर ग्राहकों के मैसेज का जवाब कौन दे: **Team Inbox only**, **AI replies** (AI एजेंट जवाब देता है और पक्का न हो तो चैट आपकी टीम को देता है), **Chatbot flows** या **Automation flows only**। एक चुनें और **Save** पर क्लिक करें। |
 | **Working hours** | इस नंबर के खुले रहने का समय। |
 | **Call settings** | ग्राहक इस नंबर पर कॉल कर सकते हैं या नहीं। |
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![The detail pane of a number with Number details, IDs and connection, Working hours and Call settings](../assets/screenshots/whatsapp-numbers-3-details.png) -->
+![किसी नंबर का डिटेल पैनल, जिसमें Number details, IDs and connection, Who answers incoming messages और Working hours हैं](../assets/screenshots/whatsapp-numbers-3-details.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | **Number details**, Meta से पढ़ी हुई। |
+| 2 | **IDs and connection**। खोलने के लिए क्लिक करें। |
+| 3 | **Who answers incoming messages**। |
+| 4 | **Working hours**। |
 
 Meta से जानकारी फिर से लेनी हो, तो लिस्ट के ऊपर रिफ़्रेश बटन पर क्लिक करें। उसके टूलटिप में **Sync from Meta** लिखा है।
 
@@ -141,9 +163,15 @@ Meta से जानकारी फिर से लेनी हो, तो �
 3. कोई चैट खोलें। हर मैसेज के नीचे बैज देखें। ग्राहक के मैसेज पर यह बैज बताता है कि ग्राहक ने किस नंबर पर मैसेज किया। आपकी टीम के मैसेज पर यह बताता है कि मैसेज किस नंबर से गया।
 4. बैज पर माउस ले जाएँ। टूलटिप में लेबल और फ़ोन नंबर दिखता है, जैसे `Sales · +91 98100 45210`।
 5. चैट का हेडर देखें। उसमें लिखा होता है कि ग्राहक ने किस नंबर पर मैसेज किया।
-6. कंपोज़र के ऊपर देखें। वहाँ **Replying from** लिखा होता है, फिर बैज, लेबल और नंबर।
+6. जब आप जवाब दे सकें (किसी व्यक्ति का इंतज़ार कर रही चैट में पहले **Intervene** पर क्लिक करें), तब कंपोज़र के ऊपर देखें। वहाँ **Replying from** लिखा होता है, फिर बैज, लेबल और नंबर।
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![A chat with a letter badge under every message, the header naming the number the customer wrote to and Replying from above the composer](../assets/screenshots/whatsapp-numbers-4-inbox.png) -->
+![एक चैट, जिसमें हर मैसेज के नीचे अक्षर वाला बैज है और हेडर में वह नंबर है जिस पर ग्राहक ने लिखा](../assets/screenshots/whatsapp-numbers-4-inbox.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | हेडर: ग्राहक का नंबर, **wrote to**, आपके नंबर का बैज और लेबल, और जवाब देने का बचा समय। |
+| 2 | मैसेज के नीचे अक्षर वाले बैज: मैसेज किस नंबर पर आया या किस नंबर से गया। |
+| 3 | **Intervene**, चैट अपने हाथ में लेकर जवाब देने के लिए। |
 
 `?` वाला ग्रे बैज बताता है कि वह नंबर Ohanvi में कनेक्ट नहीं है। उसके टूलटिप में **Not connected in Ohanvi** लिखा होता है।
 
@@ -160,12 +188,18 @@ WhatsApp जवाब सिर्फ़ उसी नंबर से पहु
 
 ### किसी नंबर से कैंपेन भेजें { #send-a-campaign-from-a-number }
 
-1. लेफ़्ट रेल में **WhatsApp** खोलें, फिर **Campaign** चुनें, फिर **New Campaign** पर क्लिक करें।
-2. **Broadcast name** लिखें।
-3. **Send from** में नंबर चुनें। यह पहले आपके **Default** नंबर पर होता है। हर विकल्प में बैज, लेबल, फ़ोन नंबर और मैसेजिंग लिमिट दिखती है।
-4. दाईं तरफ़ का नोट देखें। उसमें उस नंबर का नाम होता है जिससे कैंपेन जाएगा।
+1. लेफ़्ट रेल में **WhatsApp** खोलें, फिर **Campaign** चुनें, फिर **New Campaign** पर क्लिक करें। विज़ार्ड में तीन स्टेप हैं: **Type**, **Audience and…** और **Review**।
+2. स्टेप 1 में टाइप चुनें, फिर स्टेप 2 में **Broadcast name** लिखें।
+3. विज़ार्ड के स्टेप 2 (**Audience and…**) में अपने **Contact groups** चुनें, फिर **Send from** में नंबर चुनें। यह पहले आपके **Default** नंबर पर होता है। हर विकल्प में बैज, लेबल, फ़ोन नंबर, और डिफ़ॉल्ट नंबर पर **Default** टैग दिखता है।
+4. लिस्ट के नीचे का नोट पढ़ें, जैसे **The campaign sends from Sales. When a customer replies, the chat stays on Sales and agents reply from it automatically.**
 
-    <!-- SCREENSHOT TODO: add the image, then restore this line: ![Send from with a list of numbers, the Default tag and each number's messaging limit](../assets/screenshots/whatsapp-numbers-5-send-from.png) -->
+    ![नए कैंपेन में Send from, जिसमें नंबर, उनके बैज, Default टैग और लिस्ट के नीचे नोट है](../assets/screenshots/whatsapp-numbers-5-send-from.png)
+
+    | कॉलआउट | क्या दिखाता है |
+    | --- | --- |
+    | 1 | कैंपेन के स्टेप: **Type**, **Audience and…** और **Review**। |
+    | 3 | **Send from**: हर नंबर अपने बैज, लेबल, फ़ोन नंबर और **Default** टैग के साथ। |
+    | 4 | वह नोट जो बताता है कि कैंपेन किस नंबर से जाएगा। |
 
 5. बाकी कैंपेन हमेशा की तरह पूरा करें। देखें [WhatsApp ब्रॉडकास्ट कैंपेन भेजें](send-broadcast-campaign.md)।
 

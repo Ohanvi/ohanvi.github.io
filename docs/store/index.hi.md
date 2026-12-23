@@ -11,6 +11,12 @@ Store से ग्राहक WhatsApp के अंदर ही आपसे
 
 ![सेटअप से पहले Store Overview, जिसमें Set up your WhatsApp Store और Start setup हैं](../assets/screenshots/store-0-overview.png)
 
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | लेफ़्ट रेल में **More**, जब Store पिन न हो। |
+| 2 | **More** मेन्यू में **STORE**। |
+| 3 | **Set up your WhatsApp Store** पर **Start setup**। |
+
 ## स्क्रीन { #screens }
 
 | स्क्रीन | वहाँ आप क्या करते हैं |

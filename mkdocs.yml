@@ -198,6 +198,8 @@ plugins:
             'Social': 'सोशल'
             'Connect social accounts': 'सोशल अकाउंट कनेक्ट करें'
             'Use the Social sidebar': 'सोशल साइडबार का इस्तेमाल करें'
+            'Use the Instagram inbox': 'Instagram इनबॉक्स इस्तेमाल करें'
+            'Reply to Instagram comments': 'Instagram कमेंट का जवाब दें'
             'Insights': 'इनसाइट्स'
             'Read social insights': 'सोशल इनसाइट्स पढ़ें'
             'Explore Insights charts and one channel': 'इनसाइट्स के चार्ट और एक चैनल देखें'
@@ -549,6 +551,9 @@ nav:
           - Connect social accounts: social/connect-social-accounts.md
           - Use the Social sidebar: social/use-the-social-sidebar.md
       - Home: social/use-social-home.md
+      - Instagram:
+          - Use the Instagram inbox: social/use-instagram-inbox.md
+          - Reply to Instagram comments: social/reply-to-instagram-comments.md
       - Insights:
           - social/insights/index.md
           - Read social insights: social/view-social-insights.md

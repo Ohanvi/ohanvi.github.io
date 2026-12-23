@@ -1,6 +1,6 @@
 ---
 title: Make and publish an AI agent
-description: Make an AI agent in AI Hub from the agent library or from scratch, give it a voice for phone calls, test it, publish it and compare versions.
+description: Make an AI agent in AI Hub from a ready agent or from scratch, give it a voice for phone calls, test it, publish it and compare versions.
 ---
 
 # Make and publish an AI agent
@@ -20,24 +20,41 @@ An AI agent does a task with the tools you allow, like answering an order questi
 1. Open **AI Hub** in the left rail, then select **AI Agents**.
 2. The list has three tabs: **Agents**, **Skills** and **Runs**. A skill is reusable know-how, like "qualify a lead", that several agents can share. **Runs** shows the latest runs across every agent, from tests and from flows' **Run an AI agent** step.
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![AI Agents with the Agents, Skills and Runs tabs and one agent open on the right](../assets/screenshots/ai-hub-agents-1-list.png) -->
+![AI Agents with the Agents, Skills and Runs tabs and one agent open on the right](../assets/screenshots/ai-hub-agents-1-list.png)
 
-### Make an agent from the library
+| Callout | What it shows |
+| --- | --- |
+| 1 | **AI Agents** in the **AI Hub** menu. |
+| 2 | The **Agents**, **Skills** and **Runs** tabs, with **All** and **Draft** filters. |
+| 3 | **New agent**, which opens the **Add AI agent** window. |
+| 4 | An agent in the list. Click it to open its details on the right. |
+| 5 | The tabs of the open agent: **Overview**, **Phone calls**, **Runs**, **Versions** and **Test**. |
+| 6 | The **Not published yet** banner of a draft, with **Test the draft** and **Publish**. |
 
-1. Click **New agent**, then **From library**. The **Agent library** opens.
-2. Search, or pick an industry, then click an agent.
-3. In **Set up [agent]**, type the **Agent name**, the **Business name** and your **Website link**. Ohanvi reads the site so the agent can answer from it. Some agents require the website.
-4. Click **Create draft agent**. The line **Creating your agent and reading its knowledge…** shows. Nothing goes live until you publish.
-
-### Make your own agent
+### Make an agent
 
 1. Click **New agent**. The **Add AI agent** window opens.
-2. Pick **Custom agent**, or an agent from the library to start from.
-3. In **Give the agent a name**, type a name. It is shown in the list and in a flow's agent picker.
-4. Optional: type a **Description (optional)**.
-5. Write the instructions: what it does, for whom, and how it should answer.
-6. Under **Guardrails**, write what the agent must not do.
-7. Click **Save draft** to test first, or **Save & publish** to put it live at once. The message **Draft saved. Test it, then publish to use it.** appears after a draft.
+2. In **Name**, type a name, for example `Order help`. It is shown in the list and in a flow's agent picker.
+3. Optional: in **Description (optional)**, say in one line what the agent does.
+4. Under **Agent**, pick a ready agent from Ohanvi's library to start from, for example **Order status and returns** (**E-commerce and D2C**). To write everything yourself, pick **Custom agent**.
+5. Under **Knowledge sources**, pick the sources the agent may answer from. Only your own sources are listed. If you pick none, the agent does not search the Knowledge Base.
+6. Under **Instructions**, click **Generate**. Ohanvi writes the instructions from the name, the agent you picked and your details. The line **Generated from the details above. Edit it as you like.** appears. Change anything that is off. Click **Regenerate** for a new draft. You can also write the instructions yourself, up to 20,000 characters.
+7. Under **Guardrails**, write what the agent must not do, for example `Never promise a refund date.`
+8. Click **Save draft** to test first, or **Save & publish** to put it live at once. After a draft, the message **Draft saved. Test it, then publish to use it.** appears, and the agent shows **Not published yet**.
+
+![The Add AI agent window with Name, Description, Agent, Knowledge sources, Instructions and the save buttons](../assets/screenshots/ai-hub-agents-2-new.png)
+
+| Callout | What it shows |
+| --- | --- |
+| 1 | **Name** of the agent. |
+| 2 | **Description (optional)**. |
+| 3 | **Agent**: the ready agent from the library this one starts from. |
+| 4 | **Knowledge sources** the agent may answer from. |
+| 5 | **Instructions**, written by **Generate**, with **Regenerate** to write them again. |
+| 6 | **Save draft** and **Save & publish**. |
+
+!!! note "Generate stays off until the form has what it needs"
+    **Generate** needs a name and an agent. Until then it reads **Add a name and choose an agent to enable Generate.**
 
 ### Read and edit an agent
 
@@ -77,8 +94,8 @@ The **Phone calls** tab for calling agents also opens from **AI Hub** → **AI A
 
 ### Publish the agent
 
-1. Open the agent. A draft shows **Changes not published**.
-2. Click **Publish**. Flows and customers now use this version.
+1. Open the agent. A draft shows **Not published yet**, and an agent with unpublished edits shows **Changes not published**.
+2. Click **Test the draft** to try it first, then click **Publish**. Flows and customers now use this version.
 3. To go back, open **Versions**, pick a version and restore it. The message **Draft restored from version [n]. Test it, then publish.** appears.
 
 Flows can only use a published agent. WhatsApp customers get it once you turn on AI replies for a number in **Train AI**. See [Train how the AI answers](train-ai.md).
@@ -89,7 +106,8 @@ Flows can only use a published agent. WhatsApp customers get it once you turn on
 | --- | --- | --- |
 | **Not published** next to an agent | It is a draft. | Test it, then click **Publish**. |
 | **Flows can only use a published agent.** | A flow picked a draft agent. | Publish the agent. |
-| **The library didn't load.** | The agent library did not open. | Close the form and open it again. |
+| **The library didn't load. Close this form and open it again.** | The list of ready agents did not load. | Close the **Add AI agent** window and open it again. |
+| **Generate** cannot be clicked | The form has no name, or no agent is picked. | Type a **Name** and pick an **Agent**, or write the instructions yourself. |
 | **Allow the microphone for this site, then try again.** | The browser blocked the microphone. | Allow the microphone in the browser's address bar. Talking to it works in a web browser. |
 | **Left out tools your role cannot use** | The agent asked for tools your role has no access to. | Ask your admin for the access, or leave those tools out. |
 

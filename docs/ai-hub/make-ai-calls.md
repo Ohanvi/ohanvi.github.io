@@ -31,15 +31,25 @@ A template is a call you run again: who calls, and the script they say. Campaign
 
 1. Open **AI Hub**, then select **Call templates**.
 2. Click **New template**. The **New call template** window opens.
-3. Type a **Template name**.
-4. Under **The agent**, choose who calls: **The all-in-one assistant** (your phone AI from Train AI) or one of your AI agents.
-5. Under **Script: what the agent says on the call**, type the script. Click **Insert:** to add a field filled in for each person, such as `{{name}}` or `{{company}}`. For example: `Namaste {{name}}, {{company}} se call hai. Aapke order ke baare mein…`
-6. Optional: under **Test on my mobile**, type a 10-digit Indian mobile number and call it to hear the script on a real call. A test call is charged like a normal call.
-7. Click **Save template**.
+3. Type a **Template name**, for example `COD order confirmation`.
+4. Under **Who calls**, pick the agent that speaks on these calls. **Your phone assistant · default** is your phone AI from **Train AI**. You can also pick one of your AI agents, or **Pick from the library…**. The agent's voice and its Knowledge are used on every call.
+5. Under **Script: what the agent says on the call**, type the script, a line or two at a time, the way you would say it. Or click **Write it for me**, type **What is this call for? One line is enough.**, and let your AI write it.
+6. To say each person's own details, click **Name** or **Company** next to **Insert:**. This adds `{{name}}` or `{{company}}`, filled in for each person. For example: `Namaste {{name}}, {{company}} se call hai. Aapke order ke baare mein…`
+7. Read the checklist under the script. Each line gets a tick when your script does it: **Greets the person by name**, **Says who is calling**, **Says why you are calling**, **Asks one clear question**, **Short sentences, easy to follow by ear**, and how long it takes to say.
+8. Optional: under **Test on my mobile**, type a 10-digit Indian mobile number and click **Test on my mobile**. Your phone rings and the agent says the script as it is now; you do not need to save first. A test call is charged like a normal call.
+9. Click **Save template**.
 
-On every call, the agent says who is calling, why you are calling and your script, a line or two at a time. If the person cuts in with a question, it answers from your Knowledge, then ends the call itself.
+On every call, the agent greets the person by name, says who is calling and why, then says your script in order, a line or two at a time. If the person cuts in with a question, it answers from your Knowledge. It thanks them, says goodbye and hangs up itself.
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![Call templates with a template open on the right showing Who calls, How the call opens and What it records](../assets/screenshots/ai-calling-templates-1-list.png) -->
+![The New call template window with Template name, Who calls, the script, Insert, the checklist and Test on my mobile](../assets/screenshots/ai-calling-templates-2-new.png)
+
+| Callout | What it shows |
+| --- | --- |
+| 3 | **Template name**. |
+| 4 | **Who calls**: the agent that speaks. |
+| 5 | **Script: what the agent says on the call**, with **Write it for me** and **Insert:** **Name** or **Company**. |
+| 6 | **Test on my mobile**: hear the script on a real call before you save. |
+| 7 | **Save template**. |
 
 ### Run a calling campaign
 
@@ -65,7 +75,14 @@ Contacts, screening and the sequence lock at launch. To change them, duplicate t
 
 The **Analytics** tab shows **Dialed**, **Connected**, **Converted**, **Conversion rate**, **Dials over time** and the **Disposition mix**.
 
-![A campaign open with its setup, sequence and analytics](../assets/screenshots/ai-calling-campaigns-1-pane.png)
+![A campaign open with its Analytics, Contacts and Setup tabs](../assets/screenshots/ai-calling-campaigns-1-pane.png)
+
+| Callout | What it shows |
+| --- | --- |
+| 1 | **Campaigns** in the **AI Hub** menu. |
+| 2 | **New campaign**. |
+| 3 | The **Analytics**, **Contacts** and **Setup** tabs of the open campaign. |
+| 4 | **Dialed**, **Connected**, **Converted**, **Conversion rate**, **Spend**, **Waiting** and **Skipped**. |
 
 ### Read the call log
 

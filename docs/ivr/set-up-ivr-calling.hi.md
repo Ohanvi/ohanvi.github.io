@@ -25,6 +25,12 @@ description: अपना Plivo अकाउंट पाँच स्टेप 
 
 ![IVR Overview पर Set up your calling number, पाँच स्टेप के साथ](../assets/screenshots/ivr-setup-1-steps.png)
 
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | लेफ़्ट रेल में **IVR CALLS**, पिन न हो तो **More** में। |
+| 2 | सेटअप के पाँच स्टेप। |
+| 3 | **I have these, continue**, जब Plivo में चारों चीज़ें तैयार हों। |
+
 ### स्टेप 1: अपना Plivo अकाउंट तैयार करें { #step-1-get-your-plivo-account-ready }
 
 कॉल आपके अपने Plivo नंबर से जाती हैं और उनका पैसा आपके Plivo अकाउंट से कटता है। Plivo में ये चार काम एक बार करें। पहले से हो चुके हैं? **I have these, continue** पर क्लिक करें।

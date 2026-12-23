@@ -35,7 +35,7 @@ Each source costs one AI message each time it is read.
 3. Pick the **Source type**.
 4. Type a name. It is shown in your list and in the sources an answer cites.
 5. Fill in the source:
-    - **FAQ**: type **The question** and **The answer your AI should give**. Click **Add question** for more.
+    - **FAQ**: under **Questions & answers**, type the **Question** the way a customer would ask it, and the **Answer** your AI should give. Click **Add question** for more. The button shows how many are left, for example **Add question (1,998 left)**.
     - **Website** or **Sitemap**: paste the address.
     - **File**: click **Choose a file to upload**.
     - **Text**: paste the text under **Paste some text**.
@@ -43,7 +43,27 @@ Each source costs one AI message each time it is read.
     - **Google Sheet**: pick the sheet and its columns.
 6. Click **Save source**. The message **Saved. Reading runs in the background; the status updates by itself.** appears.
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![Knowledge Base with the list of sources and one source open on the right](../assets/screenshots/ai-hub-knowledge-1-list.png) -->
+![The Add knowledge source window with Source type, Name, Questions and answers, Save source and Ask your AI](../assets/screenshots/ai-hub-knowledge-2-add.png)
+
+| Callout | What it shows |
+| --- | --- |
+| 3 | **Source type**: **FAQ**, **Website**, **Sitemap**, **File**, **Text**, **YouTube** or **Google Sheet**. |
+| 4 | **Name** of the source. |
+| 5 | **Questions & answers**, each with a **Question** and an **Answer**, and **Add question**. |
+| 6 | **Save source**. |
+| 7 | **Ask your AI**: try a customer question against your Knowledge Base before you save. |
+
+When the source is read, it shows **Ready** in the list. Click it to see what your AI reads from it.
+
+![Knowledge Base with the list of sources and one source open on the right](../assets/screenshots/ai-hub-knowledge-1-list.png)
+
+| Callout | What it shows |
+| --- | --- |
+| 1 | **Knowledge Base** in the **AI Hub** menu. |
+| 2 | **New source**. |
+| 3 | A source in the list, with its type and size. |
+| 4 | The tabs of the open source: **Overview**, **Questions**, **Reading history** and **Test**. |
+| 5 | **Test a question**, which asks your whole Knowledge Base. |
 
 ### Test a question
 

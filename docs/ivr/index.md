@@ -11,6 +11,12 @@ IVR Calls rings a list of people and plays them a message: a ready message in Oh
 
 ![The IVR Overview before setup, with Set up your calling number and its five steps](../assets/screenshots/ivr-setup-1-steps.png)
 
+| Callout | What it shows |
+| --- | --- |
+| 1 | **IVR CALLS** in the left rail, under **More** if it is not pinned. |
+| 2 | The five setup steps. |
+| 3 | **I have these, continue**, once the four things are ready in Plivo. |
+
 ## IVR or AI calling?
 
 | | IVR Calls | AI calling (AI Hub) |

@@ -28,7 +28,17 @@ description: AI हब के Train AI से किसी WhatsApp नंबर
 2. सबसे ऊपर एजेंट चुनें।
 3. चैनल चुनें: **WhatsApp** या **Phone calls**। बाईं ओर की सेटिंग उसी चैनल पर लागू होती हैं। दाईं ओर की टेस्ट चैट उसी एजेंट की तरह जवाब देती है।
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![Train AI, जिसमें WhatsApp और Phone calls टैब, Style सेटिंग और टेस्ट चैट हैं](../assets/screenshots/ai-hub-train-1-overview.png) -->
+![Train AI, जिसमें एजेंट पिकर, WhatsApp और Phone calls टैब, AI replies स्विच, Style सेटिंग और टेस्ट चैट हैं](../assets/screenshots/ai-hub-train-1-overview.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | **AI Hub** मेन्यू में **Train AI**। |
+| 2 | वह एजेंट जिसे आप ट्रेन कर रहे हैं। |
+| 3 | चैनल: **WhatsApp** या **Phone calls**। |
+| 4 | WhatsApp नंबर के लिए **AI replies** स्विच। |
+| 5 | **Style**, **Handoff**, **Learning** और **Memory** टैब। |
+| 6 | टेस्ट चैट। ग्राहक की तरह लिखें; कुछ भी भेजा नहीं जाता। |
+| 7 | **Publish changes**, जो आपके बदलाव लाइव करता है। |
 
 ### WhatsApp नंबर के लिए AI जवाब चालू करें { #turn-on-ai-replies-for-a-whatsapp-number }
 

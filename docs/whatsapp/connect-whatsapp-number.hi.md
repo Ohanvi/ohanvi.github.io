@@ -32,6 +32,12 @@ description: अपना WhatsApp Business नंबर Ohanvi से जोड
 
 ![Connect your WhatsApp number, जिसमें सवाल Is this number on WhatsApp today और उसके चार जवाब हैं](../assets/screenshots/whatsapp-connect-1-question.png)
 
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | स्टेज: **Connect**, **Verify** और **Go live**। |
+| 2 | **Is this number on WhatsApp today?** के चार जवाब। |
+| 3 | **Continue**। |
+
 बाद में दूसरा या तीसरा नंबर जोड़ने के लिए **Configuration** में **Add number** पर क्लिक करें। वही स्क्रीन **Add a WhatsApp number** के रूप में खुलती है — **Connect another number. Your existing numbers stay as they are.** देखें [कई WhatsApp नंबर चलाएँ](run-multiple-whatsapp-numbers.md)।
 
 !!! note "कंप्यूटर इस्तेमाल करें"
@@ -72,6 +78,13 @@ description: अपना WhatsApp Business नंबर Ohanvi से जोड
 5. पॉपअप पूरा करें। Ohanvi कनेक्शन सेव करके आपका **Dashboard** खोलता है।
 
 ![नए नंबर के लिए Your business details, जिसमें WhatsApp number, Business name, Website, Business category और Continue with Facebook हैं](../assets/screenshots/whatsapp-connect-2-new-number.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | आपका जवाब, जैसे **New number · Change**। दोबारा चुनने के लिए इस पर क्लिक करें। |
+| 2 | **Your business details**: **WhatsApp number**, **Business name**, **Website (recommended)** और **Business category**। |
+| 3 | **HAVE THESE READY**। |
+| 4 | **Continue with Facebook**। |
 
 !!! tip ""Get a free WhatsApp number" न चुनें"
     इससे Click-to-WhatsApp विज्ञापन नहीं चलते, और Meta बाद में दस्तावेज़ माँगता है। इसकी जगह **Add a new number** चुनें।
@@ -136,15 +149,23 @@ Meta बातचीत का चार्ज अलग से लेता ह
 ### अपने नंबर संभालें { #manage-your-numbers }
 
 1. नीचे बाएँ कोने में अपने नाम के पहले अक्षरों पर क्लिक करें, फिर **Settings** पर क्लिक करें।
-2. **WhatsApp** चुनें, फिर **Configuration**। पेज का नाम **WhatsApp numbers** है। हर नंबर की एक लाइन है। उसमें बैज, नंबर का लेबल, फ़ोन नंबर और उसकी क्वालिटी रेटिंग दिखती है। किसी एक नंबर पर **Default** टैग लगा होता है।
+2. **WhatsApp** चुनें, फिर **Configuration**। बाईं ओर आपके नंबरों की लिस्ट होती है, ऊपर **All** और **Not connected** के साथ। हर नंबर की एक लाइन है। उसमें बैज, नंबर का लेबल, फ़ोन नंबर और उसकी क्वालिटी रेटिंग दिखती है। किसी एक नंबर पर **Default** टैग लगा होता है।
 
-    <!-- SCREENSHOT TODO: add the image, then restore this line: ![WhatsApp numbers with the list of numbers and the detail pane of the selected number](../assets/screenshots/whatsapp-numbers-1-list.png) -->
+    ![WhatsApp Configuration, जिसमें बाईं ओर नंबरों की लिस्ट, Default टैग, क्वालिटी रेटिंग और दाईं ओर खुला नंबर है](../assets/screenshots/whatsapp-numbers-1-list.png)
+
+    | कॉलआउट | क्या दिखाता है |
+    | --- | --- |
+    | 2 | **SETTINGS** में **Configuration**। |
+    | 3 | आपके जुड़े नंबर: बैज, लेबल, **Default** टैग, फ़ोन नंबर और क्वालिटी रेटिंग। |
+    | 4 | **Search label or number**। |
+    | 5 | खुला हुआ नंबर, **Edit** और **Disconnect** के साथ। |
+    | 6 | **Add number**। |
 
 3. किसी नंबर पर क्लिक करें। उसकी डिटेल दाईं ओर दिखेगी। पैनल के ऊपर ये बटन मिलते हैं:
     - **Make default**: कैंपेन, ब्रॉडकास्ट और पहले मैसेज इसी नंबर से भेजें। डिफ़ॉल्ट नंबर पर **Default** दिखता है।
     - **Edit**: लेबल, बैज का रंग, नाम, ID या टोकन बदलें। फिर **Save** पर क्लिक करें।
     - **Disconnect**: Ohanvi में इस नंबर का इस्तेमाल बंद करें। उसकी चैट इनबॉक्स में बनी रहती हैं।
-4. दूसरा नंबर जोड़ने के लिए ऊपर दाईं ओर **Add number** पर क्लिक करें। **Connect WhatsApp** पेज खुलेगा, जिसमें ऊपर बताए सारे तरीके होंगे।
+4. दूसरा नंबर जोड़ने के लिए ऊपर दाईं ओर **Add number** पर क्लिक करें। **Add a WhatsApp number** पेज खुलेगा, जिसमें ऊपर बताए सारे तरीके होंगे।
 5. कोई नंबर आपके WhatsApp Business Account में है और ग्राहक उस पर मैसेज कर रहे हैं, पर वह कनेक्ट नहीं है। तब वह **In your WhatsApp account, not connected** के नीचे दिखता है। **Connect** पर क्लिक करें, **Label** लिखें और फिर **Connect** पर क्लिक करें। इसमें कोई कोड या टोकन नहीं चाहिए।
 
 हर नंबर में **Call settings** सेक्शन होता है। इससे ग्राहक उस नंबर पर कॉल कर पाते हैं। इसके लिए पहले Meta से Calling API का एक्सेस मंज़ूर होना चाहिए। देखें [WhatsApp कॉलिंग का इस्तेमाल करें](whatsapp-calling.md)।

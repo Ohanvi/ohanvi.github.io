@@ -17,18 +17,25 @@ description: Work through Store orders by what needs doing next - ship, track, c
 ### Find an order
 
 1. Open **Store** in the left rail (under **More** if it is not pinned), then select **Orders**.
-2. Pick a view: **All**, **Payment pending**, **Cash on delivery**, **To ship**, **Shipped**, **Delivery failed**, **Delivered**, **Cancelled** or **Refunded**.
-3. Pick a store, or **All stores**.
-4. In **Search order number, name or e-mail**, type to narrow the list.
+2. Pick a store, or **All stores**.
+3. In **Search order number, name or e-mail**, type to narrow the list.
+4. Read the **Payment** and **Delivery** columns to see what each order needs next, for example **Payment pending**, **Cash on delivery**, **Not shipped**, **Shipped**, **Out for delivery**, **Delivered** or **Refunded**.
 5. Click an order. Its details open beside the list: **Items**, **Payment**, **Deliver to**, **History** and its invoice and credit notes. Click **Open as a page** for a full page, or **Open chat** to go to the customer's chat.
 
 Orders get numbers like **#O1024**. Click **Export** for a CSV of the list.
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![Store Orders with the views at the top and an order open beside the list](../assets/screenshots/store-orders-1-list.png) -->
+![Store Orders with the store picker, the search box, the order list with Payment and Delivery, and Export](../assets/screenshots/store-orders-1-list.png)
+
+| Callout | What it shows |
+| --- | --- |
+| 2 | **All stores**, to pick one store. |
+| 3 | **Search order number, name or e-mail**. |
+| 4 | An order, with its **Payment** and **Delivery** status. Click it to open it. |
+| 5 | **Export**, for a CSV of the list. |
 
 ### Ship an order
 
-1. Open an order in **To ship**.
+1. Open an order that shows **Not shipped** and is paid or cash on delivery.
 2. Click **Ship**.
 3. With a delivery partner, the courier is booked for you and the order shows **Courier booked**. With your own delivery or a courier entered by hand, type the **Courier**, the **Tracking number (AWB)** and the **Tracking link**.
 4. Click **Mark as shipped**. The customer gets the shipping update with the tracking link.
@@ -90,7 +97,7 @@ Tracking is checked every two hours.
 | **Not booked: [reason]** | The courier refused the booking. | Fix the reason, for example the address or pickup location, then ship again. |
 | **No pickup location yet** | Shiprocket has no pickup address. | Add one in Shiprocket (**Settings** → **Pickup Addresses**), then try again. |
 | **Payment pending** on an order paid online | The payment is not done at the gateway. | Click **Check with gateway**. |
-| An order is missing from the list | A view or store filter is on. | Pick **All** and **All stores**, and clear the search. |
+| An order is missing from the list | A store is picked, or the search has text. | Pick **All stores** and clear the search. |
 
 ## Related
 

@@ -31,28 +31,59 @@ description: Flows बिल्डर में IVR call स्टार्ट �
 
 ### फ़्लो शुरू करें { #start-the-flow }
 
-1. लेफ़्ट रेल में **Flows** खोलें और नया फ़्लो बनाएँ।
-2. स्टार्ट के लिए **IVR call** चुनें।
-3. स्टार्ट कार्ड में **Language** चुनें। कार्ड इसी भाषा में लिखें: शब्द वैसे ही पढ़े जाते हैं जैसे आपने लिखे।
-4. चाहें तो **Paid or not**, **Confirm the order** या **Coming or not** जैसी तैयार रेसिपी से शुरू करें।
+1. लेफ़्ट रेल में **Flows** खोलें और नया फ़्लो बनाएँ। बिल्डर खाली स्टार्ट के साथ खुलता है।
+2. स्टार्ट पर क्लिक करें। स्टार्ट के विकल्पों में **IVR call** चुनें — "A campaign calls people, and this flow is what the call says"। अब स्टार्ट पर **A campaign calls someone** लिखा दिखता है।
+3. स्टार्ट की सेटिंग में **Language** और **Voice** चुनें। कार्ड इसी भाषा में लिखें: शब्द वैसे ही पढ़े जाते हैं जैसे आपने लिखे।
+4. चाहें तो **If this flow fails** में वह फ़्लो चुनें जो इस फ़्लो की कोई कॉल फ़ेल होने पर चले, जैसे टीम को अलर्ट भेजने वाला।
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![Flows बिल्डर में कॉल फ़्लो, जिसमें IVR call स्टार्ट, Ask for a key कार्ड और उसके रास्ते हैं](../assets/screenshots/ivr-flow-1-builder.png) -->
+तैयार कॉल फ़्लो से शुरू करना हो तो स्टार्ट के विकल्पों में **Start from a recipe** चुनें, फिर **Payment follow-up call**, **Confirm a COD order by call**, **Confirm an appointment by call** या **Ask for a rating by call** चुनें। शब्द बदलें, फिर पब्लिश करें।
 
 ### कार्ड जोड़ें { #add-the-cards }
 
-1. स्टार्ट के नीचे **+** पर क्लिक करके **Say something** चुनें। कॉल क्या बोले, वह लिखें, या **Add a recording…** पर क्लिक करें।
-2. **Ask for a key** जोड़ें। सवाल लिखें, जैसे `Press 1 to confirm, 2 to cancel.`। हर बटन जोड़ें और उसके जवाब को नाम दें, जैसे **Confirmed** और **Cancelled**। हर बटन का अपना रास्ता बनता है। **Press nothing** पर क्या हो, वह सेट करें।
-3. तारीख या नंबर लेने के लिए **Ask for a number** जोड़ें, जैसे `Type the day and month. For 15 December, press 1 5 1 2.`। जवाब को नाम देने के लिए **Save it as** सेट करें।
-4. वॉइस मैसेज लेने के लिए **Record their voice** जोड़ें, जैसे `After the beep, tell us what you need.`। **Record for up to** में सेकंड सेट करें।
-5. किसी से जोड़ने के लिए **Connect to a person** जोड़ें। जोड़ने के लिए भारतीय फ़ोन नंबर दें, और कितनी देर **Ring for**।
-6. हर रास्ते को **End the call** से खत्म करें, जैसे `Thank you. Goodbye.`।
-7. किसी रास्ते पर **Stop calling** चुनें, ताकि कॉल न करने को कहने वाला व्यक्ति आपकी do-not-call लिस्ट में चला जाए।
+**What happens next?** खोलने के लिए स्टार्ट या किसी कार्ड के बाद **+** पर क्लिक करें। कॉल के कार्ड **On the call** में हैं:
+
+![What happens next, जिसमें On the call के कार्ड हैं: Say something, Ask for a key, Ask for a number, Record their voice, Connect to a person और End the call](../assets/screenshots/ivr-flow-2-cards.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | स्टार्ट, **A campaign calls someone**। |
+| 2 | **+**, जो **What happens next?** खोलता है। |
+| 3 | **On the call** के कार्ड। **When the call is over** वाले स्टेप कॉल के बाद चलते हैं। |
+
+1. **Say something** जोड़ें। **Words** में लिखें कि कॉल क्या बोले। या **Recording** चुनकर कोई रिकॉर्डिंग चुनें, या **Add a recording…** (MP3 या WAV)।
+2. **Ask for a key** जोड़ें। सवाल लिखें, जैसे `Press 1 to confirm your order, 2 to cancel it.`। पहले से यह **Waits 5 seconds, asks 2 times** होता है; बदलने के लिए उस लाइन पर क्लिक करें।
+3. हर बटन के आगे उसका मतलब लिखें, जैसे **1** `Confirmed` और **2** `Cancelled`। और बटन के लिए **+ Add a key** पर क्लिक करें। हर बटन का कार्ड से अपना रास्ता निकलता है, और **No answer** का भी, जब व्यक्ति कुछ न दबाए।
+4. तारीख या नंबर लेने के लिए **Ask for a number** जोड़ें, जैसे `Type the day and month. For 15 December, press 1 5 1 2.`। जवाब को नाम देने के लिए **Save it as** सेट करें।
+5. वॉइस मैसेज लेने के लिए **Record their voice** जोड़ें, जैसे `After the beep, tell us what you need.`। **Record for up to** में सेकंड सेट करें।
+6. किसी से जोड़ने के लिए **Connect to a person** जोड़ें। जोड़ने के लिए भारतीय फ़ोन नंबर दें, और कितनी देर **Ring for**।
+7. हर रास्ते को **End the call** से खत्म करें, जैसे `Thank you. Goodbye.`। जिस रास्ते पर व्यक्ति कॉल न करने को कहे, वहाँ **They asked not to be called** चालू करें। इससे वह आपकी do-not-call लिस्ट में चला जाता है।
+
+![Flows बिल्डर में कॉल फ़्लो, जिसमें IVR call स्टार्ट, बटन के रास्तों वाला Ask for a key कार्ड और दाईं ओर कार्ड की सेटिंग है](../assets/screenshots/ivr-flow-1-builder.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | स्टार्ट, **A campaign calls someone**। |
+| 2 | **Ask for a key**, हर बटन और **No answer** के रास्ते के साथ। |
+| 3 | बटन 2 के रास्ते पर **End the call**। |
+| 4 | कार्ड के शब्द। **Words** या **Recording**, और हर व्यक्ति की अपनी जानकारी बोलने के लिए **+ Add a value**। |
+| 5 | बटन, हर बटन का **What it means**, **No answer** और **+ Add a key**। |
+| 6 | **Test**, जो **Test call** विंडो खोलता है। |
+| 7 | **Publish**। |
 
 ### कॉल टेस्ट करें { #test-the-call }
 
-1. **Test call** पर क्लिक करें।
-2. ग्राहक की तरह बटन दबाएँ। किसी को कॉल नहीं जाती।
-3. कॉल जिस रास्ते पर चलती है, उसे देखें। दूसरा रास्ता आज़माने के लिए **Start again** पर क्लिक करें।
+1. ऊपर दाईं ओर **Test** पर क्लिक करें। **Test call** विंडो खुलती है: **Press keys as the customer would. Nobody is called.**
+2. हर लाइन सुनें या पढ़ें। कीपैड पर बटन दबाएँ, या **No answer** वाला रास्ता देखने के लिए **Press nothing** पर क्लिक करें। कॉल खत्म करने के लिए **Hang up** पर क्लिक करें।
+3. कॉल जिस रास्ते पर चलती है, उसे देखें। हर दबाया बटन दिखता है, जैसे **Pressed 2: Cancelled**, और आखिर में **The call ends.** दिखता है।
+4. दूसरा रास्ता आज़माने के लिए **Start again**, फिर **Done** पर क्लिक करें।
+
+![Test call विंडो, जिसमें कॉल की लाइनें, दबाया गया बटन और कीपैड है](../assets/screenshots/ivr-flow-3-test.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | कॉल ने क्या बोला और क्या दबाया गया, जैसे **Pressed 2: Cancelled**। |
+| 2 | कीपैड। |
+| 3 | दूसरा रास्ता आज़माने के लिए **Start again**। |
 
 ### पब्लिश करें और इस्तेमाल करें { #publish-and-use-it }
 

@@ -31,15 +31,25 @@ AI कॉलिंग सेट होने के बाद आपका AI �
 
 1. **AI Hub** खोलें, फिर **Call templates** चुनें।
 2. **New template** पर क्लिक करें। **New call template** विंडो खुलती है।
-3. **Template name** लिखें।
-4. **The agent** में चुनें कि कौन कॉल करेगा: **The all-in-one assistant** (Train AI वाला आपका फ़ोन AI) या आपका कोई AI एजेंट।
-5. **Script: what the agent says on the call** में स्क्रिप्ट लिखें। हर व्यक्ति के लिए भरा जाने वाला फ़ील्ड, जैसे `{{name}}` या `{{company}}`, जोड़ने के लिए **Insert:** पर क्लिक करें। उदाहरण: `Namaste {{name}}, {{company}} se call hai. Aapke order ke baare mein…`
-6. चाहें तो **Test on my mobile** में 10 अंकों का भारतीय मोबाइल नंबर लिखें और असली कॉल पर स्क्रिप्ट सुनें। टेस्ट कॉल सामान्य कॉल की तरह चार्ज होती है।
-7. **Save template** पर क्लिक करें।
+3. **Template name** लिखें, जैसे `COD order confirmation`।
+4. **Who calls** में वह एजेंट चुनें जो इन कॉल पर बोलेगा। **Your phone assistant · default** आपका **Train AI** वाला फ़ोन AI है। आप अपना कोई AI एजेंट, या **Pick from the library…** भी चुन सकते हैं। हर कॉल पर एजेंट की आवाज़ और उसकी नॉलेज इस्तेमाल होती है।
+5. **Script: what the agent says on the call** में स्क्रिप्ट लिखें, एक बार में एक-दो लाइन, जैसे आप बोलते। या **Write it for me** पर क्लिक करें, **What is this call for? One line is enough.** में लिखें, और AI को स्क्रिप्ट लिखने दें।
+6. हर व्यक्ति की अपनी जानकारी बोलने के लिए **Insert:** के पास **Name** या **Company** पर क्लिक करें। इससे `{{name}}` या `{{company}}` जुड़ता है, जो हर व्यक्ति के लिए भरता है। उदाहरण: `Namaste {{name}}, {{company}} se call hai. Aapke order ke baare mein…`
+7. स्क्रिप्ट के नीचे की चेकलिस्ट पढ़ें। स्क्रिप्ट जो करती है उस लाइन पर टिक लगता है: **Greets the person by name**, **Says who is calling**, **Says why you are calling**, **Asks one clear question**, **Short sentences, easy to follow by ear**, और बोलने में कितना समय लगता है।
+8. चाहें तो **Test on my mobile** में 10 अंकों का भारतीय मोबाइल नंबर लिखें और **Test on my mobile** पर क्लिक करें। आपका फ़ोन बजता है और एजेंट अभी वाली स्क्रिप्ट बोलता है; पहले सेव करने की ज़रूरत नहीं। टेस्ट कॉल सामान्य कॉल की तरह चार्ज होती है।
+9. **Save template** पर क्लिक करें।
 
-हर कॉल पर एजेंट बताता है कि कौन कॉल कर रहा है, क्यों, और आपकी स्क्रिप्ट एक-दो लाइन करके बोलता है। अगर व्यक्ति बीच में सवाल पूछे, तो वह आपके नॉलेज से जवाब देता है, फिर खुद कॉल खत्म करता है।
+हर कॉल पर एजेंट व्यक्ति को नाम से नमस्ते करता है, बताता है कि कौन और क्यों कॉल कर रहा है, फिर आपकी स्क्रिप्ट क्रम से, एक-दो लाइन करके बोलता है। अगर व्यक्ति बीच में सवाल पूछे, तो वह आपके नॉलेज से जवाब देता है। फिर धन्यवाद कहकर, अलविदा बोलकर खुद कॉल काट देता है।
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![Call templates, जिसमें दाईं ओर एक टेम्पलेट खुला है: Who calls, How the call opens और What it records](../assets/screenshots/ai-calling-templates-1-list.png) -->
+![New call template विंडो, जिसमें Template name, Who calls, स्क्रिप्ट, Insert, चेकलिस्ट और Test on my mobile हैं](../assets/screenshots/ai-calling-templates-2-new.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 3 | **Template name**। |
+| 4 | **Who calls**: जो एजेंट बोलता है। |
+| 5 | **Script: what the agent says on the call**, साथ में **Write it for me** और **Insert:** **Name** या **Company**। |
+| 6 | **Test on my mobile**: सेव करने से पहले असली कॉल पर स्क्रिप्ट सुनें। |
+| 7 | **Save template**। |
 
 ### कॉलिंग कैंपेन चलाएँ { #run-a-calling-campaign }
 
@@ -66,6 +76,13 @@ AI कॉलिंग सेट होने के बाद आपका AI �
 **Analytics** टैब में **Dialed**, **Connected**, **Converted**, **Conversion rate**, **Dials over time** और **Disposition mix** दिखते हैं।
 
 ![खुला हुआ कैंपेन, उसके सेटअप, सीक्वेंस और एनालिटिक्स के साथ](../assets/screenshots/ai-calling-campaigns-1-pane.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | **AI Hub** मेन्यू में **Campaigns**। |
+| 2 | **New campaign**। |
+| 3 | खुले कैंपेन के **Analytics**, **Contacts** और **Setup** टैब। |
+| 4 | **Dialed**, **Connected**, **Converted**, **Conversion rate**, **Spend**, **Waiting** और **Skipped**। |
 
 ### कॉल लॉग पढ़ें { #read-the-call-log }
 

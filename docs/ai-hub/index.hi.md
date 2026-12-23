@@ -11,6 +11,11 @@ AI हब में आप वह AI बनाते हैं जो आपक�
 
 ![लेफ़्ट रेल में AI Hub, जिसमें Overview, AI Agents, Train AI, Knowledge Base, Call log, Campaigns और Call templates हैं](../assets/screenshots/ai-hub-0-menu.png)
 
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | लेफ़्ट रेल में **AI Hub**। |
+| 2 | AI Hub मेन्यू: **Overview**, **AI Agents**, **Train AI**, **Knowledge Base**, **Call log**, **Campaigns** और **Call templates**। |
+
 ## AI हब में क्या है { #what-is-in-ai-hub }
 
 | स्क्रीन | वहाँ आप क्या करते हैं |

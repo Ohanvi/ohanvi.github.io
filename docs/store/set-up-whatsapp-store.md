@@ -38,6 +38,12 @@ Optional steps can wait. You can change anything later. On the right, **What you
 
 ![Store setup with the list of steps on the left, a step open in the middle and the phone preview on the right](../assets/screenshots/store-setup-1-steps.png)
 
+| Callout | What it shows |
+| --- | --- |
+| 1 | The setup steps. Each shows **Required** or a tick when done; a lock means an earlier step comes first. |
+| 2 | The open step. |
+| 3 | **What your customer sees**: a phone preview with **Profile**, **Catalog**, **Cart & bill** and **Updates**. |
+
 ### Step 1: Connect your WhatsApp number
 
 The number customers shop with. If it shows **WhatsApp is not connected yet**, click **Connect WhatsApp** and finish [Connect your WhatsApp number](../whatsapp/connect-whatsapp-number.md). Then come back. The step shows **Connected.**
@@ -56,19 +62,30 @@ Your logo, a line about what you sell and how to reach you. Customers see it whe
 
 The catalog is the shop window inside the chat. Meta allows one catalog per WhatsApp account. Ohanvi makes it and links it for you.
 
-1. Click **Allow catalog access**. Meta's window opens.
-2. Keep the same business and WhatsApp account, and allow everything Ohanvi asks for. The message **Catalog access given.** appears.
-3. Click **Make my WhatsApp catalog**. Ohanvi makes the catalog in your Meta business, links it to your number and turns on the cart.
+1. Click **Continue with Facebook**. Meta's window opens.
+2. Keep the same business and WhatsApp account, and allow everything Ohanvi asks for, including the catalog.
+3. Back in Ohanvi, the catalog is made in your own Meta business, linked to your number, and the cart and the catalog button in chat are turned on. If your business already has catalogs, you pick one instead.
+4. Already linked a catalog to this number in Meta yourself? Click **I already connected one**. Ohanvi checks the number and moves on when it finds the catalog.
 
-To use a catalog you already have, click **Or use a catalog you already have** and pick it, then **Use this**. Or paste its **Catalog ID** under **Or connect it from here with its ID** and click **Connect**.
+If your business already has catalogs, they show under **Or use a catalog you already have**. Pick one and click **Use this**, or click **Make a new catalog instead**. You can also paste a **Catalog ID** under **Or connect it from here with its ID** and click **Connect**.
 
-If Meta has not given Ohanvi catalog access, the step shows **Meta asks you to make this catalog yourself** with three steps:
+Connecting with Facebook works in the web app on a computer. In the mobile app, Ohanvi makes the catalog straight away with **Make my WhatsApp catalog**.
+
+If your WhatsApp was connected before Ohanvi asked for catalog access, the step asks you to allow it once: click **Allow catalog access**, keep the same business and WhatsApp account, and allow everything Ohanvi asks for. Your number, chats and templates stay as they are.
+
+If Meta has not given Ohanvi catalog access yet, the step shows **Meta hasn't given catalog access yet** and asks you to make the catalog yourself in three steps:
 
 1. **Make a catalog in Commerce Manager** — choose **Online products (E-commerce)**, then **Upload product info**. Click **Open Commerce Manager**.
 2. **Connect it to your WhatsApp account** — in WhatsApp Manager open **Account tools** → **Catalog**, pick the catalog and press **Connect catalog**. Click **Open WhatsApp Manager**.
 3. **Tell Ohanvi which catalog it is** — paste the catalog's ID (the long number under its name in Commerce Manager) and click **Connect**.
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![Step 3 Link a catalog to the number with Allow catalog access](../assets/screenshots/store-setup-2-catalog.png) -->
+![Step 3 Link a catalog to the number with Continue with Facebook and I already connected one](../assets/screenshots/store-setup-2-catalog.png)
+
+| Callout | What it shows |
+| --- | --- |
+| 1 | **Continue with Facebook**. |
+| 2 | **I already connected one**. |
+| 3 | **Catalog** in the phone preview: what customers see in the chat. |
 
 ### Step 4: Put products in WhatsApp
 
@@ -108,7 +125,14 @@ A tested gateway or cash on delivery is enough to go on. When it is done, the st
 
 No gateway in WhatsApp yet, or your Meta business is not verified? Under **Razorpay payment links**, connect your own Razorpay account. Bills then go as a **Pay now** link.
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![Step 6 Take payments with Razorpay, PayU and Zaakpay, the ₹1 test bill and Cash on delivery](../assets/screenshots/store-setup-3-payments.png) -->
+![The Take payments step with Link Razorpay, Link PayU, Link Zaakpay, Razorpay payment links and Cash on delivery](../assets/screenshots/store-setup-3-payments.png)
+
+| Callout | What it shows |
+| --- | --- |
+| 1 | **Link Razorpay**, **Link PayU** and **Link Zaakpay**. Each opens Meta in a new tab. |
+| 2 | **Razorpay payment links**, for a **Pay now** link when no gateway is in WhatsApp yet. |
+| 3 | **Cash on delivery**. |
+| 4 | **Continue**. It turns on once a tested gateway or cash on delivery is on. |
 
 ### Step 7: Delivery charges (optional)
 

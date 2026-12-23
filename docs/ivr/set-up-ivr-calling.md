@@ -25,6 +25,12 @@ Open **IVR Calls** in the left rail (under **More** if it is not pinned), then s
 
 ![Set up your calling number on the IVR Overview with its five steps](../assets/screenshots/ivr-setup-1-steps.png)
 
+| Callout | What it shows |
+| --- | --- |
+| 1 | **IVR CALLS** in the left rail, under **More** if it is not pinned. |
+| 2 | The five setup steps. |
+| 3 | **I have these, continue**, once the four things are ready in Plivo. |
+
 ### Step 1: Get your Plivo account ready
 
 Calls go out from your own Plivo number and are paid from your Plivo account. Do these four things in Plivo once. Already done? Click **I have these, continue**.

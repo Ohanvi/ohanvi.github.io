@@ -28,9 +28,17 @@ These settings used to sit in the configuration form. They now live in their own
 ### Open a number
 
 1. Click your initials in the bottom-left corner, then click **Settings**.
-2. Select **WhatsApp**, then **Configuration**. The page title reads **WhatsApp numbers**.
+2. Select **WhatsApp**, then **Configuration**. Your numbers are listed on the left, with **All** and **Not connected** above them.
 
-    <!-- SCREENSHOT TODO: add the image, then restore this line: ![WhatsApp numbers with the list of numbers on the left and the detail pane on the right](../assets/screenshots/whatsapp-numbers-1-list.png) -->
+    ![WhatsApp Configuration with the list of numbers on the left, the Default tag, the quality rating and the open number on the right](../assets/screenshots/whatsapp-numbers-1-list.png)
+
+    | Callout | What it shows |
+    | --- | --- |
+    | 2 | **Configuration** under **SETTINGS**. |
+    | 3 | Your connected numbers: badge, label, **Default** tag, phone number and quality rating. |
+    | 4 | **Search label or number**. |
+    | 5 | The open number, with **Edit** and **Disconnect**. |
+    | 6 | **Add number**. |
 
 3. Click the number in the list. Its details open on the right, with **Make default**, **Edit** and **Disconnect** at the top.
 
@@ -42,7 +50,14 @@ To add another number instead, click **Add number**. See [Connect your WhatsApp 
 2. In **Label**, type a name only your team sees, for example `Sales`. The first letter is the badge shown on every message in the inbox. It holds up to 30 characters.
 3. Under **Badge colour**, pick **blue**, **purple**, **teal**, **orange** or **gold**.
 
-    <!-- SCREENSHOT TODO: add the image, then restore this line: ![Edit window with the label, the badge preview, the badge colour choices and the number's IDs](../assets/screenshots/whatsapp-numbers-6-edit.png) -->
+    ![The Edit window with Label, the badge preview, Badge colour and the number's details and IDs](../assets/screenshots/whatsapp-numbers-6-edit.png)
+
+    | Callout | What it shows |
+    | --- | --- |
+    | 2 | **Label**, with the badge preview on the left. |
+    | 3 | **Badge colour**: blue, purple, teal, orange or gold. |
+    | 4 | The number's details: **Business Name**, **Display Phone Number**, **Access Token**, **Phone Number ID**, **WABA ID** and **Business ID**. **API Version** and **Webhook Verify Token** are further down. |
+    | 5 | **Save**. |
 
 Each number in your business needs its own label.
 
@@ -50,14 +65,14 @@ Each number in your business needs its own label.
 
 In the same window, check the details of this number.
 
-1. In **Business name**, type the business name.
-2. In **Display phone number**, type the number with the country code.
-3. In **Phone Number ID**, paste the ID from Meta.
-4. In **WABA ID**, paste your WhatsApp Business Account ID.
-5. In **Business Manager ID**, paste your Meta Business Manager ID.
-6. In **Graph API version**, pick the version.
-7. In **Access token**, paste a permanent token from Meta. The field hides what you type. A saved token stays hidden. Paste a new one only to replace it.
-8. In **Webhook verify token**, keep the token you pasted in Meta's webhook settings.
+1. In **Business Name**, type the business name.
+2. In **Display Phone Number**, type the number with the country code.
+3. In **Access Token**, paste a permanent token from Meta only to replace the saved one. The field reads **Saved token is hidden. Paste a new one to replace it.**
+4. In **Phone Number ID**, paste the ID from Meta.
+5. In **WABA ID**, paste your WhatsApp Business Account ID.
+6. In **Business ID**, paste your Meta Business Manager ID.
+7. Scroll down. In **API Version**, pick the Graph API version.
+8. In **Webhook Verify Token**, keep the token you pasted in Meta's webhook settings.
 9. Click **Save**.
 
 Your changes apply to this number only.

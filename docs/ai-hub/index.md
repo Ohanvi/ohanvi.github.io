@@ -11,6 +11,11 @@ AI Hub is where you build the AI that talks to your customers. One AI agent can 
 
 ![AI Hub in the left rail with Overview, AI Agents, Train AI, Knowledge Base, Call log, Campaigns and Call templates](../assets/screenshots/ai-hub-0-menu.png)
 
+| Callout | What it shows |
+| --- | --- |
+| 1 | **AI Hub** in the left rail. |
+| 2 | The AI Hub menu: **Overview**, **AI Agents**, **Train AI**, **Knowledge Base**, **Call log**, **Campaigns** and **Call templates**. |
+
 ## What is in AI Hub
 
 | Screen | What you do there |

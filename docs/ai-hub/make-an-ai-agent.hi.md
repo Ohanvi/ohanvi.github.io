@@ -1,6 +1,6 @@
 ---
 title: AI एजेंट बनाएँ और पब्लिश करें
-description: AI हब में एजेंट लाइब्रेरी से या शुरू से AI एजेंट बनाएँ, फ़ोन कॉल के लिए उसे आवाज़ दें, टेस्ट करें, पब्लिश करें और वर्ज़न की तुलना करें।
+description: AI हब में तैयार एजेंट से या शुरू से AI एजेंट बनाएँ, फ़ोन कॉल के लिए उसे आवाज़ दें, टेस्ट करें, पब्लिश करें और वर्ज़न की तुलना करें।
 ---
 
 # AI एजेंट बनाएँ और पब्लिश करें { #make-and-publish-an-ai-agent }
@@ -20,24 +20,41 @@ AI एजेंट आपके दिए टूल से कोई काम �
 1. लेफ़्ट रेल में **AI Hub** खोलें, फिर **AI Agents** चुनें।
 2. लिस्ट में तीन टैब हैं: **Agents**, **Skills** और **Runs**। स्किल दोबारा इस्तेमाल होने वाली जानकारी है, जैसे "लीड की जाँच", जिसे कई एजेंट शेयर कर सकते हैं। **Runs** में सभी एजेंट के ताज़ा रन दिखते हैं, टेस्ट से और फ़्लो के **Run an AI agent** स्टेप से।
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![AI Agents, जिसमें Agents, Skills और Runs टैब हैं और दाईं ओर एक एजेंट खुला है](../assets/screenshots/ai-hub-agents-1-list.png) -->
+![AI Agents, जिसमें Agents, Skills और Runs टैब हैं और दाईं ओर एक एजेंट खुला है](../assets/screenshots/ai-hub-agents-1-list.png)
 
-### लाइब्रेरी से एजेंट बनाएँ { #make-an-agent-from-the-library }
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | **AI Hub** मेन्यू में **AI Agents**। |
+| 2 | **Agents**, **Skills** और **Runs** टैब, साथ में **All** और **Draft** फ़िल्टर। |
+| 3 | **New agent**, जो **Add AI agent** विंडो खोलता है। |
+| 4 | लिस्ट में एक एजेंट। उस पर क्लिक करें, उसकी जानकारी दाईं ओर खुलती है। |
+| 5 | खुले एजेंट के टैब: **Overview**, **Phone calls**, **Runs**, **Versions** और **Test**। |
+| 6 | ड्राफ़्ट का **Not published yet** बैनर, साथ में **Test the draft** और **Publish**। |
 
-1. **New agent** पर क्लिक करें, फिर **From library**। **Agent library** खुलती है।
-2. सर्च करें या इंडस्ट्री चुनें, फिर किसी एजेंट पर क्लिक करें।
-3. **Set up [एजेंट]** में **Agent name**, **Business name** और अपना **Website link** लिखें। Ohanvi साइट पढ़ता है ताकि एजेंट उससे जवाब दे सके। कुछ एजेंट के लिए वेबसाइट ज़रूरी है।
-4. **Create draft agent** पर क्लिक करें। **Creating your agent and reading its knowledge…** लाइन दिखती है। पब्लिश करने तक कुछ भी लाइव नहीं होता।
-
-### अपना एजेंट बनाएँ { #make-your-own-agent }
+### एजेंट बनाएँ { #make-an-agent }
 
 1. **New agent** पर क्लिक करें। **Add AI agent** विंडो खुलती है।
-2. **Custom agent** चुनें, या शुरुआत के लिए लाइब्रेरी का कोई एजेंट।
-3. **Give the agent a name** में नाम लिखें। यह लिस्ट में और फ़्लो के एजेंट पिकर में दिखता है।
-4. चाहें तो **Description (optional)** लिखें।
-5. निर्देश लिखें: यह क्या करता है, किसके लिए, और कैसे जवाब दे।
-6. **Guardrails** में लिखें कि एजेंट को क्या नहीं करना है।
-7. पहले टेस्ट के लिए **Save draft**, या तुरंत लाइव करने के लिए **Save & publish** पर क्लिक करें। ड्राफ़्ट के बाद **Draft saved. Test it, then publish to use it.** मैसेज दिखता है।
+2. **Name** में नाम लिखें, जैसे `Order help`। यह लिस्ट में और फ़्लो के एजेंट पिकर में दिखता है।
+3. चाहें तो **Description (optional)** में एक लाइन में लिखें कि एजेंट क्या करता है।
+4. **Agent** में Ohanvi की लाइब्रेरी से एक तैयार एजेंट चुनें, जैसे **Order status and returns** (**E-commerce and D2C**)। सब कुछ खुद लिखना हो तो **Custom agent** चुनें।
+5. **Knowledge sources** में वे सोर्स चुनें जिनसे एजेंट जवाब दे सकता है। सिर्फ़ आपके अपने सोर्स दिखते हैं। कोई न चुनें तो एजेंट नॉलेज बेस में नहीं खोजता।
+6. **Instructions** में **Generate** पर क्लिक करें। Ohanvi नाम, चुने गए एजेंट और आपकी जानकारी से निर्देश लिखता है। **Generated from the details above. Edit it as you like.** लाइन दिखती है। जो गलत लगे, बदलें। नया ड्राफ़्ट चाहिए तो **Regenerate** पर क्लिक करें। आप निर्देश खुद भी लिख सकते हैं, 20,000 अक्षरों तक।
+7. **Guardrails** में लिखें कि एजेंट को क्या नहीं करना है, जैसे `Never promise a refund date.`
+8. पहले टेस्ट के लिए **Save draft**, या तुरंत लाइव करने के लिए **Save & publish** पर क्लिक करें। ड्राफ़्ट के बाद **Draft saved. Test it, then publish to use it.** मैसेज दिखता है, और एजेंट पर **Not published yet** दिखता है।
+
+![Add AI agent विंडो, जिसमें Name, Description, Agent, Knowledge sources, Instructions और सेव बटन हैं](../assets/screenshots/ai-hub-agents-2-new.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | एजेंट का **Name**। |
+| 2 | **Description (optional)**। |
+| 3 | **Agent**: लाइब्रेरी का तैयार एजेंट, जिससे यह एजेंट शुरू होता है। |
+| 4 | **Knowledge sources**, जिनसे एजेंट जवाब दे सकता है। |
+| 5 | **Instructions**, जो **Generate** लिखता है; दोबारा लिखवाने के लिए **Regenerate**। |
+| 6 | **Save draft** और **Save & publish**। |
+
+!!! note "ज़रूरी जानकारी भरने तक Generate बंद रहता है"
+    **Generate** के लिए नाम और एजेंट चाहिए। तब तक लिखा रहता है **Add a name and choose an agent to enable Generate.**
 
 ### एजेंट देखें और बदलें { #read-and-edit-an-agent }
 
@@ -77,8 +94,8 @@ AI एजेंट आपके दिए टूल से कोई काम �
 
 ### एजेंट पब्लिश करें { #publish-the-agent }
 
-1. एजेंट खोलें। ड्राफ़्ट पर **Changes not published** दिखता है।
-2. **Publish** पर क्लिक करें। अब फ़्लो और ग्राहक यही वर्ज़न इस्तेमाल करते हैं।
+1. एजेंट खोलें। ड्राफ़्ट पर **Not published yet** दिखता है, और जिस एजेंट में बिना पब्लिश किए बदलाव हैं उस पर **Changes not published**।
+2. पहले आज़माने के लिए **Test the draft** पर क्लिक करें, फिर **Publish** पर क्लिक करें। अब फ़्लो और ग्राहक यही वर्ज़न इस्तेमाल करते हैं।
 3. पीछे जाने के लिए **Versions** खोलें, वर्ज़न चुनें और रीस्टोर करें। **Draft restored from version [n]. Test it, then publish.** मैसेज दिखता है।
 
 फ़्लो सिर्फ़ पब्लिश किया गया एजेंट इस्तेमाल कर सकते हैं। WhatsApp ग्राहकों को यह तब मिलता है जब आप **Train AI** में किसी नंबर के लिए AI जवाब चालू करते हैं। देखें [AI के जवाब देने का तरीका सिखाएँ](train-ai.md)।
@@ -89,7 +106,8 @@ AI एजेंट आपके दिए टूल से कोई काम �
 | --- | --- | --- |
 | एजेंट के पास **Not published** | यह ड्राफ़्ट है। | टेस्ट करें, फिर **Publish** पर क्लिक करें। |
 | **Flows can only use a published agent.** | फ़्लो ने ड्राफ़्ट एजेंट चुना है। | एजेंट पब्लिश करें। |
-| **The library didn't load.** | एजेंट लाइब्रेरी नहीं खुली। | फ़ॉर्म बंद करके दोबारा खोलें। |
+| **The library didn't load. Close this form and open it again.** | तैयार एजेंट की लिस्ट लोड नहीं हुई। | **Add AI agent** विंडो बंद करके दोबारा खोलें। |
+| **Generate** पर क्लिक नहीं होता | फ़ॉर्म में नाम नहीं है, या कोई एजेंट नहीं चुना। | **Name** लिखें और **Agent** चुनें, या निर्देश खुद लिखें। |
 | **Allow the microphone for this site, then try again.** | ब्राउज़र ने माइक्रोफ़ोन रोक दिया। | ब्राउज़र के एड्रेस बार में माइक्रोफ़ोन की अनुमति दें। बात करना वेब ब्राउज़र में काम करता है। |
 | **Left out tools your role cannot use** | एजेंट ने ऐसे टूल माँगे जिनका आपके रोल को एक्सेस नहीं। | एडमिन से एक्सेस माँगें, या वे टूल छोड़ दें। |
 

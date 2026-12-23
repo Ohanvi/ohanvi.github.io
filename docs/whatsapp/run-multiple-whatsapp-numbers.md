@@ -31,9 +31,17 @@ So Ohanvi always replies from the number the customer last wrote to. If the same
 ### Open your numbers
 
 1. Click your initials in the bottom-left corner, then click **Settings**.
-2. Select **WhatsApp**, then **Configuration**. The page title reads **WhatsApp numbers**.
+2. Select **WhatsApp**, then **Configuration**. Your numbers are listed on the left, with **All** and **Not connected** above them.
 
-    <!-- SCREENSHOT TODO: add the image, then restore this line: ![WhatsApp numbers with the list of numbers on the left, the Default tag, quality rating and the detail pane on the right](../assets/screenshots/whatsapp-numbers-1-list.png) -->
+    ![WhatsApp Configuration with the list of numbers on the left, the Default tag, the quality rating and the open number on the right](../assets/screenshots/whatsapp-numbers-1-list.png)
+
+    | Callout | What it shows |
+    | --- | --- |
+    | 2 | **Configuration** under **SETTINGS**. |
+    | 3 | Your connected numbers: badge, label, **Default** tag, phone number and quality rating. |
+    | 4 | **Search label or number**. |
+    | 5 | The open number, with **Edit** and **Disconnect**. |
+    | 6 | **Add number**. |
 
 3. Read the list on the left. Each row shows the badge, the label, a **Default** tag on one number, the phone number and the number's quality rating.
 4. To find a number, type in **Search label or number**.
@@ -41,8 +49,8 @@ So Ohanvi always replies from the number the customer last wrote to. If the same
 
 ### Add a number
 
-1. Click **Add number** at the top right. The **Connect WhatsApp** page opens.
-2. Under **How do you want to connect?**, pick **New number**, **Verified number**, **WhatsApp Business app** or **Cloud API credentials**.
+1. Click **Add number** at the top right. The **Add a WhatsApp number** page opens.
+2. Answer **Is this number on WhatsApp today?**: **Yes — on the WhatsApp Business app**, **Yes — and I'll move it fully to Ohanvi**, **No — it's a new number**, or **I have Cloud API credentials**.
 3. Follow the steps for that option. See [Connect your WhatsApp number](connect-whatsapp-number.md).
 4. Give the number a label. It becomes the badge in the inbox.
 
@@ -57,7 +65,13 @@ Sometimes a number is in your WhatsApp Business Account on Meta and customers ar
 2. Look for **In your WhatsApp account, not connected** in the list. The number has a **Receiving messages** tag.
 3. To see only these numbers, click **Not connected** above the list.
 
-    <!-- SCREENSHOT TODO: add the image, then restore this line: ![The list with a not connected number marked Receiving messages and a Connect button](../assets/screenshots/whatsapp-numbers-2-not-connected.png) -->
+    ![The list with a not connected number marked Receiving messages and a Connect button](../assets/screenshots/whatsapp-numbers-2-not-connected.png)
+
+    | Callout | What it shows |
+    | --- | --- |
+    | 2 | **In your WhatsApp account, not connected**, with the **Receiving messages** tag. |
+    | 3 | **Not connected**, to show only these numbers. |
+    | 4 | **Connect**. |
 
 4. Click **Connect** on the number. **Name this number** opens.
 5. In **Label**, type a name, for example `Sales`. The first letter becomes this number's badge on every message in the inbox.
@@ -74,10 +88,18 @@ Click a number in the list. The pane on the right has these parts.
 | --- | --- |
 | **Number details** | Facts Ohanvi reads from Meta: **Verified name**, **Display name status**, **Quality rating**, **Messaging limit**, **Throughput**, **Phone verification**, **Platform**, **Account mode** and **Official business account**. |
 | **IDs and connection** | The **Phone number ID**, your **WhatsApp Business Account**, **Business verification**, **Access token**, **Graph API version** and **Webhook**. Click it to open. |
-| **Working hours** | The opening hours of this number. |
+| **Who answers incoming messages** | Who replies to messages customers send to this number: **Team Inbox only**, **AI replies** (an AI agent answers and passes the chat to your team when it is unsure), **Chatbot flows** or **Automation flows only**. Pick one and click **Save**. |
+| **Working hours** | The opening hours of this number, with its **Timezone**. Click **Save hours**. |
 | **Call settings** | Whether customers can call this number. |
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![The detail pane of a number with Number details, IDs and connection, Working hours and Call settings](../assets/screenshots/whatsapp-numbers-3-details.png) -->
+![The detail pane of a number with Number details, IDs and connection, Who answers incoming messages and Working hours](../assets/screenshots/whatsapp-numbers-3-details.png)
+
+| Callout | What it shows |
+| --- | --- |
+| 1 | **Number details**, read from Meta. |
+| 2 | **IDs and connection**. Click it to open. |
+| 3 | **Who answers incoming messages**. |
+| 4 | **Working hours**. |
 
 To refresh the facts from Meta, click the refresh button above the list. Its tooltip reads **Sync from Meta**.
 
@@ -141,9 +163,15 @@ In **Inbox**, every message carries a small badge with the first letter of a num
 3. Open a chat. Under each message, find the badge. On a message from the customer, it shows the number they wrote to. On a message from your team, it shows the number it left from.
 4. Hover a badge. The tooltip reads the label and the phone number, for example `Sales · +91 98100 45210`.
 5. Look at the chat header. It says which number the customer wrote to.
-6. Look above the composer. It reads **Replying from**, then the badge, the label and the number.
+6. Once you can reply (for a chat waiting for a person, click **Intervene** first), look above the composer. It reads **Replying from**, then the badge, the label and the number.
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![A chat with a letter badge under every message, the header naming the number the customer wrote to and Replying from above the composer](../assets/screenshots/whatsapp-numbers-4-inbox.png) -->
+![A chat with a letter badge under every message and the header naming the number the customer wrote to](../assets/screenshots/whatsapp-numbers-4-inbox.png)
+
+| Callout | What it shows |
+| --- | --- |
+| 1 | The header: the customer's number, **wrote to**, the badge and label of your number, and the time left to reply. |
+| 2 | Letter badges under messages: the number a message came in on, or went out from. |
+| 3 | **Intervene**, to take the chat over and reply. |
 
 A grey badge with `?` means the number is not connected in Ohanvi. Its tooltip reads **Not connected in Ohanvi**.
 
@@ -160,12 +188,18 @@ WhatsApp delivers a reply only from the number the customer wrote to. If that nu
 
 ### Send a campaign from a number
 
-1. Open **WhatsApp** in the left rail, then select **Campaign**, then click **New Campaign**.
-2. Type a **Broadcast name**.
-3. Under **Send from**, pick the number. It starts on your **Default** number. Each choice shows the badge, the label, the phone number and the messaging limit.
-4. Check the note on the right. It names the number the campaign goes out from.
+1. Open **WhatsApp** in the left rail, then select **Campaign**, then click **New Campaign**. The wizard has three steps: **Type**, **Audience and…** and **Review**.
+2. Pick the type on step 1, then type a **Broadcast name** on step 2.
+3. On step 2 of the wizard (**Audience and…**), pick your **Contact groups**, then under **Send from**, pick the number. It starts on your **Default** number. Each choice shows the badge, the label, the phone number, and the **Default** tag on the default number.
+4. Read the note under the list, for example **The campaign sends from Sales. When a customer replies, the chat stays on Sales and agents reply from it automatically.**
 
-    <!-- SCREENSHOT TODO: add the image, then restore this line: ![Send from with a list of numbers, the Default tag and each number's messaging limit](../assets/screenshots/whatsapp-numbers-5-send-from.png) -->
+    ![Send from in a new campaign with the numbers, their badges and the Default tag, and the note under the list](../assets/screenshots/whatsapp-numbers-5-send-from.png)
+
+    | Callout | What it shows |
+    | --- | --- |
+    | 1 | The campaign steps: **Type**, **Audience and…** and **Review**. |
+    | 3 | **Send from**: each number with its badge, label, phone number and the **Default** tag. |
+    | 4 | The note naming the number the campaign sends from. |
 
 5. Finish the campaign as usual. See [Send a WhatsApp broadcast campaign](send-broadcast-campaign.md).
 

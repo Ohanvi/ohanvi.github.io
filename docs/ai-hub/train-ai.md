@@ -28,7 +28,17 @@ description: Use AI Hub Train AI to turn AI replies on for a WhatsApp number, se
 2. Pick the agent at the top.
 3. Pick the channel: **WhatsApp** or **Phone calls**. Settings on the left apply to that channel. The test chat on the right answers as that agent.
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![Train AI with the WhatsApp and Phone calls tabs, the Style settings and the test chat](../assets/screenshots/ai-hub-train-1-overview.png) -->
+![Train AI with the agent picker, the WhatsApp and Phone calls tabs, the AI replies switch, the Style settings and the test chat](../assets/screenshots/ai-hub-train-1-overview.png)
+
+| Callout | What it shows |
+| --- | --- |
+| 1 | **Train AI** in the **AI Hub** menu. |
+| 2 | The agent you are training. |
+| 3 | The channel: **WhatsApp** or **Phone calls**. |
+| 4 | The **AI replies** switch for a WhatsApp number. |
+| 5 | The **Style**, **Handoff**, **Learning** and **Memory** tabs. |
+| 6 | The test chat. Write as a customer would; nothing is sent. |
+| 7 | **Publish changes**, which puts your edits live. |
 
 ### Turn on AI replies for a WhatsApp number
 

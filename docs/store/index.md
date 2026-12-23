@@ -11,6 +11,12 @@ The Store lets customers shop with you inside WhatsApp. They open your catalog i
 
 ![The Store Overview before setup, with Set up your WhatsApp Store and Start setup](../assets/screenshots/store-0-overview.png)
 
+| Callout | What it shows |
+| --- | --- |
+| 1 | **More** in the left rail, when Store is not pinned. |
+| 2 | **STORE** in the **More** menu. |
+| 3 | **Start setup** on **Set up your WhatsApp Store**. |
+
 ## Screens
 
 | Screen | What you do there |

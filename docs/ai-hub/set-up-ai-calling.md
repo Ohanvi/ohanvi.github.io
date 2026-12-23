@@ -38,7 +38,13 @@ Open **AI Hub** in the left rail, then select **Overview**. Until calling is liv
 
 Calling turns on when you save the last step. You can leave and come back: each step stays saved.
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![Set up AI calling on the AI Hub Overview with the five steps](../assets/screenshots/ai-calling-setup-1-steps.png) -->
+![Set up AI calling on the AI Hub Overview with the five steps](../assets/screenshots/ai-calling-setup-1-steps.png)
+
+| Callout | What it shows |
+| --- | --- |
+| 1 | **Overview** in the **AI Hub** menu. |
+| 2 | The five setup steps. A tick marks a step that is done. |
+| 3 | The open step. |
 
 ### Step 1: Your business
 
@@ -53,7 +59,17 @@ Calling turns on when you save the last step. You can leave and come back: each 
 
 When AI is on, Ohanvi fills these fields from your Knowledge. The card reads **Filled in from your Knowledge**. Check each field and change anything that is off. Click **Fill again from Knowledge** to read it again.
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![Step 1 Your business with Business name, languages, hours and the calling rules](../assets/screenshots/ai-calling-setup-2-business.png) -->
+![Step 1 Your business with Business name, What you do, languages, hours, the number to ring and the calling rules](../assets/screenshots/ai-calling-setup-2-business.png)
+
+| Callout | What it shows |
+| --- | --- |
+| 1 | **Business name**. |
+| 2 | **What you do**. |
+| 3 | **Languages your customers speak**. Calls start in the first one. |
+| 4 | **Open on**, **From** and **Until**. |
+| 5 | **When a caller needs a person, ring**. |
+| 6 | **How every call opens**: the automated-call line every call starts with. |
+| 7 | **Calling rules you agree to**. |
 
 ### Step 2: Your AI agent
 
@@ -81,7 +97,13 @@ The agent is who talks on your calls. One agent can answer and make calls. You c
 7. Check **Results it records**. Every call ends with one of these and a short summary. The first counts as success in reports.
 8. Click **Save and continue**.
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![Step 2 Your AI agent with Start from templates, Agent name and What it can do on a call](../assets/screenshots/ai-calling-setup-3-agent.png) -->
+![Step 2 Your AI agent with Start from, Agent name and First thing it says](../assets/screenshots/ai-calling-setup-3-agent.png)
+
+| Callout | What it shows |
+| --- | --- |
+| 1 | **Start from**: the ready-made agents. |
+| 2 | **Agent name**, the name callers hear. |
+| 3 | **First thing it says**. |
 
 ### Step 3: Try it
 
@@ -94,11 +116,11 @@ Click **Continue**.
 
 ### Step 4: Phone number
 
-Every number comes from Plivo, the calling network Ohanvi uses. Customers call it, and your outgoing calls show it. Pick one way:
+Every number comes from Plivo, the calling network Ohanvi uses. Customers call it, and your outgoing calls show it. Pick one way. The card marked **Recommended** is the best way for your account: **Get a number from Plivo** when buying a number through Ohanvi is switched on for you, otherwise **Use your own Plivo account**. If that card reads **Getting a number through Ohanvi isn't switched on here yet**, use your own Plivo account or ask Ohanvi support.
 
 | Option | Use it when |
 | --- | --- |
-| **Get a number from Plivo** (Recommended) | You want a new 080, 022 or other city landline. Ohanvi files the KYC with Plivo for you. |
+| **Get a number from Plivo** | You want a new 080, 022 or other city landline. Ohanvi files the KYC with Plivo for you. |
 | **Use your own Plivo account** | You already rent numbers on your own Plivo account. Sign in with its Auth ID and token and pick one. |
 | **Keep your current business number** | Customers keep dialling the number they know. It forwards to a Plivo number you get here; your AI answers. Outgoing calls show the Plivo number. |
 
@@ -130,7 +152,14 @@ Every number comes from Plivo, the calling network Ohanvi uses. Customers call i
 
 Forwarding codes work on most Indian mobile networks (Jio, Airtel, Vi, BSNL). For an office landline or EPABX, ask your provider.
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![Step 4 Phone number with Get a number from Plivo, Use your own Plivo account and Keep your current business number](../assets/screenshots/ai-calling-setup-4-number.png) -->
+![Step 4 Phone number with Get a number from Plivo, Use your own Plivo account and Keep your current business number](../assets/screenshots/ai-calling-setup-4-number.png)
+
+| Callout | What it shows |
+| --- | --- |
+| 1 | **Get a number from Plivo**. |
+| 2 | **Use your own Plivo account**, here marked **Recommended**. |
+| 3 | **Keep your current business number**. |
+| 4 | The fields for the option you picked, here **Plivo Auth ID** and **Plivo Auth token**. |
 
 ### Step 5: Calls in & out
 

@@ -11,6 +11,12 @@ IVR Calls लोगों की लिस्ट को कॉल करके �
 
 ![सेटअप से पहले IVR Overview, जिसमें Set up your calling number और उसके पाँच स्टेप हैं](../assets/screenshots/ivr-setup-1-steps.png)
 
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | लेफ़्ट रेल में **IVR CALLS**, पिन न हो तो **More** में। |
+| 2 | सेटअप के पाँच स्टेप। |
+| 3 | **I have these, continue**, जब Plivo में चारों चीज़ें तैयार हों। |
+
 ## IVR या AI कॉलिंग? { #ivr-or-ai-calling }
 
 | | IVR Calls | AI कॉलिंग (AI Hub) |

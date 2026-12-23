@@ -18,13 +18,21 @@ description: Store प्रोडक्ट जोड़ें और इम्�
 1. लेफ़्ट रेल में **Store** खोलें (पिन न हो तो **More** में), फिर **Products** चुनें।
 2. **Add product** पर क्लिक करें।
 3. नाम, MRP, दाम, फ़ोटो, विकल्प (जैसे साइज़ या रंग), स्टॉक, HSN और GST भरें।
-4. सेव करें। फ़ोटो वाले प्रोडक्ट Meta की जाँच में जाते हैं। बिना फ़ोटो वाले WhatsApp पर नहीं जाते।
+4. सेव करें। फ़ोटो वाले प्रोडक्ट Meta की जाँच में जाते हैं। बिना फ़ोटो वाले WhatsApp पर नहीं जाते। **WhatsApp** कॉलम बताता है कि हर प्रोडक्ट कहाँ है: **On WhatsApp**, **In Meta review**, **Rejected by Meta** (कारण के साथ), **Approved · out of stock** या **Not on WhatsApp**।
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![प्रोडक्ट लिस्ट और Import products के साथ Store Products](../assets/screenshots/store-products-1-list.png) -->
+![Store Products, जिसमें Add product, Import, सर्च बॉक्स और हर प्रोडक्ट का WhatsApp स्टेटस है](../assets/screenshots/store-products-1-list.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | **Add product**। |
+| 2 | **Import**, जो **Import products** खोलता है। |
+| 3 | **Search name, SKU or catalog id**। |
+| 4 | टिक बॉक्स, **Show on WhatsApp**, **Put on sale** या डिलीट के लिए प्रोडक्ट चुनने को। |
+| 5 | हर प्रोडक्ट का **WhatsApp** स्टेटस। |
 
 ### प्रोडक्ट इम्पोर्ट करें { #import-products }
 
-1. **Import products** पर क्लिक करें।
+1. लिस्ट के ऊपर दाईं ओर **Import** पर क्लिक करें। **Import products** विंडो खुलती है।
 2. कहाँ से, चुनें:
     - **From your online store or WhatsApp** — Shopify, WooCommerce या आपके WhatsApp कैटलॉग के लिए **Bring in from [store]** पर क्लिक करें।
     - **From a file** — **Download template** पर क्लिक करें, उसे भरें, फिर **Choose a CSV or Excel file**। सिर्फ़ नाम, MRP, दाम, HSN और GST ज़रूरी हैं।

@@ -63,9 +63,15 @@ If you run several WhatsApp numbers, every reply leaves from the number the cust
 
 1. Look at the chat header. It says which number the customer wrote to.
 2. Look at the small letter badge under each message. It shows the number the message came in on, or went out from. Hover it to read the label and the phone number, for example `Sales · +91 98100 45210`.
-3. Look above the composer. It reads **Replying from**, then the badge, the label and the number.
+3. Once you can reply (for a chat waiting for a person, click **Intervene** first), look above the composer. It reads **Replying from**, then the badge, the label and the number.
 
-    <!-- SCREENSHOT TODO: add the image, then restore this line: ![A chat with a letter badge under every message, the header naming the number the customer wrote to and Replying from above the composer](../assets/screenshots/whatsapp-numbers-4-inbox.png) -->
+    ![A chat with a letter badge under every message and the header naming the number the customer wrote to](../assets/screenshots/whatsapp-numbers-4-inbox.png)
+
+    | Callout | What it shows |
+    | --- | --- |
+    | 1 | The header: the customer's number, **wrote to**, the badge and label of your number, and the time left to reply. |
+    | 2 | Letter badges under messages: the number a message came in on, or went out from. |
+    | 3 | **Intervene**, to take the chat over and reply. |
 
 The top of the inbox lists your numbers with their badges. A grey badge with `?` is a number that is not connected in Ohanvi.
 

@@ -38,6 +38,12 @@ WhatsApp के अंदर स्टेप-दर-स्टेप दुका
 
 ![Store setup, जिसमें बाईं ओर स्टेप की लिस्ट, बीच में खुला स्टेप और दाईं ओर फ़ोन प्रीव्यू है](../assets/screenshots/store-setup-1-steps.png)
 
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | सेटअप के स्टेप। हर स्टेप पर **Required** या पूरा होने पर टिक दिखता है; ताला मतलब पहले कोई और स्टेप करना है। |
+| 2 | खुला हुआ स्टेप। |
+| 3 | **What your customer sees**: फ़ोन प्रीव्यू, जिसमें **Profile**, **Catalog**, **Cart & bill** और **Updates** हैं। |
+
 ### स्टेप 1: अपना WhatsApp नंबर जोड़ें { #step-1-connect-your-whatsapp-number }
 
 वह नंबर जिससे ग्राहक खरीदारी करते हैं। अगर **WhatsApp is not connected yet** दिखे, तो **Connect WhatsApp** पर क्लिक करके [अपना WhatsApp नंबर कनेक्ट करें](../whatsapp/connect-whatsapp-number.md) पूरा करें। फिर वापस आएँ। स्टेप में **Connected.** दिखता है।
@@ -56,19 +62,30 @@ WhatsApp के अंदर स्टेप-दर-स्टेप दुका
 
 कैटलॉग चैट के अंदर की दुकान की खिड़की है। Meta हर WhatsApp अकाउंट पर एक कैटलॉग की इजाज़त देता है। Ohanvi आपके लिए इसे बनाकर लिंक करता है।
 
-1. **Allow catalog access** पर क्लिक करें। Meta की विंडो खुलती है।
-2. वही बिज़नेस और WhatsApp अकाउंट रखें, और Ohanvi जो माँगे वह सब दें। **Catalog access given.** मैसेज दिखता है।
-3. **Make my WhatsApp catalog** पर क्लिक करें। Ohanvi आपके Meta बिज़नेस में कैटलॉग बनाता है, उसे आपके नंबर से लिंक करता है और कार्ट चालू करता है।
+1. **Continue with Facebook** पर क्लिक करें। Meta की विंडो खुलती है।
+2. वही बिज़नेस और WhatsApp अकाउंट रखें, और Ohanvi जो माँगे वह सब दें, कैटलॉग भी।
+3. Ohanvi में वापस आने पर कैटलॉग आपके अपने Meta बिज़नेस में बनता है, आपके नंबर से लिंक होता है, और चैट में कार्ट और कैटलॉग बटन चालू हो जाते हैं। अगर आपके बिज़नेस में पहले से कैटलॉग हैं, तो आप उनमें से एक चुनते हैं।
+4. इस नंबर से Meta में कैटलॉग खुद लिंक कर चुके हैं? **I already connected one** पर क्लिक करें। Ohanvi नंबर जाँचता है और कैटलॉग मिलने पर आगे बढ़ता है।
 
-पहले से मौजूद कैटलॉग इस्तेमाल करने के लिए **Or use a catalog you already have** पर क्लिक करके उसे चुनें, फिर **Use this**। या **Or connect it from here with its ID** में उसका **Catalog ID** पेस्ट करके **Connect** पर क्लिक करें।
+अगर आपके बिज़नेस में पहले से कैटलॉग हैं, तो वे **Or use a catalog you already have** में दिखते हैं। एक चुनकर **Use this** पर क्लिक करें, या **Make a new catalog instead** पर। आप **Or connect it from here with its ID** में **Catalog ID** पेस्ट करके **Connect** पर भी क्लिक कर सकते हैं।
 
-अगर Meta ने Ohanvi को कैटलॉग एक्सेस नहीं दिया है, तो स्टेप में **Meta asks you to make this catalog yourself** तीन स्टेप के साथ दिखता है:
+Facebook से जोड़ना कंप्यूटर पर वेब ऐप में काम करता है। मोबाइल ऐप में Ohanvi **Make my WhatsApp catalog** से सीधे कैटलॉग बनाता है।
+
+अगर आपका WhatsApp, Ohanvi के कैटलॉग एक्सेस माँगने से पहले जुड़ा था, तो स्टेप एक बार इजाज़त माँगता है: **Allow catalog access** पर क्लिक करें, वही बिज़नेस और WhatsApp अकाउंट रखें, और Ohanvi जो माँगे वह सब दें। आपका नंबर, चैट और टेम्पलेट जैसे हैं वैसे रहते हैं।
+
+अगर Meta ने Ohanvi को अभी कैटलॉग एक्सेस नहीं दिया है, तो स्टेप में **Meta hasn't given catalog access yet** दिखता है और आपसे तीन स्टेप में कैटलॉग खुद बनाने को कहता है:
 
 1. **Make a catalog in Commerce Manager** — **Online products (E-commerce)** चुनें, फिर **Upload product info**। **Open Commerce Manager** पर क्लिक करें।
 2. **Connect it to your WhatsApp account** — WhatsApp Manager में **Account tools** → **Catalog** खोलें, कैटलॉग चुनें और **Connect catalog** दबाएँ। **Open WhatsApp Manager** पर क्लिक करें।
 3. **Tell Ohanvi which catalog it is** — कैटलॉग का ID (Commerce Manager में उसके नाम के नीचे वाला लंबा नंबर) पेस्ट करके **Connect** पर क्लिक करें।
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![Allow catalog access के साथ स्टेप 3 Link a catalog to the number](../assets/screenshots/store-setup-2-catalog.png) -->
+![स्टेप 3 Link a catalog to the number, जिसमें Continue with Facebook और I already connected one हैं](../assets/screenshots/store-setup-2-catalog.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | **Continue with Facebook**। |
+| 2 | **I already connected one**। |
+| 3 | फ़ोन प्रीव्यू में **Catalog**: ग्राहक चैट में क्या देखते हैं। |
 
 ### स्टेप 4: प्रोडक्ट WhatsApp पर डालें { #step-4-put-products-in-whatsapp }
 
@@ -108,7 +125,14 @@ Meta एक घंटे में लिंक पढ़ता है। फि
 
 WhatsApp में अभी गेटवे नहीं है, या आपका Meta बिज़नेस वेरिफ़ाइड नहीं है? **Razorpay payment links** में अपना Razorpay अकाउंट जोड़ें। तब बिल **Pay now** लिंक के रूप में जाते हैं।
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![Razorpay, PayU और Zaakpay, ₹1 टेस्ट बिल और Cash on delivery के साथ स्टेप 6 Take payments](../assets/screenshots/store-setup-3-payments.png) -->
+![Take payments स्टेप, जिसमें Link Razorpay, Link PayU, Link Zaakpay, Razorpay payment links और Cash on delivery हैं](../assets/screenshots/store-setup-3-payments.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | **Link Razorpay**, **Link PayU** और **Link Zaakpay**। हर एक Meta को नए टैब में खोलता है। |
+| 2 | **Razorpay payment links**, जब WhatsApp में अभी कोई गेटवे न हो तो **Pay now** लिंक के लिए। |
+| 3 | **Cash on delivery**। |
+| 4 | **Continue**। टेस्ट हुआ गेटवे या कैश ऑन डिलीवरी चालू होने पर चालू होता है। |
 
 ### स्टेप 7: डिलीवरी चार्ज (वैकल्पिक) { #step-7-delivery-charges-optional }
 

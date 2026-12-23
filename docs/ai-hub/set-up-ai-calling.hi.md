@@ -38,7 +38,13 @@ description: AI हब में पाँच स्टेप में AI फ�
 
 आखिरी स्टेप सेव करने पर कॉलिंग चालू हो जाती है। आप बीच में छोड़कर बाद में लौट सकते हैं: हर स्टेप सेव रहता है।
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![AI Hub Overview पर Set up AI calling के पाँच स्टेप](../assets/screenshots/ai-calling-setup-1-steps.png) -->
+![AI Hub Overview पर Set up AI calling के पाँच स्टेप](../assets/screenshots/ai-calling-setup-1-steps.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | **AI Hub** मेन्यू में **Overview**। |
+| 2 | सेटअप के पाँच स्टेप। पूरे हुए स्टेप पर टिक लगता है। |
+| 3 | खुला हुआ स्टेप। |
 
 ### स्टेप 1: Your business { #step-1-your-business }
 
@@ -53,7 +59,17 @@ description: AI हब में पाँच स्टेप में AI फ�
 
 AI चालू हो तो Ohanvi ये फ़ील्ड आपके नॉलेज से भर देता है। कार्ड पर **Filled in from your Knowledge** लिखा आता है। हर फ़ील्ड जाँचें और जो गलत हो उसे बदलें। दोबारा पढ़वाने के लिए **Fill again from Knowledge** पर क्लिक करें।
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![स्टेप 1 Your business, जिसमें Business name, भाषाएँ, समय और कॉलिंग नियम हैं](../assets/screenshots/ai-calling-setup-2-business.png) -->
+![स्टेप 1 Your business, जिसमें Business name, What you do, भाषाएँ, समय, रिंग करने वाला नंबर और कॉलिंग नियम हैं](../assets/screenshots/ai-calling-setup-2-business.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | **Business name**। |
+| 2 | **What you do**। |
+| 3 | **Languages your customers speak**। कॉल पहली भाषा में शुरू होती है। |
+| 4 | **Open on**, **From** और **Until**। |
+| 5 | **When a caller needs a person, ring**। |
+| 6 | **How every call opens**: वह ऑटोमेटेड-कॉल लाइन जिससे हर कॉल शुरू होती है। |
+| 7 | **Calling rules you agree to**। |
 
 ### स्टेप 2: Your AI agent { #step-2-your-ai-agent }
 
@@ -81,7 +97,13 @@ AI चालू हो तो Ohanvi ये फ़ील्ड आपके न�
 7. **Results it records** जाँचें। हर कॉल इनमें से किसी एक नतीजे और छोटे सारांश के साथ खत्म होती है। रिपोर्ट में पहला नतीजा सफलता गिना जाता है।
 8. **Save and continue** पर क्लिक करें।
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![स्टेप 2 Your AI agent, जिसमें Start from टेम्पलेट, Agent name और What it can do on a call हैं](../assets/screenshots/ai-calling-setup-3-agent.png) -->
+![स्टेप 2 Your AI agent, जिसमें Start from, Agent name और First thing it says हैं](../assets/screenshots/ai-calling-setup-3-agent.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | **Start from**: तैयार एजेंट। |
+| 2 | **Agent name**, जो नाम कॉल करने वाले सुनते हैं। |
+| 3 | **First thing it says**। |
 
 ### स्टेप 3: Try it { #step-3-try-it }
 
@@ -94,11 +116,11 @@ AI चालू हो तो Ohanvi ये फ़ील्ड आपके न�
 
 ### स्टेप 4: Phone number { #step-4-phone-number }
 
-हर नंबर Plivo से आता है, जो कॉलिंग नेटवर्क Ohanvi इस्तेमाल करता है। ग्राहक इसी पर कॉल करते हैं, और आपकी बाहर जाने वाली कॉल पर यही दिखता है। एक तरीका चुनें:
+हर नंबर Plivo से आता है, जो कॉलिंग नेटवर्क Ohanvi इस्तेमाल करता है। ग्राहक इसी पर कॉल करते हैं, और आपकी बाहर जाने वाली कॉल पर यही दिखता है। एक तरीका चुनें। जिस कार्ड पर **Recommended** लिखा है, वह आपके अकाउंट के लिए सबसे अच्छा तरीका है: जब Ohanvi से नंबर खरीदना आपके लिए चालू हो तो **Get a number from Plivo**, वरना **Use your own Plivo account**। अगर उस कार्ड पर **Getting a number through Ohanvi isn't switched on here yet** लिखा हो, तो अपना Plivo अकाउंट इस्तेमाल करें या Ohanvi सपोर्ट से पूछें।
 
 | विकल्प | कब इस्तेमाल करें |
 | --- | --- |
-| **Get a number from Plivo** (Recommended) | आपको नया 080, 022 या किसी और शहर का लैंडलाइन नंबर चाहिए। Ohanvi आपकी ओर से Plivo में KYC भरता है। |
+| **Get a number from Plivo** | आपको नया 080, 022 या किसी और शहर का लैंडलाइन नंबर चाहिए। Ohanvi आपकी ओर से Plivo में KYC भरता है। |
 | **Use your own Plivo account** | आपके अपने Plivo अकाउंट पर पहले से नंबर हैं। उसकी Auth ID और token से साइन इन करें और नंबर चुनें। |
 | **Keep your current business number** | ग्राहक वही नंबर डायल करते रहें जो उन्हें पता है। वह यहाँ लिए गए Plivo नंबर पर फ़ॉरवर्ड होता है; आपका AI जवाब देता है। बाहर जाने वाली कॉल पर Plivo नंबर दिखता है। |
 
@@ -130,7 +152,14 @@ AI चालू हो तो Ohanvi ये फ़ील्ड आपके न�
 
 फ़ॉरवर्डिंग कोड ज़्यादातर भारतीय मोबाइल नेटवर्क (Jio, Airtel, Vi, BSNL) पर काम करते हैं। ऑफ़िस लैंडलाइन या EPABX के लिए अपने प्रोवाइडर से पूछें।
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![स्टेप 4 Phone number, जिसमें Get a number from Plivo, Use your own Plivo account और Keep your current business number हैं](../assets/screenshots/ai-calling-setup-4-number.png) -->
+![स्टेप 4 Phone number, जिसमें Get a number from Plivo, Use your own Plivo account और Keep your current business number हैं](../assets/screenshots/ai-calling-setup-4-number.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | **Get a number from Plivo**। |
+| 2 | **Use your own Plivo account**, यहाँ **Recommended** लिखा है। |
+| 3 | **Keep your current business number**। |
+| 4 | चुने गए विकल्प के फ़ील्ड, यहाँ **Plivo Auth ID** और **Plivo Auth token**। |
 
 ### स्टेप 5: Calls in & out { #step-5-calls-in-out }
 

@@ -17,18 +17,25 @@ description: Store के ऑर्डर अगले काम के हि�
 ### ऑर्डर ढूँढें { #find-an-order }
 
 1. लेफ़्ट रेल में **Store** खोलें (पिन न हो तो **More** में), फिर **Orders** चुनें।
-2. एक व्यू चुनें: **All**, **Payment pending**, **Cash on delivery**, **To ship**, **Shipped**, **Delivery failed**, **Delivered**, **Cancelled** या **Refunded**।
-3. एक स्टोर चुनें, या **All stores**।
-4. लिस्ट छोटी करने के लिए **Search order number, name or e-mail** में लिखें।
+2. एक स्टोर चुनें, या **All stores**।
+3. लिस्ट छोटी करने के लिए **Search order number, name or e-mail** में लिखें।
+4. **Payment** और **Delivery** कॉलम से देखें कि हर ऑर्डर पर आगे क्या करना है, जैसे **Payment pending**, **Cash on delivery**, **Not shipped**, **Shipped**, **Out for delivery**, **Delivered** या **Refunded**।
 5. किसी ऑर्डर पर क्लिक करें। उसकी जानकारी लिस्ट के बगल में खुलती है: **Items**, **Payment**, **Deliver to**, **History** और उसका इनवॉइस और क्रेडिट नोट। पूरे पेज के लिए **Open as a page** पर, या ग्राहक की चैट पर जाने के लिए **Open chat** पर क्लिक करें।
 
 ऑर्डर को **#O1024** जैसे नंबर मिलते हैं। लिस्ट की CSV के लिए **Export** पर क्लिक करें।
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![Store Orders, ऊपर व्यू और लिस्ट के बगल में खुला एक ऑर्डर](../assets/screenshots/store-orders-1-list.png) -->
+![Store Orders, जिसमें स्टोर पिकर, सर्च बॉक्स, Payment और Delivery वाली ऑर्डर लिस्ट और Export है](../assets/screenshots/store-orders-1-list.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 2 | **All stores**, एक स्टोर चुनने को। |
+| 3 | **Search order number, name or e-mail**। |
+| 4 | एक ऑर्डर, उसके **Payment** और **Delivery** स्टेटस के साथ। खोलने के लिए क्लिक करें। |
+| 5 | **Export**, लिस्ट की CSV के लिए। |
 
 ### ऑर्डर शिप करें { #ship-an-order }
 
-1. **To ship** में एक ऑर्डर खोलें।
+1. ऐसा ऑर्डर खोलें जिस पर **Not shipped** हो और जिसका पेमेंट हो चुका हो या जो कैश ऑन डिलीवरी हो।
 2. **Ship** पर क्लिक करें।
 3. डिलीवरी पार्टनर हो तो कूरियर आपके लिए बुक होता है और ऑर्डर पर **Courier booked** दिखता है। अपनी डिलीवरी या हाथ से डाले कूरियर के लिए **Courier**, **Tracking number (AWB)** और **Tracking link** लिखें।
 4. **Mark as shipped** पर क्लिक करें। ग्राहक को ट्रैकिंग लिंक के साथ शिपिंग अपडेट मिलता है।
@@ -90,7 +97,7 @@ Ohanvi कभी खुद से रिफ़ंड नहीं करता: 
 | **Not booked: [reason]** | कूरियर ने बुकिंग मना कर दी। | वजह ठीक करें, जैसे पता या पिकअप लोकेशन, फिर से शिप करें। |
 | **No pickup location yet** | Shiprocket में पिकअप पता नहीं है। | Shiprocket में एक जोड़ें (**Settings** → **Pickup Addresses**), फिर दोबारा कोशिश करें। |
 | ऑनलाइन पेमेंट वाले ऑर्डर पर **Payment pending** | गेटवे पर पेमेंट पूरा नहीं हुआ। | **Check with gateway** पर क्लिक करें। |
-| लिस्ट में कोई ऑर्डर नहीं दिख रहा | कोई व्यू या स्टोर फ़िल्टर चालू है। | **All** और **All stores** चुनें, और खोज साफ़ करें। |
+| लिस्ट में कोई ऑर्डर नहीं दिख रहा | कोई स्टोर चुना है, या सर्च में कुछ लिखा है। | **All stores** चुनें और सर्च साफ़ करें। |
 
 ## संबंधित गाइड { #related }
 

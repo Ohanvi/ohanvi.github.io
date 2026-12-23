@@ -28,9 +28,17 @@ description: किसी नंबर की जानकारी खोले
 ### कोई नंबर खोलें { #open-a-number }
 
 1. नीचे बाएँ कोने में अपने नाम के पहले अक्षरों पर क्लिक करें, फिर **Settings** पर क्लिक करें।
-2. **WhatsApp** चुनें, फिर **Configuration**। पेज का टाइटल **WhatsApp numbers** है।
+2. **WhatsApp** चुनें, फिर **Configuration**। बाईं ओर आपके नंबरों की लिस्ट होती है, ऊपर **All** और **Not connected** के साथ।
 
-    <!-- SCREENSHOT TODO: add the image, then restore this line: ![WhatsApp numbers with the list of numbers on the left and the detail pane on the right](../assets/screenshots/whatsapp-numbers-1-list.png) -->
+    ![WhatsApp Configuration, जिसमें बाईं ओर नंबरों की लिस्ट, Default टैग, क्वालिटी रेटिंग और दाईं ओर खुला नंबर है](../assets/screenshots/whatsapp-numbers-1-list.png)
+
+    | कॉलआउट | क्या दिखाता है |
+    | --- | --- |
+    | 2 | **SETTINGS** में **Configuration**। |
+    | 3 | आपके जुड़े नंबर: बैज, लेबल, **Default** टैग, फ़ोन नंबर और क्वालिटी रेटिंग। |
+    | 4 | **Search label or number**। |
+    | 5 | खुला हुआ नंबर, **Edit** और **Disconnect** के साथ। |
+    | 6 | **Add number**। |
 
 3. लिस्ट में नंबर पर क्लिक करें। उसकी जानकारी दाईं ओर खुलती है। ऊपर **Make default**, **Edit** और **Disconnect** बटन होते हैं।
 
@@ -42,7 +50,14 @@ description: किसी नंबर की जानकारी खोले
 2. **Label** में ऐसा नाम लिखें जो सिर्फ़ आपकी टीम को दिखे, जैसे `Sales`। इसका पहला अक्षर बैज बनता है, जो इनबॉक्स में हर मैसेज पर दिखता है। लेबल में 30 अक्षर तक लिख सकते हैं।
 3. **Badge colour** में **blue**, **purple**, **teal**, **orange** या **gold** चुनें।
 
-    <!-- SCREENSHOT TODO: add the image, then restore this line: ![Edit window with the label, the badge preview, the badge colour choices and the number's IDs](../assets/screenshots/whatsapp-numbers-6-edit.png) -->
+    ![Edit विंडो, जिसमें Label, बैज प्रीव्यू, Badge colour और नंबर की जानकारी व IDs हैं](../assets/screenshots/whatsapp-numbers-6-edit.png)
+
+    | कॉलआउट | क्या दिखाता है |
+    | --- | --- |
+    | 2 | **Label**, बाईं ओर बैज प्रीव्यू के साथ। |
+    | 3 | **Badge colour**: नीला, बैंगनी, टील, नारंगी या सुनहरा। |
+    | 4 | नंबर की जानकारी: **Business Name**, **Display Phone Number**, **Access Token**, **Phone Number ID**, **WABA ID** और **Business ID**। **API Version** और **Webhook Verify Token** नीचे हैं। |
+    | 5 | **Save**। |
 
 आपके बिज़नेस के हर नंबर का लेबल अलग होना चाहिए।
 
@@ -50,14 +65,14 @@ description: किसी नंबर की जानकारी खोले
 
 उसी विंडो में इस नंबर की जानकारी जाँचें।
 
-1. **Business name** में बिज़नेस का नाम लिखें।
-2. **Display phone number** में कंट्री कोड के साथ नंबर लिखें।
-3. **Phone Number ID** में Meta से ली हुई ID पेस्ट करें।
-4. **WABA ID** में अपनी WhatsApp Business Account ID पेस्ट करें।
-5. **Business Manager ID** में अपनी Meta Business Manager ID पेस्ट करें।
-6. **Graph API version** में वर्शन चुनें।
-7. **Access token** में Meta से मिला परमानेंट टोकन पेस्ट करें। आप जो लिखते हैं, वह फ़ील्ड में छिपा रहता है। सेव किया हुआ टोकन भी छिपा रहता है। नया टोकन तभी पेस्ट करें जब पुराना बदलना हो।
-8. **Webhook verify token** में वही टोकन रहने दें जो आपने Meta की वेबहुक सेटिंग्स में डाला था।
+1. **Business Name** में बिज़नेस का नाम लिखें।
+2. **Display Phone Number** में कंट्री कोड के साथ नंबर लिखें।
+3. **Access Token** में Meta से मिला परमानेंट टोकन तभी पेस्ट करें जब सेव किया हुआ टोकन बदलना हो। फ़ील्ड में लिखा होता है **Saved token is hidden. Paste a new one to replace it.**
+4. **Phone Number ID** में Meta से ली हुई ID पेस्ट करें।
+5. **WABA ID** में अपनी WhatsApp Business Account ID पेस्ट करें।
+6. **Business ID** में अपनी Meta Business Manager ID पेस्ट करें।
+7. नीचे स्क्रॉल करें। **API Version** में Graph API वर्शन चुनें।
+8. **Webhook Verify Token** में वही टोकन रहने दें जो आपने Meta की वेबहुक सेटिंग्स में डाला था।
 9. **Save** पर क्लिक करें।
 
 आपके बदलाव सिर्फ़ इसी नंबर पर लागू होते हैं।

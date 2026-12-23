@@ -35,7 +35,7 @@ description: AI हब के नॉलेज बेस में अपनी �
 3. **Source type** चुनें।
 4. नाम लिखें। यह आपकी लिस्ट में और जवाब में बताए गए सोर्स में दिखता है।
 5. सोर्स भरें:
-    - **FAQ**: **The question** और **The answer your AI should give** लिखें। और सवालों के लिए **Add question** पर क्लिक करें।
+    - **FAQ**: **Questions & answers** में **Question** वैसे लिखें जैसे ग्राहक पूछता है, और **Answer** में वह जवाब जो आपका AI दे। और सवालों के लिए **Add question** पर क्लिक करें। बटन बताता है कि कितने बाकी हैं, जैसे **Add question (1,998 left)**।
     - **Website** या **Sitemap**: पता पेस्ट करें।
     - **File**: **Choose a file to upload** पर क्लिक करें।
     - **Text**: **Paste some text** में टेक्स्ट पेस्ट करें।
@@ -43,7 +43,27 @@ description: AI हब के नॉलेज बेस में अपनी �
     - **Google Sheet**: शीट और उसके कॉलम चुनें।
 6. **Save source** पर क्लिक करें। **Saved. Reading runs in the background; the status updates by itself.** मैसेज दिखता है।
 
-<!-- SCREENSHOT TODO: add the image, then restore this line: ![Knowledge Base, जिसमें सोर्स की लिस्ट है और दाईं ओर एक सोर्स खुला है](../assets/screenshots/ai-hub-knowledge-1-list.png) -->
+![Add knowledge source विंडो, जिसमें Source type, Name, Questions & answers, Save source और Ask your AI हैं](../assets/screenshots/ai-hub-knowledge-2-add.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 3 | **Source type**: **FAQ**, **Website**, **Sitemap**, **File**, **Text**, **YouTube** या **Google Sheet**। |
+| 4 | सोर्स का **Name**। |
+| 5 | **Questions & answers**, हर एक में **Question** और **Answer**, साथ में **Add question**। |
+| 6 | **Save source**। |
+| 7 | **Ask your AI**: सेव करने से पहले ग्राहक का कोई सवाल अपने नॉलेज बेस पर आज़माएँ। |
+
+सोर्स पढ़ लिया जाए तो लिस्ट में **Ready** दिखता है। उस पर क्लिक करके देखें कि आपका AI उससे क्या पढ़ता है।
+
+![Knowledge Base, जिसमें सोर्स की लिस्ट है और दाईं ओर एक सोर्स खुला है](../assets/screenshots/ai-hub-knowledge-1-list.png)
+
+| कॉलआउट | क्या दिखाता है |
+| --- | --- |
+| 1 | **AI Hub** मेन्यू में **Knowledge Base**। |
+| 2 | **New source**। |
+| 3 | लिस्ट में एक सोर्स, उसके टाइप और साइज़ के साथ। |
+| 4 | खुले सोर्स के टैब: **Overview**, **Questions**, **Reading history** और **Test**। |
+| 5 | **Test a question**, जो आपके पूरे नॉलेज बेस से पूछता है। |
 
 ### कोई सवाल टेस्ट करें { #test-a-question }
 

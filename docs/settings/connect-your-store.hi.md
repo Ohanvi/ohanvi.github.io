@@ -124,6 +124,8 @@ description: Shopify, WooCommerce, Wix या Zoho Commerce कनेक्ट �
 
 ## संबंधित गाइड { #related }
 
+- [Shopify: पूरी गाइड](../store/shopify-guide.md)
+- [Wix: पूरी गाइड](../store/wix-guide.md)
 - [अपनी बनाम मैनेज्ड सर्विस](choose-connectors.md)
 - [Zapier कनेक्ट करें](connect-zapier.md)
 - [Pabbly कनेक्ट करें](connect-pabbly.md)

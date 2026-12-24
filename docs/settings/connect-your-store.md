@@ -151,6 +151,8 @@ Google Analytics usually records less revenue than your store, because ad blocke
 
 ## Related
 
+- [Shopify: the complete guide](../store/shopify-guide.md)
+- [Wix: the complete guide](../store/wix-guide.md)
 - [Connect Google Analytics](connect-google-analytics.md)
 - [Own vs managed services](choose-connectors.md)
 - [Connect Zapier](connect-zapier.md)

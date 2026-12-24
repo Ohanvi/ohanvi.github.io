@@ -135,6 +135,8 @@ Each one has an outcome for each result, such as found or not found, that you wi
 
 ## Related
 
+- [Shopify: the complete guide](../store/shopify-guide.md)
+- [Wix: the complete guide](../store/wix-guide.md)
 - [Build an automation flow](build-automation-flow.md)
 - [Test a flow and fix failed runs](test-and-monitor-flows.md)
 - [Understand flows and the Flows list](flows-overview-and-list.md)

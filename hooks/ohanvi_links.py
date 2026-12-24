@@ -170,6 +170,7 @@ RULES = [
         ("WhatsApp automation workflow examples", "/blog/whatsapp-automation-workflow-examples"),
     ]),
     # Settings → integrations
+    ("store/shopify-guide", [("Shopify integration", "/integrations/shopify")]),
     ("settings/connect-your-store", [
         ("Shopify integration", "/integrations/shopify"),
         ("WooCommerce integration", "/integrations/woocommerce"),

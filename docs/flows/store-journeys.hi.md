@@ -130,6 +130,8 @@ WhatsApp के अंदर, आपके [WhatsApp Store](../store/index.md) �
 
 ## संबंधित गाइड { #related }
 
+- [Shopify: पूरी गाइड](../store/shopify-guide.md)
+- [Wix: पूरी गाइड](../store/wix-guide.md)
 - [ऑटोमेशन फ़्लो बनाएँ](build-automation-flow.md)
 - [फ़्लो टेस्ट करें और फ़ेल रन ठीक करें](test-and-monitor-flows.md)
 - [फ़्लो और फ़्लो की लिस्ट को समझें](flows-overview-and-list.md)

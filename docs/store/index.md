@@ -42,6 +42,8 @@ Each screen shows only if your role has access to it.
 | [Manage store orders](manage-store-orders.md) | You want to ship, cancel, refund or follow an order. |
 | [Products, coupons and carts](products-coupons-and-carts.md) | You want to add products, run an offer, or win back carts. |
 | [Payments, accounts and store settings](payments-accounts-and-settings.md) | You want to connect a gateway, check the money, or change checkout rules and store messages. |
+| [Shopify: the complete guide](shopify-guide.md) | You sell on Shopify and want every step in one place. |
+| [Wix: the complete guide](wix-guide.md) | You sell on Wix and want every step in one place. |
 
 ## Before you start
 

@@ -67,6 +67,8 @@ plugins:
             'Manage store orders': 'स्टोर के ऑर्डर मैनेज करें'
             'Products, coupons and carts': 'प्रोडक्ट, कूपन और कार्ट'
             'Payments, accounts and settings': 'पेमेंट, अकाउंट और सेटिंग'
+            'Shopify: complete guide': 'Shopify: पूरी गाइड'
+            'Wix: complete guide': 'Wix: पूरी गाइड'
             'Getting Started': 'शुरुआत करें'
             'Sign up for Ohanvi': 'Ohanvi पर साइन अप करें'
             'Choose a plan after sign-up': 'साइन-अप के बाद प्लान चुनें'
@@ -508,6 +510,8 @@ nav:
       - Manage store orders: store/manage-store-orders.md
       - Products, coupons and carts: store/products-coupons-and-carts.md
       - Payments, accounts and settings: store/payments-accounts-and-settings.md
+      - "Shopify: complete guide": store/shopify-guide.md
+      - "Wix: complete guide": store/wix-guide.md
   - Flows:
       - flows/index.md
       - Understand flows and the Flows list: flows/flows-overview-and-list.md

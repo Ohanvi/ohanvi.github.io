@@ -102,7 +102,7 @@ In Ohanvi, open **Store** → **Coupons**. Your code shows under **From Wix**. T
 | Start with | What it does |
 | --- | --- |
 | **Order confirmation** | Tells the customer the order is received. |
-| **Order shipped** | Sends the tracking number and link. |
+| **Order shipped** | Sends the tracking link. If there is no link, it sends a message without one. |
 | **COD verification** | Asks a COD customer to confirm. |
 | **Wix: reply to a COD answer** | Replies when the customer confirms or cancels. Publish it together with **COD verification**. |
 | **Abandoned checkout recovery** | Reminds a customer who left without buying. |
@@ -116,7 +116,7 @@ The first time, publish only **Order confirmation**. Test it, then publish the o
 | --- | --- | --- |
 | **Wix: reply to a COD answer** | Sends the right reply: confirmed, cancelled, already shipped and so on. | Nothing. Change the words if you like. |
 | **Wix: abandoned cart with automatic coupons** | Sends a reminder, then makes a new single-use coupon by itself and sends it. | How much percent off, in both coupon steps. |
-| **Wix: coupon after delivery** | Makes a single-use coupon when an order is delivered and sends it as a thank-you. | How much percent off, and your approved template. |
+| **Wix: coupon after delivery** | Makes a single-use coupon when an order is delivered and sends it as a thank-you. | How much percent off. The message uses the ready template `wa_ecom_delivered_coupon`. |
 
 ### Offers for customers who left
 
@@ -138,6 +138,19 @@ To use your own codes:
 
 !!! warning "Do you also have a Shopify or WooCommerce store?"
     This flow runs for all your stores. A Wix code does not work in Shopify. In the step **Only if still not ordered**, before the first offer, click **Add condition**. Choose **Which store**, **is**, and type `WIX`.
+
+### Choose when the cart reminder goes
+
+The time starts when the customer types a phone number at checkout. The ready flows wait 45 minutes. To change it:
+
+1. Open your abandoned cart flow and click the first step, **Wait 45 minutes**.
+2. In **Wait for**, type the time you want, for example `15`, and choose **minutes**.
+3. Click **Publish**, read the box, and click **Publish** again.
+
+If the customer orders before the time is over, no reminder goes. Customers already in the flow keep the old time. The step keeps its old name, **Wait 45 minutes**. The number you typed is what counts.
+
+!!! note "No phone number, no reminder"
+    If the customer only adds a product to the cart and leaves, Ohanvi has no number to message.
 
 ## Part 4: Make your own flow
 
@@ -173,7 +186,7 @@ See [Build an automation flow](../flows/build-automation-flow.md).
 2. Place an order with **your own** WhatsApp number.
 3. Wait 1 to 2 minutes. The order confirmation should come on WhatsApp.
 4. For COD: choose **Cash on delivery** at checkout, then tap **Confirm order** in the message. A reply should come.
-5. For carts: add a product, type your phone number at checkout, and close the page. The reminder comes after about 45 minutes.
+5. For carts: add a product, type your phone number at checkout, and close the page. The reminder comes after the time set in the first **Wait** step (45 minutes unless you changed it).
 6. In Ohanvi, open **Store** → **Orders** and check that the order is there.
 
 ## Part 6: Daily work
@@ -184,7 +197,14 @@ See [Build an automation flow](../flows/build-automation-flow.md).
 2. Click an order to see the items, payment and address.
 3. Click **Ship**, type the courier, tracking number and tracking link, then click **Mark as shipped**.
 
-The order is marked shipped in Wix too. If **Order shipped** is published, the customer gets the tracking on WhatsApp.
+The order is marked shipped in Wix too. If **Order shipped** is published, the customer gets a WhatsApp message. You can also use **Mark as fulfilled** in Wix. The customer gets the same message.
+
+To send an order with your own rider:
+
+1. Open **Store** → **Shipping** and click **Ship** on the order.
+2. Choose **Own delivery**. The rider's name and live location link are optional.
+3. Click **Mark shipped**.
+4. Later, open **On the way**, click **Mark** on the parcel, and choose **Out for delivery** or **Delivered**.
 
 ### Help a customer in the chat
 
@@ -211,7 +231,7 @@ The order is marked shipped in Wix too. If **Order shipped** is published, the c
 | Ship, cancel and refund from Ohanvi | Yes |
 | Payment link and reorder link | Yes |
 | Products both ways | Yes, in rupees |
-| **Out for delivery** and **Delivered** messages | Only if a delivery partner connected to Ohanvi reports them. Wix does not. |
+| **Out for delivery** and **Delivered** messages | Yes, if you mark them in **Store** → **Shipping**, or a delivery partner connected to Ohanvi reports them. Wix does not. |
 | Returns and store credit | No. Do it in Wix. |
 | A note on an order | No. Write it in Wix. |
 
@@ -222,10 +242,12 @@ The order is marked shipped in Wix too. If **Order shipped** is published, the c
 | **This Wix site is already connected to another Ohanvi organisation** | The site is linked to another account. | Choose another site, or ask Ohanvi support to move it. |
 | **This Wix connect link has expired** | The approval took too long. | Click **Connect store** again. |
 | No message came | The flow is a draft, or the order has no phone number. | Check that the flow shows **Live**. Check the phone number on the order. |
+| Nothing comes from Wix any more | The store is disconnected. | Open **Integrations** → **Store Connections**. If Wix shows **Connect store**, connect it again. |
+| The flow ran but the customer got nothing | The step was not sent. | Open the flow → **Latest output**. Under **Not sent** you see the reason. |
 | The flow does not publish | A variable is empty or the template is not approved. | Read the message. Fill in the value, or wait for Meta. |
 | The COD message did not come | The payment has another name in Wix, or the **Store** add-on is not active. | Name it **Cash on delivery**. Check your add-ons. |
 | The customer tapped **Confirm order** and got no reply | **Wix: reply to a COD answer** is not published. | Publish it. |
-| The cart reminder did not come | The customer gave no phone number, already ordered, or 45 minutes have not passed. | Wait, and test with your own number. |
+| The cart reminder did not come | The customer gave no phone number, already ordered, or the time in the first **Wait** step has not passed. | Wait, and test with your own number. |
 | The code does not work at checkout | The code is not active in Wix or is spelled differently. | Open **Coupons** in Wix and check it. |
 | A product does not go to Wix | The site does not sell in rupees. | Set the currency to INR in Wix and save the product again. |
 | Two cart reminders came | You also published a cart flow you made yourself. | Keep only one live. |

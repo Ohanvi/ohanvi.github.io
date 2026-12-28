@@ -49,7 +49,7 @@ If you leave a box empty, the message **Name and domain are required.** appears.
 2. Open step 1, **Add the script to every page**.
 3. Click the copy button on the **Tracking script** box. The message **Script copied** appears.
 4. Paste the script just before `</head>` on every page.
-5. On Shopify, paste it in Online Store → Themes → Edit code → theme.liquid.
+5. On Shopify, paste it in Online Store → Themes → Edit code → theme.liquid. If your store is connected through the Ohanvi app from the Shopify App Store, skip this step for the store: no theme edit is needed. The pixel in step 2 tracks every store page, including page views. Use the script only on your other websites.
 6. On WordPress, paste it with a header-scripts plugin or in your theme's header.
 7. Or, if your Shopify store is connected, click **Install on Shopify**. It installs the script on every store page with no theme edit. The message **Installed on your Shopify store** appears.
 8. To take it off Shopify, click **Remove**.
@@ -131,7 +131,7 @@ Each domain shows one of these statuses:
 - **Not in Business Manager**
 - **Check in Business settings**
 
-The WordPress plugin adds the meta tag for you. Download it again after adding the domain. On Shopify, use the DNS record, or paste the meta tag into theme.liquid inside `<head>`.
+The WordPress plugin adds the meta tag for you. Download it again after adding the domain. On Shopify, use the DNS record, or paste the meta tag into theme.liquid inside `<head>`. If your store is connected through the Ohanvi app from the Shopify App Store, use the DNS record.
 
 ### Read the Overview
 

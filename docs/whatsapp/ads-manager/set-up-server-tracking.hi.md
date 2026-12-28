@@ -49,7 +49,7 @@ description: अपनी वेबसाइट को Server tracking में
 2. स्टेप 1, **Add the script to every page**, खोलें।
 3. **Tracking script** बॉक्स के कॉपी बटन पर क्लिक करें। **Script copied** मैसेज दिखेगा।
 4. स्क्रिप्ट को हर पेज पर `</head>` से ठीक पहले पेस्ट करें।
-5. Shopify पर इसे Online Store → Themes → Edit code → theme.liquid में पेस्ट करें।
+5. Shopify पर इसे Online Store → Themes → Edit code → theme.liquid में पेस्ट करें। अगर आपका स्टोर Shopify App Store वाले Ohanvi ऐप से कनेक्ट है, तो स्टोर के लिए यह स्टेप छोड़ दें: थीम एडिट की ज़रूरत नहीं है। स्टेप 2 का पिक्सेल स्टोर के हर पेज को ट्रैक करता है, पेज व्यू भी। स्क्रिप्ट सिर्फ़ अपनी दूसरी वेबसाइटों पर लगाएँ।
 6. WordPress पर इसे header-scripts प्लगइन से पेस्ट करें, या अपनी थीम के हेडर में डालें।
 7. या अगर आपका Shopify स्टोर कनेक्ट है, तो **Install on Shopify** पर क्लिक करें। इससे थीम एडिट किए बिना स्टोर के हर पेज पर स्क्रिप्ट लग जाती है। **Installed on your Shopify store** मैसेज दिखेगा।
 8. Shopify से हटाना हो तो **Remove** पर क्लिक करें।
@@ -131,7 +131,7 @@ Meta जानना चाहता है कि जिस वेबसाइ�
 - **Not in Business Manager**
 - **Check in Business settings**
 
-WordPress प्लगइन आपके लिए मेटा टैग खुद जोड़ देता है। डोमेन जोड़ने के बाद प्लगइन को दोबारा डाउनलोड करें। Shopify पर DNS रिकॉर्ड इस्तेमाल करें, या मेटा टैग को theme.liquid में `<head>` के अंदर पेस्ट करें।
+WordPress प्लगइन आपके लिए मेटा टैग खुद जोड़ देता है। डोमेन जोड़ने के बाद प्लगइन को दोबारा डाउनलोड करें। Shopify पर DNS रिकॉर्ड इस्तेमाल करें, या मेटा टैग को theme.liquid में `<head>` के अंदर पेस्ट करें। अगर आपका स्टोर Shopify App Store वाले Ohanvi ऐप से कनेक्ट है, तो DNS रिकॉर्ड इस्तेमाल करें।
 
 ### Overview पढ़ें { #read-the-overview }
 
